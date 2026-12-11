@@ -35,13 +35,15 @@ The **AI Text** mode is available in the **Marketing & Creative**, **Study**, **
 
 **Privacy:** Selected text is sent to Anthropic for processing. The key is stored encrypted as `dpapi:…` in `%AppData%\BarX\settings.json`. Existing plaintext keys are migrated at startup and removed from settings backups and older settings copies. Do not share settings or backups. After moving to another PC or Windows account, enter the key again. Without a key, the other 29 modes remain available. An AI action opens the key dialog; cancelling sends no request to Anthropic.
 
-## New in Beta V4.4: 16-inch test build and Escape option
+## New in Beta V4.4: update for all supported models
 
-- **Targeted panel-size correction:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
-- **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
+**This update is intended for all models supported by BarX.** The Escape option and diagnostics are available across supported models. V4.4 additionally includes a targeted panel-size correction for the 16-inch models listed below.
+
 - **Hide Escape:** Right-click → **Hide Escape key**. The choice is saved; Mode and content move left. Escape remains visible by default.
 - **Function keys remain available:** Hold Fn or, with Escape hidden, **long-press Mode**; long-press again to return.
 - **Display diagnostics:** Right-click → **Open Touch Bar log** opens `%AppData%\BarX\display.log`. It records the model, Windows build, detected drivers and transfer errors. Opening a driver initially shows a checking status; submitted frames receive a separate status.
+- **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
+- **Additional correction for 16-inch models:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
 
 **Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. Testing on the affected MacBookPro16,4 running Windows 11 is still pending. The size correction addresses a documented compatibility defect in the code; it does not yet confirm that the reported black Touch Bar is resolved. This DFR fix does not add hardware validation for T1 or the WinUSB path.
 

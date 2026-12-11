@@ -1,8 +1,10 @@
 # BarX – Stand & Roadmap
 
-_Stand: 11.12.2026 · Version: **Beta V4.4** (0.9.4.4), 16-Zoll-Testbuild_
+_Stand: 11.12.2026 · Version: **Beta V4.4** (0.9.4.4), allgemeines Beta-Update_
 
-## Stand Beta V4.4 (16-Zoll-Testbuild)
+## Stand Beta V4.4 (Update für alle unterstützten Modelle)
+
+V4.4 ist für alle unterstützten Modelle vorgesehen. Die Esc-Option und Diagnosefunktionen sind allgemeine Neuerungen; die Größenkorrektur kommt zusätzlich den genannten 16-Zoll-Modellen zugute.
 - DFR-Ausgabe für MacBookPro16,1/16,4 auf 2008x60 angepasst; vollständiger Bildinhalt, unveränderte logische Touch-Koordinaten.
 - Manuelle DFR-Auflösung, Display-Protokoll und Status nach erstem gesendeten Bild ergänzt.
 - Esc-Ausblendung und F-Tasten-Zugriff aus V4.3 enthalten; DJ-Modus aus dem lokalen Stand enthalten.
