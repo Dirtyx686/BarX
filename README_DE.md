@@ -1,11 +1,11 @@
-# BarX — Beta V4
-**Garage Lab AI · Touch Bar unter Windows / Boot Camp · Version 0.9.4**
+# BarX — Beta V4.4
+**Garage Lab AI · Touch Bar unter Windows / Boot Camp · Version 0.9.4.4**
 
-**Deutsch** · [English](README.md) · [Beta V4 herunterladen](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4-beta)
+**Deutsch** · [English](README.md) · [Beta V4.4 herunterladen](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.4-beta)
 
 ![BarX-Übersicht — erzeugtes Demo-Mockup](docs/images/cover.png)
 
-BarX macht die Touch Bar eines Intel-MacBook Pro unter Windows zum konfigurierbaren Bildschirm mit Touch: **29 Modi in sechs Profilen** für Studium, Business, Office, kreative Arbeit und Fun. Die Oberfläche unterstützt alle 24 Amtssprachen der EU; Anleitungen und Vorschauen gibt es auf Deutsch und Englisch.
+BarX macht die Touch Bar eines Intel-MacBook Pro unter Windows zum konfigurierbaren Bildschirm mit Touch: **30 Modi in sechs Profilen** für Studium, Business, Office, kreative Arbeit und Fun. Die Oberfläche unterstützt alle 24 Amtssprachen der EU; Anleitungen und Vorschauen gibt es auf Deutsch und Englisch.
 
 ## Beta / Haftungsausschluss
 
@@ -33,13 +33,19 @@ Der Modus **KI-Text** ist in **Marketing & Kreativ**, **Studium**, **Business**,
 3. Text in einer Anwendung markieren, **KI-Text** öffnen und eine Aktion wie Kürzen, Korrigieren oder Übersetzen wählen.
 4. Ergebnis prüfen und **Einfügen**, **Kopieren** oder **Verwerfen** wählen. Nach einem Fensterwechsel vor dem Einfügen das Ziel prüfen.
 
-**Datenschutz:** Markierter Text wird zur Verarbeitung an Anthropic gesendet. Der Schlüssel steht verschlüsselt als `dpapi:…` in `%AppData%\BarX\settings.json`. Vorhandene Klartext-Schlüssel werden beim Start umgewandelt und aus Sicherungen sowie älteren Einstellungskopien entfernt. Einstellungen und Sicherungen nicht weitergeben. Nach einem PC- oder Kontowechsel den Schlüssel erneut eingeben. Ohne Schlüssel bleiben die übrigen 28 Modi verfügbar. Eine KI-Aktion öffnet den Schlüsseldialog; beim Abbrechen wird keine Anfrage an Anthropic gesendet.
+**Datenschutz:** Markierter Text wird zur Verarbeitung an Anthropic gesendet. Der Schlüssel steht verschlüsselt als `dpapi:…` in `%AppData%\BarX\settings.json`. Vorhandene Klartext-Schlüssel werden beim Start umgewandelt und aus Sicherungen sowie älteren Einstellungskopien entfernt. Einstellungen und Sicherungen nicht weitergeben. Nach einem PC- oder Kontowechsel den Schlüssel erneut eingeben. Ohne Schlüssel bleiben die übrigen 29 Modi verfügbar. Eine KI-Aktion öffnet den Schlüsseldialog; beim Abbrechen wird keine Anfrage an Anthropic gesendet.
 
-## Neu in Beta V4
+## Neu in Beta V4.4: 16-Zoll-Testbuild und Esc-Option
 
-- Alle 24 Amtssprachen der EU; die Oberfläche folgt Windows und lässt sich im Sprachmenü umstellen. Die neuen Übersetzungen sind noch nicht von Muttersprachlern geprüft; einzelne seltene Texte erscheinen auf Englisch.
-- Anthropic-API-Schlüssel werden mit Windows DPAPI verschlüsselt. Ein eigener Eingabedialog ersetzt die manuelle Schlüsseleingabe; vorhandene Klartext-Schlüssel und Einstellungssicherungen werden umgestellt.
-- Korrigierter KI-Fototext: Ergebnisse erst prüfen, dann Einfügen, Kopieren oder Verwerfen wählen.
+- **Gezielte Größenkorrektur:** Die DFR-Ausgabe erkennt `MacBookPro16,1` und `MacBookPro16,4` und verwendet **2008 × 60** statt pauschal 2170 × 60 Pixel. Das vollständige Bild wird horizontal angepasst; die rechten Bedienelemente bleiben erhalten. Die Größenabweichung ist im [DFR-Host für das 16-Zoll-Modell](https://github.com/Naozumi520/mbp16-DFRContentHost) dokumentiert.
+- **Auflösung auswählbar:** Rechtsklick → **Touch-Bar-Auflösung (DFR)** → Automatisch, 2008 × 60 oder 2170 × 60. Eine manuelle Änderung gilt nach dem Beenden und erneuten Starten von BarX.
+- **Esc ausblenden:** Rechtsklick → **Esc-Taste ausblenden**. Die Auswahl wird gespeichert; Modusknopf und Inhalt rücken nach links. Standardmäßig bleibt Esc sichtbar.
+- **F-Tasten bleiben erreichbar:** Fn halten oder bei ausgeblendeter Esc-Taste **Modus lange drücken**; erneut lange drücken schließt die F-Tasten.
+- **Display-Protokoll:** Rechtsklick → **Touch-Bar-Protokoll öffnen** öffnet `%AppData%\BarX\display.log`. Es enthält Modell, Windows-Build, erkannte Treiber und Übertragungsfehler. Ein geöffneter Treiber wird zunächst als Prüfung angezeigt; gesendete Bilder erhalten einen eigenen Status.
+
+**Teststand:** Windows-Build, Treiber-Prüfsummen, beide Ausgabegrößen einschließlich vollständigem rechten Bildrand sowie Esc-/Touch-/Einstellungsregressionen wurden geprüft. Der Test am betroffenen MacBookPro16,4 mit Windows 11 steht aus. Die Größenkorrektur behebt einen belegten Kompatibilitätsfehler im Code; sie ist noch keine Bestätigung, dass der gemeldete schwarze Bildschirm damit behoben ist. T1 und der WinUSB-Pfad wurden durch diesen DFR-Fix nicht zusätzlich validiert.
+
+Wenn die Leiste schwarz bleibt, bitte Version V4.4, den Status im Vorschaufenster und `display.log` melden. Keine Einstellungsdatei mit API-Schlüssel mitsenden.
 
 ## Vorschau
 
@@ -56,13 +62,13 @@ Die Bilder sind **erzeugte Demo-Mockups mit Beispieldaten**, keine Fotos eines H
 
 Ein früherer Entwicklertest meldete BarX auf einem **MacBookPro15,1**. Bei Vorbereitung von Beta V3 lief der Praxistest bereits ungefähr **zwei Stunden**. Das ist ein vom Entwickler gemeldeter Funktionstest und keine vollständige Prüfung jedes Modus.
 
-Beta V4 wurde unter Windows neu gebaut. Die eingebetteten Treiber-Prüfsummen, alle 22 zusätzlichen Sprachpakete (je 386 Einträge) und ein DPAPI-Ver- und Entschlüsselungstest wurden erfolgreich geprüft. Hardwareinstallation und Standby-/Aufwachverhalten wurden für dieses Update nicht erneut getestet.
+Die vorige Beta V4 wurde unter Windows neu gebaut. Die eingebetteten Treiber-Prüfsummen, alle 22 zusätzlichen Sprachpakete (je 386 Einträge) und ein DPAPI-Ver- und Entschlüsselungstest wurden erfolgreich geprüft. Hardwareinstallation und Standby-/Aufwachverhalten wurden für dieses Update nicht erneut getestet.
 
 T1-Macs (2016/2017) und deren Einrichtung über WinUSB sind **ungetestet**. Geräteerkennung allein bestätigt keine Kompatibilität. Der Benachrichtigungs-Ticker ist experimentell.
 
 ## Installation
 
-1. [BarX-Beta-V4-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4-beta/BarX-Beta-V4-Setup.exe) herunterladen.
+1. [BarX-Beta-V4.4-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.4-beta/BarX-Beta-V4.4-Setup.exe) herunterladen.
 2. Starten, **Alles einrichten** wählen und die nötige Administrator-Abfrage bestätigen.
 3. Checkliste befolgen und bei Aufforderung neu starten. Bei T2 die Hinweise zu Secure Boot und Testmodus beachten.
 4. Profil wählen. Das Symbol im Infobereich bietet Vorschau, Einstellungen, Sprache und Treiberoptionen.
@@ -71,15 +77,11 @@ Beim Testen eine alternative Escape-Eingabe bereithalten. Escape lange drücken 
 
 [Deutsche Anleitung](ANLEITUNG.md) · [English guide](GUIDE_EN.md) · [Roadmap](ROADMAP.md)
 
-## Verbesserungen in V4
+## Aus bisherigen Versionen enthalten
 
-- Oberfläche in allen 24 Amtssprachen der EU, passend zu Windows oder im Sprachmenü auswählbar.
-- Anthropic-API-Schlüssel mit Windows DPAPI verschlüsselt, mit eigenem Eingabedialog und Migration vorhandener Klartext-Schlüssel sowie Sicherungen.
-- Aktualisierte KI-Vorschauen mit den ausdrücklichen Aktionen Einfügen, Kopieren und Verwerfen.
-- Installer prüft Fehler und bietet Wiederholen an.
-- Einstellungen mit Sicherung und atomarem Ersetzen; Speicherfehler werden angezeigt.
-- Standby-Ereignisse über die zentrale Warteschlange; Zeiterfassung unabhängig von der Bildwiederholung.
-- Deutsche und englische Anleitungen und Demo-Vorschauen.
+- Alle 24 EU-Oberflächensprachen und DPAPI-geschützte API-Schlüssel.
+- Wiederholen bei Setup-Fehlern, atomare Einstellungssicherungen, ausdrückliche KI-Ergebnisaktionen und Zeiterfassung unabhängig von der Bildrate.
+- Der aktuelle lokale DJ-Modus ist enthalten; damit stehen 30 Modi zur Verfügung.
 
 ## Bereitstellung und Danksagung
 

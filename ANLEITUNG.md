@@ -1,6 +1,24 @@
-# BarX Beta V4 – deine Touch Bar unter Windows
+# BarX Beta V4.4 – deine Touch Bar unter Windows
 
-BarX macht die Touch Bar deines MacBook Pro (2018, T2) unter Windows zu einem eigenen kleinen Bildschirm mit Touch – mit 29 Modi für Studium, Business, Office, Marketing und Fun.
+BarX macht die Touch Bar deines MacBook Pro (2018, T2) unter Windows zu einem eigenen kleinen Bildschirm mit Touch – mit 30 Modi für Studium, Business, Office, Marketing und Fun.
+
+## Neu in Beta V4.4: 16-Zoll-Testbuild und Esc-Option
+
+- **Gezielte Größenkorrektur:** Die DFR-Ausgabe erkennt `MacBookPro16,1` und `MacBookPro16,4` und verwendet **2008 × 60** statt pauschal 2170 × 60 Pixel. Das vollständige Bild wird horizontal angepasst; die rechten Bedienelemente bleiben erhalten. Die Größenabweichung ist im [DFR-Host für das 16-Zoll-Modell](https://github.com/Naozumi520/mbp16-DFRContentHost) dokumentiert.
+- **Auflösung auswählbar:** Rechtsklick → **Touch-Bar-Auflösung (DFR)** → Automatisch, 2008 × 60 oder 2170 × 60. Eine manuelle Änderung gilt nach dem Beenden und erneuten Starten von BarX.
+- **Esc ausblenden:** Rechtsklick → **Esc-Taste ausblenden**. Die Auswahl wird gespeichert; Modusknopf und Inhalt rücken nach links. Standardmäßig bleibt Esc sichtbar.
+- **F-Tasten bleiben erreichbar:** Fn halten oder bei ausgeblendeter Esc-Taste **Modus lange drücken**; erneut lange drücken schließt die F-Tasten.
+- **Display-Protokoll:** Rechtsklick → **Touch-Bar-Protokoll öffnen** öffnet `%AppData%\BarX\display.log`. Es enthält Modell, Windows-Build, erkannte Treiber und Übertragungsfehler. Ein geöffneter Treiber wird zunächst als Prüfung angezeigt; gesendete Bilder erhalten einen eigenen Status.
+
+**Teststand:** Windows-Build, Treiber-Prüfsummen, beide Ausgabegrößen einschließlich vollständigem rechten Bildrand sowie Esc-/Touch-/Einstellungsregressionen wurden geprüft. Der Test am betroffenen MacBookPro16,4 mit Windows 11 steht aus. Die Größenkorrektur behebt einen belegten Kompatibilitätsfehler im Code; sie ist noch keine Bestätigung, dass der gemeldete schwarze Bildschirm damit behoben ist. T1 und der WinUSB-Pfad wurden durch diesen DFR-Fix nicht zusätzlich validiert.
+
+Wenn die Leiste schwarz bleibt, bitte Version V4.4, den Status im Vorschaufenster und `display.log` melden. Keine Einstellungsdatei mit API-Schlüssel mitsenden.
+
+## Neu in Beta V4.3: Esc-Taste ausblenden
+- Rechtsklick auf das BarX-Symbol → **Esc-Taste ausblenden**. Die Auswahl wird gespeichert und gilt sofort, auch im Vorschaufenster.
+- Modusknopf und Inhalt rücken nach links; der frei gewordene Platz bleibt nutzbar.
+- Bei ausgeblendeter Esc-Taste öffnet **Modus lange drücken** die F-Tasten; erneut lange drücken schließt sie. **Fn halten** funktioniert weiterhin.
+- Standardmäßig bleibt die Esc-Taste sichtbar, auch mit vorhandenen Einstellungen aus älteren Versionen.
 
 ## Neu in Beta V2: BarX erkennt dein Gerät
 | Gerät | Was eingerichtet wird |
@@ -25,7 +43,7 @@ Außerdem: **esc lange drücken** zeigt F1–F12; Menüpunkt **„Touch-Bar-Trei
 
 ## Installation – ein Klick
 
-1. **`BarX-Beta-V4-Setup.exe`** doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
+1. **`BarX-Beta-V4.4-Setup.exe`** doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
 2. Im Fenster **„Touch Bar einrichten“** auf **„Alles einrichten“** klicken und die Administrator-Abfrage bestätigen. BarX
    - installiert sich nach `%LocalAppData%\Programs\BarX` (Startmenü, Desktop-Verknüpfung, startet mit Windows),
    - schaltet bei Bedarf den Windows-Testmodus ein,
@@ -66,7 +84,7 @@ Protokoll der Treiber-Installation: `C:\ProgramData\BarX\installation.log`
 - **Office:** Zwischenablage, Textbausteine, Zeichen, Scrollen, Meeting, Tag, Ruhe-Ampel, Fokus, KI, Benachrichtigungen, System
 - **Marketing & Kreativ:** Zeichen & Emojis, Zeichenzähler, Farbpipette, Zwischenablage, Textbausteine, KI, Präsentation, Abstimmung, Soundboard, Kurse, Benachrichtigungen
 - **Fun:** Feuerwerk, Haustier, Synth, Ambilight, Visualizer, Wetter, Pausen-Spiele, Soundboard
-- **Alles:** alle 29 Modi
+- **Alles:** alle 30 Modi
 
 ## Die Modi
 - **Präsentation** – startet automatisch bei PowerPoint-Bildschirmpräsentation: Folien-Vorschau zum Antippen, ◀ ▶, Fortschritt, Bildschirm schwarz, Redezeit-Timer (tippen = Zielzeit, lange = Reset). **Notizen** = Teleprompter mit deinen Sprechernotizen. ◀ ▶ funktionieren auch in Browser/PDF.

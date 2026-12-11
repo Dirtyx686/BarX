@@ -1,6 +1,13 @@
 # BarX – Stand & Roadmap
 
-_Stand: 10.11.2026 · Version: **Beta V4** (0.9.4)_
+_Stand: 11.12.2026 · Version: **Beta V4.4** (0.9.4.4), 16-Zoll-Testbuild_
+
+## Stand Beta V4.4 (16-Zoll-Testbuild)
+- DFR-Ausgabe für MacBookPro16,1/16,4 auf 2008x60 angepasst; vollständiger Bildinhalt, unveränderte logische Touch-Koordinaten.
+- Manuelle DFR-Auflösung, Display-Protokoll und Status nach erstem gesendeten Bild ergänzt.
+- Esc-Ausblendung und F-Tasten-Zugriff aus V4.3 enthalten; DJ-Modus aus dem lokalen Stand enthalten.
+- Windows-Build, Treiber-Prüfsummen und beide Regressionstests bestanden.
+- [ ] Rückmeldung vom betroffenen MacBookPro16,4: Bild, Touch, Fn und Neustart/Standby prüfen. Der schwarze Bildschirm ist auf diesem Gerät noch nicht als behoben bestätigt.
 
 ## Stand Beta V4 (24 Sprachen + Sicherheit)
 - **Alle 24 EU-Amtssprachen:** Sprachpakete `lang/lang.xx.txt` (Deutsch → TAB → Übersetzung) als eingebettete Ressourcen; 386 App-Texte je Sprache, Rückfall Englisch, dann Deutsch. Sprache folgt Windows, sonst Englisch; Menü „Sprache / Language“ mit 24 Einträgen. Bilder und Anleitungen: DE + EN.

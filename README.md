@@ -1,11 +1,11 @@
-# BarX — Beta V4
-**Garage Lab AI · Touch Bar for Windows / Boot Camp · Version 0.9.4**
+# BarX — Beta V4.4
+**Garage Lab AI · Touch Bar for Windows / Boot Camp · Version 0.9.4.4**
 
-[Deutsch](README_DE.md) · **English** · [Download Beta V4](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4-beta)
+[Deutsch](README_DE.md) · **English** · [Download Beta V4.4](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.4-beta)
 
 ![BarX overview — generated demonstration mockup](docs/images/cover-en.png)
 
-BarX turns the Touch Bar of an Intel MacBook Pro running Windows into a configurable display with touch input: **29 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
+BarX turns the Touch Bar of an Intel MacBook Pro running Windows into a configurable display with touch input: **30 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
 
 ## Beta / disclaimer
 
@@ -33,13 +33,19 @@ The **AI Text** mode is available in the **Marketing & Creative**, **Study**, **
 3. Select text in an application, open **AI Text** and tap an action such as Shorten, Correct or Translate.
 4. Review the result and choose **Paste**, **Copy** or **Discard**. If you switched windows, check the destination before pasting.
 
-**Privacy:** Selected text is sent to Anthropic for processing. The key is stored encrypted as `dpapi:…` in `%AppData%\BarX\settings.json`. Existing plaintext keys are migrated at startup and removed from settings backups and older settings copies. Do not share settings or backups. After moving to another PC or Windows account, enter the key again. Without a key, the other 28 modes remain available. An AI action opens the key dialog; cancelling sends no request to Anthropic.
+**Privacy:** Selected text is sent to Anthropic for processing. The key is stored encrypted as `dpapi:…` in `%AppData%\BarX\settings.json`. Existing plaintext keys are migrated at startup and removed from settings backups and older settings copies. Do not share settings or backups. After moving to another PC or Windows account, enter the key again. Without a key, the other 29 modes remain available. An AI action opens the key dialog; cancelling sends no request to Anthropic.
 
-## New in Beta V4
+## New in Beta V4.4: 16-inch test build and Escape option
 
-- All 24 official EU languages; the interface follows Windows and can be changed from the language menu. New translations have not yet been reviewed by native speakers; some uncommon text falls back to English.
-- Anthropic API keys are encrypted with Windows DPAPI. A dedicated input dialog replaces editing the key by hand; existing plaintext keys and settings backups are migrated.
-- Updated AI preview wording: review results before choosing Paste, Copy or Discard.
+- **Targeted panel-size correction:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
+- **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
+- **Hide Escape:** Right-click → **Hide Escape key**. The choice is saved; Mode and content move left. Escape remains visible by default.
+- **Function keys remain available:** Hold Fn or, with Escape hidden, **long-press Mode**; long-press again to return.
+- **Display diagnostics:** Right-click → **Open Touch Bar log** opens `%AppData%\BarX\display.log`. It records the model, Windows build, detected drivers and transfer errors. Opening a driver initially shows a checking status; submitted frames receive a separate status.
+
+**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. Testing on the affected MacBookPro16,4 running Windows 11 is still pending. The size correction addresses a documented compatibility defect in the code; it does not yet confirm that the reported black Touch Bar is resolved. This DFR fix does not add hardware validation for T1 or the WinUSB path.
+
+If the bar stays black, please report version V4.4, the preview-window status and `display.log`. Do not send a settings file containing an API key.
 
 ## Preview
 
@@ -56,13 +62,13 @@ These images are **generated demo mockups with sample data**, not photographs of
 
 Earlier developer testing reported BarX running on **MacBookPro15,1**, with a live test already running for approximately **two hours** when Beta V3 was prepared. This is a developer-reported smoke test, not comprehensive validation of every feature.
 
-Beta V4 was rebuilt on Windows; embedded driver hashes, all 22 additional language packs (386 entries each), and a DPAPI encryption/decryption self-test passed. Hardware installation and sleep/wake behavior were not retested for this update.
+The previous Beta V4 build was rebuilt on Windows; embedded driver hashes, all 22 additional language packs (386 entries each), and a DPAPI encryption/decryption self-test passed. Hardware installation and sleep/wake behavior were not retested for this update.
 
 T1 (2016/2017) support and its WinUSB-first setup path remain **untested**. Do not interpret device detection as verified compatibility. The notification ticker is experimental.
 
 ## Install
 
-1. Download [BarX-Beta-V4-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4-beta/BarX-Beta-V4-Setup.exe).
+1. Download [BarX-Beta-V4.4-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.4-beta/BarX-Beta-V4.4-Setup.exe).
 2. Start it and choose **Set up everything**; approve the administrator prompt when required.
 3. Follow the setup checklist and restart when prompted. For T2 devices, follow the guide for Secure Boot and test-signing requirements.
 4. Choose a profile. Right-click the tray icon for preview, settings, language and driver options.
@@ -71,15 +77,11 @@ Keep an alternative way to enter Escape available while testing. Long-press Esca
 
 [English guide](GUIDE_EN.md) · [German guide](ANLEITUNG.md) · [Roadmap](ROADMAP.md)
 
-## V4 improvements
+## Included from previous versions
 
-- Interface in all 24 official EU languages, following Windows or selectable from the language menu.
-- Anthropic API keys encrypted with Windows DPAPI, with a dedicated input dialog and migration of existing plaintext keys and backups.
-- Updated AI previews showing the explicit Paste, Copy and Discard actions.
-- Setup checks installation errors and offers a retry.
-- Settings use a backup and atomic replacement; save failures are shown in the UI.
-- Standby events run through the main task queue; time tracking does not depend on rendering speed.
-- German and English guides and demo previews.
+- All 24 official EU interface languages and DPAPI-protected API keys.
+- Setup retries, atomic settings backups, explicit AI result actions and time tracking independent of frame rate.
+- The current local DJ mode is included, bringing the total to 30 modes.
 
 ## Distribution and credits
 

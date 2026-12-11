@@ -1,8 +1,26 @@
-# BarX Beta V4 – your Touch Bar on Windows
+# BarX Beta V4.4 – your Touch Bar on Windows
 
-BarX turns the Touch Bar of your MacBook Pro into its own small touch screen on Windows (Boot Camp) – with 29 modes for study, business, office, marketing and fun.
+BarX turns the Touch Bar of your MacBook Pro into its own small touch screen on Windows (Boot Camp) – with 30 modes for study, business, office, marketing and fun.
 
 BarX speaks all 24 official EU languages and starts in your Windows language (otherwise English). Switch any time: right-click the BarX icon → **Sprache / Language**.
+
+## New in Beta V4.4: 16-inch test build and Escape option
+
+- **Targeted panel-size correction:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
+- **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
+- **Hide Escape:** Right-click → **Hide Escape key**. The choice is saved; Mode and content move left. Escape remains visible by default.
+- **Function keys remain available:** Hold Fn or, with Escape hidden, **long-press Mode**; long-press again to return.
+- **Display diagnostics:** Right-click → **Open Touch Bar log** opens `%AppData%\BarX\display.log`. It records the model, Windows build, detected drivers and transfer errors. Opening a driver initially shows a checking status; submitted frames receive a separate status.
+
+**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. Testing on the affected MacBookPro16,4 running Windows 11 is still pending. The size correction addresses a documented compatibility defect in the code; it does not yet confirm that the reported black Touch Bar is resolved. This DFR fix does not add hardware validation for T1 or the WinUSB path.
+
+If the bar stays black, please report version V4.4, the preview-window status and `display.log`. Do not send a settings file containing an API key.
+
+## New in Beta V4.3: hide the Escape key
+- Right-click the BarX tray icon → **Hide Escape key**. The choice is saved and takes effect immediately, including in the preview window.
+- The Mode button and content move left to use the released space.
+- With Escape hidden, **long-press Mode** to show the function keys; long-press again to return. **Hold Fn** continues to work.
+- Escape remains visible by default, including when loading settings from older versions.
 
 ## New in Beta V4: 24 languages and a protected AI key
 - **All 24 official EU languages:** Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish.
@@ -26,7 +44,7 @@ BarX speaks all 24 official EU languages and starts in your Windows language (ot
 Also: **long-press esc** shows F1–F12; menu item **“Reassign Touch Bar driver …”** if the bar stays black.
 
 ## Installation – one click
-1. Double-click **`BarX-Beta-V4-Setup.exe`**. (An older running BarX is closed automatically.)
+1. Double-click **`BarX-Beta-V4.4-Setup.exe`**. (An older running BarX is closed automatically.)
 2. In the **“Set up Touch Bar”** window click **“Set up everything”** and confirm the administrator prompt. BarX
    - installs itself to `%LocalAppData%\Programs\BarX` (Start menu, desktop shortcut, starts with Windows),
    - turns on Windows test mode if needed,
@@ -64,7 +82,7 @@ The checklist in the window always shows what's done. Open it again: right-click
 - **Office:** Clipboard, snippets, characters, scrolling, meeting, day, quiet light, focus, AI, notifications, system
 - **Marketing & Creative:** characters & emojis, character counter, color picker, clipboard, snippets, AI, presentation, poll, soundboard, prices, notifications
 - **Fun:** Fireworks, pet, synth, Ambilight, visualizer, weather, break games, soundboard
-- **Everything:** all 29 modes
+- **Everything:** all 30 modes
 
 ## The modes
 - **Presentation** – starts automatically with a PowerPoint slide show: tap slide previews, ◀ ▶, progress, black screen, talk timer. **Notes** = teleprompter with your speaker notes. ◀ ▶ also work in browsers/PDFs.
