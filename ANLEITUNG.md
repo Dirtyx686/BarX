@@ -1,6 +1,45 @@
-# BarX Beta V4.4 – deine Touch Bar unter Windows
+# BarX Beta V4.5 – deine Touch Bar unter Windows
 
-BarX macht die Touch Bar deines MacBook Pro (2018, T2) unter Windows zu einem eigenen kleinen Bildschirm mit Touch – mit 30 Modi für Studium, Business, Office, Marketing und Fun.
+## Neu in Beta V4.5: Community-Update für alle unterstützten Modelle
+
+- **Aufklappbare Steuerleiste:** Rechts bleiben bis zu drei frei wählbare Schnellaktionen plus Aufklappknopf sichtbar. Bildschirm, Tastaturlicht, Lautstärke und Medien lassen sich neben dem aktuellen Modus bedienen. Die Leiste ist optional.
+- **Weniger Suchen:** Die Modusauswahl zeigt zunächst Favoriten. **Alle Modi** öffnet die vollständige Auswahl; Favoriten lassen sich im Tray-Menü ändern.
+- **Piano:** Zwei Oktaven mit weißen und schwarzen Tasten, Oktavwechsel, Sustain und eigenem lokal erzeugtem Klang. Damit stehen **31 Modi** zur Verfügung.
+- **MIDI für Piano, Synth und DJ:** MIDI-Ausgang und -Eingang sind im Tray-Menü wählbar. Piano und Synth senden beziehungsweise empfangen Noten; DJ sendet Pads/Steuerwerte und empfängt Sampler-Noten, Crossfader und Filter. Eingehende Daten werden nicht zurückgesendet. Virtuelle MIDI-Ports ermöglichen die Verbindung zu DAWs wie Ableton Live oder FL Studio; siehe Anleitung.
+- **Bildschirm und Tastatur dimmen:** Die erweiterte Steuerleiste bietet getrennte Minus-/Plus-Tasten. Bildschirmhelligkeit benötigt einen Windows-Helligkeitsanbieter; Tastaturlicht benötigt die passende Apple-T2-HID-Schnittstelle. Nicht unterstützte Geräte erhalten eine Meldung.
+- **Medien bleiben erreichbar:** Zurück, Play/Pause, Weiter, ±10 Sekunden und eine Suchleiste mit Zeitangabe laufen neben Piano, Visualizer oder anderen Modi. Titel und Zeitleiste kommen aus Windows-Mediensitzungen. Suchen funktioniert nur, wenn der Player es freigibt.
+- **Bisherige Funktionen enthalten:** Esc ausblenden, Fn-Zugriff, 2008-/2170-Pixel-Ausgabe und Display-Protokoll bleiben enthalten. Eigenes BarX-Branding und App-Icon bleiben erhalten.
+
+**Teststand:** Windows-Build, 123 Community-Prüfungen sowie die bisherigen Display- und Esc-Regressionen bestanden (insgesamt 250.852 Prüfungen). Treiberressourcen und eigenes Icon wurden verglichen; Ansichten aller 31 Modi wurden gerendert. Ein Nutzer mit MacBookPro16,4 meldete nach dem vorherigen Update wieder ein funktionierendes Touch-Bar-Bild. Neue DAW-Verbindungen, physische Helligkeitsänderungen und Mediensteuerung in einzelnen Playern sind noch nicht umfassend auf Hardware getestet. T1/WinUSB bleibt experimentell. Neue Bedientexte sind DE/EN verfügbar; weitere Sprachen verwenden teilweise Englisch als Rückfall.
+
+## Steuerleiste, Favoriten, Musik und Helligkeit bedienen
+
+### Steuerleiste und Favoriten
+
+Rechts öffnet **‹** die Steuerleiste; **›** klappt sie zu. **Medien/System** wechselt die erweiterte Ansicht. Der gewählte Modus bleibt links bedienbar. Rechtsklick auf das Tray-Symbol → **Steuerleiste**: Leiste ein-/ausblenden und bis zu drei Schnellaktionen wählen. Zum Ersetzen zuerst eine Aktion abwählen. Der Aufklappknopf bleibt zusätzlich verfügbar.
+
+**Modus** öffnet Favoriten; **Alle Modi/Favoriten** wechselt die Auswahl. Rechtsklick → **Favoriten** legt fest, was zuerst erscheint. Die Profilauswahl begrenzt weiterhin die angezeigten Modi. Piano und Synth sind unter **Fun**, **Marketing & Kreativ** und **Alles** erreichbar.
+
+### Piano, Synth und MIDI
+
+Piano zeigt zwei Oktaven. Weiße Tasten lassen sich unten, schwarze Tasten oben spielen; beim Gleiten wechselt die Note. **−/+** verschiebt die Oktave, **Sustain** hält Noten. Synth behält seine Ribbon-Bedienung. Im Menü **MIDI / Instrumente** sind Ausgang, Eingang, Kanal, lokaler Klang und **Alle Noten aus (Panic)** wählbar. Ohne MIDI-Port funktionieren die lokalen Instrumentklänge weiter. Ein API-Schlüssel ist dafür nicht nötig.
+
+Für eine DAW-Verbindung:
+
+1. Einen Windows-MIDI-Port bereitstellen, etwa über einen separat installierten virtuellen MIDI-Port-Anbieter wie [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). BarX installiert keinen zusätzlichen MIDI-Treiber. Kompatibilität des Anbieters mit deiner Windows-Version prüfen; er muss laufen, solange seine Ports gebraucht werden.
+2. Zum Beispiel **BarX Out** erstellen. In BarX **MIDI-Ausgang → BarX Out** wählen; in Ableton Live oder FL Studio denselben Port als Eingang aktivieren und auf ein Instrument routen. Piano/Synth verwenden den gewählten Kanal (Standard 1), Standard-Anschlagstärke 100. `MidiVelocity` in den Einstellungen erlaubt 1–127.
+3. Optional für die Gegenrichtung einen **zweiten** Port, zum Beispiel **BarX In**, erstellen. DAW-Ausgang auf diesen Port legen und in BarX als **MIDI-Eingang** wählen. Piano/Synth empfangen auf dem gewählten Kanal; DJ nutzt Deck A–D auf Kanal 1–4, Crossfader auf Kanal 1. Der Eingang ist standardmäßig aus. Ein- und Ausgang getrennt halten und DAW-MIDI-Thru-Schleifen vermeiden.
+4. Bei DAW-Klangerzeugung **Lokalen Instrumentklang abspielen** abwählen. Bei hängenden Noten **Alle Noten aus (Panic)** wählen. Modus-/Portwechsel und abgebrochene Touch-Eingaben schalten BarX-Noten ab.
+
+DJ behält seine vorhandenen Tastaturzuordnungen. Eine bisherige MIDI-Portvorgabe aus `dj-tasten.txt` wird beim Öffnen von DJ unter **Automatisch** weiter berücksichtigt; eine ausdrückliche Auswahl im MIDI-Menü hat Vorrang. MIDI wird für nicht per Taste belegte Aktionen verwendet; die BarX-Sampler-Pads senden auch mit lokalem Klang. Sampler-Noten und CC-Nummern stehen in `dj-tasten.txt` beziehungsweise der dortigen MIDI-Beschreibung. Eine DAW-Zuordnung bleibt erforderlich; BarX bringt kein Ableton-/FL-Studio-Projekt mit.
+
+### Medien und Helligkeit
+
+In der erweiterten **Medien**-Ansicht: Zurück/Play/Weiter, ±10s und die Position im Titel antippen oder ziehen. Ohne Windows-Mediensitzung verwenden Transporttasten normale Medientasten; es gibt dann keine Suchleiste. Bietet ein Player kein Suchen an, wird das angezeigt. Im Visualizer sind **Stil** und **Medien** getrennte Schaltflächen; Medien öffnet dieselbe Steuerleiste.
+
+In **System** regeln **Bild −/+** den Bildschirm, **Tasten −/+** die Tastaturbeleuchtung und **Ton −/+ / Stumm** die Lautstärke. Helligkeit ändert sich in 10-Prozent-Schritten. Bildschirmsteuerung setzt die Windows-WMI-Helligkeitsschnittstelle des internen Panels voraus; externe Monitore ohne diesen Anbieter werden nicht gesteuert. Tastaturlicht verwendet ausschließlich die erkannte Apple-T2-Backlight-HID-Schnittstelle mit passendem Berichtslayout. Ein fremder SMC-Treiber wird dafür nicht installiert. Andere Geräte können diese Funktion nicht unterstützen. Beim Start wird keine Helligkeit geschrieben; Änderungen erfolgen erst per Tipp. Der ursprüngliche Tastaturlicht-Powerstatus kann nicht zuverlässig gelesen werden, daher kann der erste Tipp das Licht einschalten.
+
+BarX macht die Touch Bar deines Intel-MacBook Pro mit Touch Bar unter Windows zu einem eigenen kleinen Bildschirm mit Touch – mit 31 Modi für Studium, Business, Office, Marketing und Fun.
 
 ## Neu in Beta V4.4: Update für alle unterstützten Modelle
 
@@ -12,7 +51,7 @@ BarX macht die Touch Bar deines MacBook Pro (2018, T2) unter Windows zu einem ei
 - **Auflösung auswählbar:** Rechtsklick → **Touch-Bar-Auflösung (DFR)** → Automatisch, 2008 × 60 oder 2170 × 60. Eine manuelle Änderung gilt nach dem Beenden und erneuten Starten von BarX.
 - **Zusätzliche Korrektur für 16-Zoll-Modelle:** Die DFR-Ausgabe erkennt `MacBookPro16,1` und `MacBookPro16,4` und verwendet **2008 × 60** statt pauschal 2170 × 60 Pixel. Das vollständige Bild wird horizontal angepasst; die rechten Bedienelemente bleiben erhalten. Die Größenabweichung ist im [DFR-Host für das 16-Zoll-Modell](https://github.com/Naozumi520/mbp16-DFRContentHost) dokumentiert.
 
-**Teststand:** Windows-Build, Treiber-Prüfsummen, beide Ausgabegrößen einschließlich vollständigem rechten Bildrand sowie Esc-/Touch-/Einstellungsregressionen wurden geprüft. Der Test am betroffenen MacBookPro16,4 mit Windows 11 steht aus. Die Größenkorrektur behebt einen belegten Kompatibilitätsfehler im Code; sie ist noch keine Bestätigung, dass der gemeldete schwarze Bildschirm damit behoben ist. T1 und der WinUSB-Pfad wurden durch diesen DFR-Fix nicht zusätzlich validiert.
+**Teststand:** Windows-Build, Treiber-Prüfsummen, beide Ausgabegrößen einschließlich vollständigem rechten Bildrand sowie Esc-/Touch-/Einstellungsregressionen wurden geprüft. Der betroffene Nutzer mit MacBookPro16,4 meldete anschließend eine erfolgreiche Installation und ein funktionierendes Touch-Bar-Bild. Das ist eine Nutzerrückmeldung und keine umfassende Hardwarevalidierung. T1 und der WinUSB-Pfad wurden durch diesen DFR-Fix nicht zusätzlich validiert.
 
 Wenn die Leiste schwarz bleibt, bitte Version V4.4, den Status im Vorschaufenster und `display.log` melden. Keine Einstellungsdatei mit API-Schlüssel mitsenden.
 
@@ -45,7 +84,7 @@ Außerdem: **esc lange drücken** zeigt F1–F12; Menüpunkt **„Touch-Bar-Trei
 
 ## Installation – ein Klick
 
-1. **`BarX-Beta-V4.4-Setup.exe`** doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
+1. **`BarX-Beta-V4.5-Setup.exe`** doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
 2. Im Fenster **„Touch Bar einrichten“** auf **„Alles einrichten“** klicken und die Administrator-Abfrage bestätigen. BarX
    - installiert sich nach `%LocalAppData%\Programs\BarX` (Startmenü, Desktop-Verknüpfung, startet mit Windows),
    - schaltet bei Bedarf den Windows-Testmodus ein,
@@ -86,7 +125,7 @@ Protokoll der Treiber-Installation: `C:\ProgramData\BarX\installation.log`
 - **Office:** Zwischenablage, Textbausteine, Zeichen, Scrollen, Meeting, Tag, Ruhe-Ampel, Fokus, KI, Benachrichtigungen, System
 - **Marketing & Kreativ:** Zeichen & Emojis, Zeichenzähler, Farbpipette, Zwischenablage, Textbausteine, KI, Präsentation, Abstimmung, Soundboard, Kurse, Benachrichtigungen
 - **Fun:** Feuerwerk, Haustier, Synth, Ambilight, Visualizer, Wetter, Pausen-Spiele, Soundboard
-- **Alles:** alle 30 Modi
+- **Alles:** alle 31 Modi
 
 ## Die Modi
 - **Präsentation** – startet automatisch bei PowerPoint-Bildschirmpräsentation: Folien-Vorschau zum Antippen, ◀ ▶, Fortschritt, Bildschirm schwarz, Redezeit-Timer (tippen = Zielzeit, lange = Reset). **Notizen** = Teleprompter mit deinen Sprechernotizen. ◀ ▶ funktionieren auch in Browser/PDF.

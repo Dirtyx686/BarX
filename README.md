@@ -1,11 +1,11 @@
-# BarX — Beta V4.4
-**Garage Lab AI · Touch Bar for Windows / Boot Camp · Version 0.9.4.4**
+# BarX — Beta V4.5
+**Garage Lab AI · Touch Bar for Windows / Boot Camp · Version 0.9.4.5**
 
-[Deutsch](README_DE.md) · **English** · [Download Beta V4.4](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.4-beta)
+[Deutsch](README_DE.md) · **English** · [Download Beta V4.5](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.5-beta)
 
 ![BarX overview — generated demonstration mockup](docs/images/cover-en.png)
 
-BarX turns the Touch Bar of an Intel MacBook Pro running Windows into a configurable display with touch input: **30 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
+BarX turns the Touch Bar of an Intel MacBook Pro running Windows into a configurable display with touch input: **31 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
 
 ## Beta / disclaimer
 
@@ -19,7 +19,7 @@ On T2 MacBooks the bundled driver requires Windows test-signing mode and Secure 
 - Presentation controls and speaker notes; meeting controls and microphone level.
 - Clipboard history, text snippets, symbols, character counter and scrolling.
 - Focus timer, flashcards, deadlines, day timeline and project time tracking.
-- Fireworks, virtual pet, ribbon synth, ambilight and music visualizer.
+- Fireworks, virtual pet, piano, MIDI ribbon synth, ambilight and music visualizer.
 - Weather, market ticker, soundboard and small games.
 - Optional Claude text actions with your own Anthropic API key. Selected text is sent to Anthropic; results wait for an explicit insert/copy action. API usage may incur charges. The key is stored encrypted with Windows DPAPI.
 
@@ -33,25 +33,26 @@ The **AI Text** mode is available in the **Marketing & Creative**, **Study**, **
 3. Select text in an application, open **AI Text** and tap an action such as Shorten, Correct or Translate.
 4. Review the result and choose **Paste**, **Copy** or **Discard**. If you switched windows, check the destination before pasting.
 
-**Privacy:** Selected text is sent to Anthropic for processing. The key is stored encrypted as `dpapi:…` in `%AppData%\BarX\settings.json`. Existing plaintext keys are migrated at startup and removed from settings backups and older settings copies. Do not share settings or backups. After moving to another PC or Windows account, enter the key again. Without a key, the other 29 modes remain available. An AI action opens the key dialog; cancelling sends no request to Anthropic.
+**Privacy:** Selected text is sent to Anthropic for processing. The key is stored encrypted as `dpapi:…` in `%AppData%\BarX\settings.json`. Existing plaintext keys are migrated at startup and removed from settings backups and older settings copies. Do not share settings or backups. After moving to another PC or Windows account, enter the key again. Without a key, the other 30 modes remain available. An AI action opens the key dialog; cancelling sends no request to Anthropic.
 
-## New in Beta V4.4: update for all supported models
+## New in Beta V4.5: community update for all supported models
 
-**This update is intended for all models supported by BarX.** The Escape option and diagnostics are available across supported models. V4.4 additionally includes a targeted panel-size correction for the 16-inch models listed below.
+- **Expandable control strip:** Up to three configurable quick actions and an expand button stay on the right. Access screen brightness, keyboard backlight, volume and media beside your current mode. The strip is optional.
+- **Less crowded navigation:** The mode picker starts with favorites. **All modes** opens the full list; edit favorites from the tray menu.
+- **Piano:** Two octaves with white and black keys, octave controls, sustain and an original locally generated sound. BarX now has **31 modes**.
+- **MIDI for Piano, Synth and DJ:** Choose MIDI output and input in the tray menu. Piano and Synth send and receive notes; DJ sends pads/controllers and receives sampler notes, crossfader and filter values. Incoming data is never echoed back. Virtual MIDI ports can connect BarX to DAWs such as Ableton Live or FL Studio; see the guide.
+- **Dim screen and keyboard:** Separate minus/plus controls in the expanded strip. Screen brightness requires a Windows brightness provider; keyboard backlight requires the matching Apple T2 HID interface. Unsupported devices display a message.
+- **Persistent media controls:** Previous, play/pause, next, ±10 seconds and a seek bar with timestamps remain beside Piano, Visualizer or another mode. Titles and timelines use Windows media sessions. Seeking is available only when the player permits it.
+- **Previous features included:** Hide Escape, Fn access, 2008/2170-pixel output and display logging remain included. Existing BarX branding and own app icon are preserved.
 
-- **Hide Escape:** Right-click → **Hide Escape key**. The choice is saved; Mode and content move left. Escape remains visible by default.
-- **Function keys remain available:** Hold Fn or, with Escape hidden, **long-press Mode**; long-press again to return.
-- **Display diagnostics:** Right-click → **Open Touch Bar log** opens `%AppData%\BarX\display.log`. It records the model, Windows build, detected drivers and transfer errors. Opening a driver initially shows a checking status; submitted frames receive a separate status.
-- **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
-- **Additional correction for 16-inch models:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
-
-**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. Testing on the affected MacBookPro16,4 running Windows 11 is still pending. The size correction addresses a documented compatibility defect in the code; it does not yet confirm that the reported black Touch Bar is resolved. This DFR fix does not add hardware validation for T1 or the WinUSB path.
-
-If the bar stays black, please report version V4.4, the preview-window status and `display.log`. Do not send a settings file containing an API key.
+**Verification:** Windows build, 123 community checks and the previous display/Escape regression checks passed (250,852 checks in total). Embedded driver resources and the original icon were compared; all 31 modes were rendered. A MacBookPro16,4 user reported a working Touch Bar display after the previous update. New DAW routing, physical brightness changes and media control in individual players have not been comprehensively hardware-tested. T1/WinUSB remains experimental. New control text is available in DE/EN; other languages partly fall back to English.
 
 ## Preview
 
-These images are **generated demo mockups with sample data**, not photographs of a hardware test.
+![Piano and media — actual application render with sample data](docs/images/v45-piano-media-en.png)
+![Visualizer and media — actual application render with sample data](docs/images/v45-visualizer-media-en.png)
+
+The V4.5 strips above are actual application renders with sample data. The older images below are **generated demo mockups**. None are photographs of a hardware test.
 
 ![Color picker](docs/images/color-picker-en.png)
 ![Touch Bar pet](docs/images/pet-en.png)
@@ -62,6 +63,8 @@ These images are **generated demo mockups with sample data**, not photographs of
 
 ## Tested hardware and current status
 
+A MacBookPro16,4 user subsequently reported successful installation and a working display after the V4.4 correction. The new V4.5 hardware features still need independent testing.
+
 Earlier developer testing reported BarX running on **MacBookPro15,1**, with a live test already running for approximately **two hours** when Beta V3 was prepared. This is a developer-reported smoke test, not comprehensive validation of every feature.
 
 The previous Beta V4 build was rebuilt on Windows; embedded driver hashes, all 22 additional language packs (386 entries each), and a DPAPI encryption/decryption self-test passed. Hardware installation and sleep/wake behavior were not retested for this update.
@@ -70,7 +73,7 @@ T1 (2016/2017) support and its WinUSB-first setup path remain **untested**. Do n
 
 ## Install
 
-1. Download [BarX-Beta-V4.4-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.4-beta/BarX-Beta-V4.4-Setup.exe).
+1. Download [BarX-Beta-V4.5-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.5-beta/BarX-Beta-V4.5-Setup.exe).
 2. Start it and choose **Set up everything**; approve the administrator prompt when required.
 3. Follow the setup checklist and restart when prompted. For T2 devices, follow the guide for Secure Boot and test-signing requirements.
 4. Choose a profile. Right-click the tray icon for preview, settings, language and driver options.
@@ -83,7 +86,7 @@ Keep an alternative way to enter Escape available while testing. Long-press Esca
 
 - All 24 official EU interface languages and DPAPI-protected API keys.
 - Setup retries, atomic settings backups, explicit AI result actions and time tracking independent of frame rate.
-- The current local DJ mode is included, bringing the total to 30 modes.
+- DJ, Hide Escape, Fn access, model-aware DFR output and display logging remain included.
 
 ## Distribution and credits
 

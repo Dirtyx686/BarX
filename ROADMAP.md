@@ -1,6 +1,16 @@
 # BarX – Stand & Roadmap
 
-_Stand: 11.12.2026 · Version: **Beta V4.4** (0.9.4.4), allgemeines Beta-Update_
+_Stand: 11.12.2026 · Version: **Beta V4.5** (0.9.4.5), Community-Update_
+
+## Stand Beta V4.5 / V4.5 status
+
+- [x] Optionale kompakte/erweiterte Steuerleiste, Favoriten und alle Modi erreichbar. / Optional compact/expanded strip, favorites and full mode access.
+- [x] Piano mit eigenem Klang, MIDI-Noten für Piano/Synth, MIDI-Sampler/CC für DJ. / Original piano sound, Piano/Synth MIDI notes and DJ sampler/CC routing.
+- [x] Windows-Medientitel, Transport und freigegebene Zeitleiste neben dem aktuellen Modus. / Windows media titles, transport and supported seeking beside the current mode.
+- [x] Bildschirmhelligkeit über Windows und Tastaturlicht über passende Apple-T2-HID-Berichte. / Windows screen brightness and matching Apple T2 keyboard-backlight HID reports.
+- [x] DE/EN-Bedienung und Anleitung; 123 neue Tests plus Display-/Esc-Regressionsprüfungen. / DE/EN controls and guides; 123 new tests plus display/Escape regressions.
+- [ ] Echte MIDI-Verbindung mit Ableton Live und FL Studio, Hardwarehelligkeit und Player-Kompatibilität prüfen. / Verify real Ableton Live and FL Studio routing, physical brightness and player compatibility.
+- [ ] Weitere Geräte, T1/WinUSB und wiederholtes Standby/Aufwachen prüfen. / Test additional devices, T1/WinUSB and repeated sleep/wake.
 
 ## Stand Beta V4.4 (Update für alle unterstützten Modelle)
 
@@ -9,7 +19,7 @@ V4.4 ist für alle unterstützten Modelle vorgesehen. Die Esc-Option und Diagnos
 - Manuelle DFR-Auflösung, Display-Protokoll und Status nach erstem gesendeten Bild ergänzt.
 - Esc-Ausblendung und F-Tasten-Zugriff aus V4.3 enthalten; DJ-Modus aus dem lokalen Stand enthalten.
 - Windows-Build, Treiber-Prüfsummen und beide Regressionstests bestanden.
-- [ ] Rückmeldung vom betroffenen MacBookPro16,4: Bild, Touch, Fn und Neustart/Standby prüfen. Der schwarze Bildschirm ist auf diesem Gerät noch nicht als behoben bestätigt.
+- [x] Nutzer mit MacBookPro16,4 meldet nach dem V4.4-Update erfolgreiche Installation und wieder sichtbare Touch Bar. Vollständige Touch-/Fn-/Standby-Prüfung bleibt offen.
 
 ## Stand Beta V4 (24 Sprachen + Sicherheit)
 - **Alle 24 EU-Amtssprachen:** Sprachpakete `lang/lang.xx.txt` (Deutsch → TAB → Übersetzung) als eingebettete Ressourcen; 386 App-Texte je Sprache, Rückfall Englisch, dann Deutsch. Sprache folgt Windows, sonst Englisch; Menü „Sprache / Language“ mit 24 Einträgen. Bilder und Anleitungen: DE + EN.
@@ -61,7 +71,7 @@ V4.4 ist für alle unterstützten Modelle vorgesehen. Die Esc-Option und Diagnos
 - [ ] Neue Übersetzungen von Muttersprachlern prüfen lassen.
 - [ ] V4 auf dem MacBook testen (Einrichtung, Sprache umschalten, KI-Einfügen).
 - [ ] T1-Macs testen.
-- [ ] Mac-Ideen: App-spezifische Leisten, Control Strip mit Slidern, QuickType-Vorschläge, Dock („Pock“), Touch-Bar-Editor, Screenshot der Leiste, Zoom, Widgets.
+- [ ] Mac-Ideen: App-spezifische Leisten, zusätzliche Helligkeits-Slider, QuickType-Vorschläge, Dock („Pock“), Touch-Bar-Editor, Screenshot der Leiste, Zoom, Widgets.
 - [ ] Bunte Emojis (Direct2D/DirectWrite nötig).
 - [ ] Optional: Microsoft-Signatur für Testmodus-freie Version.
 - [ ] Nicht möglich: Touch ID unter Windows.

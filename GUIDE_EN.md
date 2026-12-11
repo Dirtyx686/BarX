@@ -1,6 +1,45 @@
-# BarX Beta V4.4 – your Touch Bar on Windows
+# BarX Beta V4.5 – your Touch Bar on Windows
 
-BarX turns the Touch Bar of your MacBook Pro into its own small touch screen on Windows (Boot Camp) – with 30 modes for study, business, office, marketing and fun.
+## New in Beta V4.5: community update for all supported models
+
+- **Expandable control strip:** Up to three configurable quick actions and an expand button stay on the right. Access screen brightness, keyboard backlight, volume and media beside your current mode. The strip is optional.
+- **Less crowded navigation:** The mode picker starts with favorites. **All modes** opens the full list; edit favorites from the tray menu.
+- **Piano:** Two octaves with white and black keys, octave controls, sustain and an original locally generated sound. BarX now has **31 modes**.
+- **MIDI for Piano, Synth and DJ:** Choose MIDI output and input in the tray menu. Piano and Synth send and receive notes; DJ sends pads/controllers and receives sampler notes, crossfader and filter values. Incoming data is never echoed back. Virtual MIDI ports can connect BarX to DAWs such as Ableton Live or FL Studio; see the guide.
+- **Dim screen and keyboard:** Separate minus/plus controls in the expanded strip. Screen brightness requires a Windows brightness provider; keyboard backlight requires the matching Apple T2 HID interface. Unsupported devices display a message.
+- **Persistent media controls:** Previous, play/pause, next, ±10 seconds and a seek bar with timestamps remain beside Piano, Visualizer or another mode. Titles and timelines use Windows media sessions. Seeking is available only when the player permits it.
+- **Previous features included:** Hide Escape, Fn access, 2008/2170-pixel output and display logging remain included. Existing BarX branding and own app icon are preserved.
+
+**Verification:** Windows build, 123 community checks and the previous display/Escape regression checks passed (250,852 checks in total). Embedded driver resources and the original icon were compared; all 31 modes were rendered. A MacBookPro16,4 user reported a working Touch Bar display after the previous update. New DAW routing, physical brightness changes and media control in individual players have not been comprehensively hardware-tested. T1/WinUSB remains experimental. New control text is available in DE/EN; other languages partly fall back to English.
+
+## Using the control strip, favorites, music and brightness
+
+### Control strip and favorites
+
+Tap **‹** on the right to expand, **›** to collapse. **Media/System** switches the expanded page while the selected mode remains on the left. Right-click the tray icon → **Control strip** to show/hide it and choose up to three quick actions. Deselect an action before replacing it. The expand button remains available in addition to those actions.
+
+**Mode** opens favorites; **All modes/Favorites** switches the list. Right-click → **Favorites** chooses what appears first. The selected profile still filters the available modes. Piano and Synth are available in **Fun**, **Marketing & Creative** and **All**.
+
+### Piano, Synth and MIDI
+
+Piano offers two octaves. Play white keys in the lower part and black keys in the upper part; sliding changes notes. **−/+** shifts the octave; **Sustain** holds notes. Synth retains its ribbon controls. The **MIDI / Instruments** menu offers output, input, channel, local sound and **All notes off (Panic)**. Local instrument sounds also work without a MIDI port. No API key is required.
+
+To connect a DAW:
+
+1. Provide a Windows MIDI port, for example through a separately installed virtual MIDI port provider such as [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). BarX does not install another MIDI driver. Check the provider's compatibility with your Windows version; keep it running while its ports are needed.
+2. Create a port such as **BarX Out**. Select **MIDI output → BarX Out** in BarX; enable the same port as an input in Ableton Live or FL Studio and route it to an instrument. Piano/Synth use the selected channel (default 1), default velocity 100. `MidiVelocity` in settings accepts 1–127.
+3. Optionally create a **second** port such as **BarX In** for the opposite direction. Route the DAW output to it and select it as BarX **MIDI input**. Piano/Synth receive on the selected channel; DJ uses channels 1–4 for decks A–D and channel 1 for the crossfader. Input is disabled by default. Keep input and output separate and avoid DAW MIDI-thru loops.
+4. Disable **Play local instrument sound** when using a DAW instrument. Use **All notes off (Panic)** for hanging notes. Mode/port changes and cancelled touch gestures stop BarX notes.
+
+DJ retains its keyboard mappings. An existing MIDI port preference in `dj-tasten.txt` remains a fallback under **Automatic** after opening DJ; an explicit choice in the MIDI menu takes precedence. MIDI is used for actions without a keyboard binding; BarX sampler pads also send MIDI when local sound is enabled. Sampler notes and controller numbers are described in `dj-tasten.txt` and its MIDI section. DAW mapping is still required; no Ableton or FL Studio project is bundled.
+
+### Media and brightness
+
+The expanded **Media** page provides previous/play/next, ±10s and a timeline you can tap or drag. Without a Windows media session, transport uses standard media keys and no seeking is available. If a player does not expose seeking, the strip says so. Visualizer has separate **Style** and **Media** buttons; Media opens the same strip.
+
+On **System**, **Screen −/+** controls the display, **Keys −/+** the keyboard backlight, and **Vol −/+ / Mute** the volume. Brightness changes in 10-percentage-point steps. Screen control requires the internal panel's Windows WMI brightness interface; external monitors without this provider are not controlled. Keyboard backlight uses only the detected Apple T2 backlight HID interface with the expected report layout. No third-party SMC driver is installed for it. Other devices may not support this feature. Startup does not write brightness; only a tap changes it. The original keyboard-light power state cannot be reliably read, so the first tap may turn the light on.
+
+BarX turns the Touch Bar of your MacBook Pro into its own small touch screen on Windows (Boot Camp) – with 31 modes for study, business, office, marketing and fun.
 
 BarX speaks all 24 official EU languages and starts in your Windows language (otherwise English). Switch any time: right-click the BarX icon → **Sprache / Language**.
 
@@ -14,7 +53,7 @@ BarX speaks all 24 official EU languages and starts in your Windows language (ot
 - **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
 - **Additional correction for 16-inch models:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
 
-**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. Testing on the affected MacBookPro16,4 running Windows 11 is still pending. The size correction addresses a documented compatibility defect in the code; it does not yet confirm that the reported black Touch Bar is resolved. This DFR fix does not add hardware validation for T1 or the WinUSB path.
+**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. The affected MacBookPro16,4 user subsequently reported successful installation and a working Touch Bar display. This is a user report, not comprehensive hardware validation. This DFR fix does not add hardware validation for T1 or the WinUSB path.
 
 If the bar stays black, please report version V4.4, the preview-window status and `display.log`. Do not send a settings file containing an API key.
 
@@ -46,7 +85,7 @@ If the bar stays black, please report version V4.4, the preview-window status an
 Also: **long-press esc** shows F1–F12; menu item **“Reassign Touch Bar driver …”** if the bar stays black.
 
 ## Installation – one click
-1. Double-click **`BarX-Beta-V4.4-Setup.exe`**. (An older running BarX is closed automatically.)
+1. Double-click **`BarX-Beta-V4.5-Setup.exe`**. (An older running BarX is closed automatically.)
 2. In the **“Set up Touch Bar”** window click **“Set up everything”** and confirm the administrator prompt. BarX
    - installs itself to `%LocalAppData%\Programs\BarX` (Start menu, desktop shortcut, starts with Windows),
    - turns on Windows test mode if needed,
@@ -84,7 +123,7 @@ The checklist in the window always shows what's done. Open it again: right-click
 - **Office:** Clipboard, snippets, characters, scrolling, meeting, day, quiet light, focus, AI, notifications, system
 - **Marketing & Creative:** characters & emojis, character counter, color picker, clipboard, snippets, AI, presentation, poll, soundboard, prices, notifications
 - **Fun:** Fireworks, pet, synth, Ambilight, visualizer, weather, break games, soundboard
-- **Everything:** all 30 modes
+- **Everything:** all 31 modes
 
 ## The modes
 - **Presentation** – starts automatically with a PowerPoint slide show: tap slide previews, ◀ ▶, progress, black screen, talk timer. **Notes** = teleprompter with your speaker notes. ◀ ▶ also work in browsers/PDFs.
