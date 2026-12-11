@@ -1,0 +1,97 @@
+#!/usr/bin/python3 -I
+"""Bring up the internal Apple Touch Bar DRM display after T2 enumeration."""
+
+import time
+from fnmatch import fnmatchcase
+from pathlib import Path
+
+
+def attribute(path):
+    try:
+        return path.read_text().strip()
+    except FileNotFoundError:
+        return ""
+
+
+def touchbar(usb):
+    for device in usb.joinpath("devices").glob("*"):
+        if attribute(device / "idVendor") == "05ac" and attribute(device / "idProduct") == "8302":
+            return device
+    return None
+
+
+def display_interface(device):
+    for interface in device.glob(f"{device.name}:2.*"):
+        # Match the display function of 05ac:8302, alongside its separate HID function.
+        if fnmatchcase(attribute(interface / "modalias"), "usb:v05ACp8302d*ic10isc00ip00in01"):
+            return interface
+    return None
+
+
+def drm_card(interface):
+    driver = interface / "driver"
+    if driver.is_symlink() and driver.resolve().name == "appletbdrm":
+        for card in interface.joinpath("drm").glob("card*"):
+            if card.name[4:].isdigit() and (card / "dev").is_file():
+                return card
+    return None
+
+
+def select_display_mode(device):
+    configuration = device / "bConfigurationValue"
+    if attribute(configuration) not in ("0", ""):
+        configuration.write_text("0\n")
+    configuration.write_text("2\n")
+
+
+def bring_up(sysfs=Path("/sys"), timeout=45):
+    usb = sysfs / "bus/usb"
+    bind = usb / "drivers/appletbdrm/bind"
+    deadline = time.monotonic() + timeout
+    delay = 1
+    bind_attempts = 0
+    cycled = False
+    previous_message = None
+    while True:
+        try:
+            interface = None
+            device = touchbar(usb)
+            if device is None:
+                message = "Waiting for USB device 05ac:8302"
+            elif attribute(device / "bConfigurationValue") != "2":
+                select_display_mode(device)
+                message = f"Selected USB display configuration on {device.name}"
+            elif (interface := display_interface(device)) is None:
+                message = f"Waiting for the display interface on {device.name}"
+            elif (interface / "driver").is_symlink():
+                message = f"Waiting for the DRM card on claimed interface {interface.name}"
+            elif not bind.is_file():
+                message = "Waiting for the appletbdrm driver"
+            elif bind_attempts >= 3 and not cycled:
+                # Some T2 firmware only starts answering after a late re-enumeration.
+                cycled = True
+                select_display_mode(device)
+                message = f"Re-selected display mode on {device.name} after unsuccessful probes"
+            else:
+                bind_attempts += 1
+                bind.write_text(f"{interface.name}\n")
+                message = f"Requested appletbdrm probe of {interface.name} (attempt {bind_attempts})"
+            if interface is not None and (card := drm_card(interface)) is not None:
+                print(f"Touch Bar display ready on {interface.name} as {card.name}", flush=True)
+                return True
+        except OSError as error:
+            message = f"Touch Bar setup pending: {error}"
+
+        if message != previous_message:
+            print(message, flush=True)
+            previous_message = message
+        remaining = deadline - time.monotonic()
+        if remaining <= 0:
+            print("Timed out waiting for the Touch Bar DRM card", flush=True)
+            return False
+        time.sleep(min(delay, remaining))
+        delay = min(delay * 2, 4)
+
+
+if __name__ == "__main__":
+    raise SystemExit(0 if bring_up() else 1)

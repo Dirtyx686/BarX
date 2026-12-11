@@ -1,5 +1,8 @@
 # BarX Beta V4.5 – deine Touch Bar unter Windows
 
+Ubuntu 24.04 wird ebenfalls unterstützt. Die native Linux-Installation und Bedienung stehen in der [Ubuntu-Anleitung](Ubuntu/README.md). Die nachfolgenden Treiber- und Boot-Camp-Schritte gelten für Windows.
+
+
 ## Neu in Beta V4.5: Community-Update für alle unterstützten Modelle
 
 - **Aufklappbare Steuerleiste:** Rechts bleiben bis zu drei frei wählbare Schnellaktionen plus Aufklappknopf sichtbar. Bildschirm, Tastaturlicht, Lautstärke und Medien lassen sich neben dem aktuellen Modus bedienen. Die Leiste ist optional.

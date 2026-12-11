@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Рекорд 
+  ·  Profil: 	  ·  Профил: 
+  · bis 	  · до 
+ (automatisch)	 (автоматично)
+ Finger)	 пръста)
+ Karten	 карти
+ Marker gesetzt	 маркер поставен
+ Min	 мин
+ Min Pause – Lust auf ein Spiel?	 мин почивка – една игра?
+ Punkte gefangen!	 точки хванати!
+ Punkte – Leertaste/Tippen für Neustart	 точки – интервал/докосни за ново начало
+ Std	 ч
+ Tage 	 дни 
+ Uhr	
+ Wörter	 думи
+ Wörter! 🎉	 думи! 🎉
+ beim Zuweisen (Touch Bar 	 при присвояване (Touch Bar 
+ frei	 свободно
+ gefangen – tippen für neue Runde	 хванати – докосни за нов рунд
+ gemerkt	 запазено
+ kopiert	 копирано
+ läuft	 тече
+ min erkannt – nicht gezählt	 мин засечени – не се броят
+ pausiert	 на пауза
+ zurückgesetzt	 нулирано
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP за думи, Pomodoro и галене
+ · tippen zum Wechseln	 · докосни за смяна
+ – Blitz! ⚡	 – светкавица! ⚡
+(Autor et al., Jahr)	(Автор и др., година)
+(Autor, Jahr)	(Автор, година)
+(Autor, Jahr, S. )	(Автор, година, с. )
+(ebd., S. )	(пак там, с. )
+(vgl. Autor, Jahr, S. )	(срв. Автор, година, с. )
+Abgaben	Срокове
+Abstimmung	Анкета
+Abstimmung zurückgesetzt	Анкетата е нулирана
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Заявката за администратор е отказана – без администраторски права драйверът не може да се инсталира.
+Aktualisiere …	Обновяване …
+Alle Modi freigeschaltet	Всички режими отключени
+Alles	Всичко
+Alles einrichten	Настрой всичко
+Als Nächstes: 	Следва: 
+Ampel: automatisch	Светофар: автоматично
+Angeheftet	Закачено
+Audio nicht verfügbar	Звукът не е наличен
+Automatisch: Meeting	Автоматично: Среща
+Automatisch: Präsentation	Автоматично: Презентация
+Autsch! 	Ох! 
+Balken	Стълбове
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX разпознава устройството ти и настройва само нужното (драйверът е включен).\nПотвърждаваш заявката за администратор най-много веднъж.
+BarX installieren	Инсталирай BarX
+BarX installiert	BarX е инсталиран
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX е инсталиран. Без Touch Bar прозорецът за преглед показва лентата на екрана.
+BarX läuft	BarX работи
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX вече работи (иконата долу вдясно в лентата на задачите).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX работи в режим на преглед – не са нужни драйвер и тестов режим
+BarX – Einstellungen	BarX – Настройки
+BarX – Touch Bar einrichten	BarX – Настройка на Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar за Windows
+BarX – Touch-Bar-Vorschau	BarX – Преглед на Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – За какво използваш Touch Bar?
+BarX – nicht gespeichert	BarX – не е запазено
+Baustein gelöscht	Текстовият блок е изтрит
+Beat-Feuerwerk	Фойерверки в ритъм
+Beenden	Изход
+Benachrichtigungen	Известия
+Bild	Изображение
+Bilder kann man nicht anheften	Изображенията не могат да се закачат
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Въведи API ключ в настройките (AnthropicKey)
+Bitte nicht stören	Не безпокойте
+Bitte nur kurz	Само ако е бързо
+Claude schreibt: 	Claude пише: 
+Countdown neu berechnet	Обратното броене е преизчислено
+Danke	Благодаря
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Пакетът на драйвера все още е регистриран в Windows (pnputil /enum-drivers).
+Dein Redeanteil	Твоят дял в разговора
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Драйверът не можа да бъде присвоен на Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Драйверът не можа да бъде добавен към Windows.
+Die Datei ist leer.	Файлът е празен.
+Die Einstellungsdatei ist fehlerhaft:\n	Файлът с настройки е невалиден:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) не реагира без тестов режим.\n\nДа премина ли към резервното решение с драйвер + тестов режим? (След това рестартирай.)
+Die Treiberdateien konnten nicht entpackt werden.	Файловете на драйвера не можаха да бъдат разархивирани.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Говориш вече 3 минути без прекъсване – да зададеш ли въпрос на групата?
+Du redest – bist aber stumm!	Говориш – но микрофонът ти е заглушен!
+Einfügen	Постави
+Einfügen (anderes Fenster!)	Постави (друг прозорец!)
+Einrichtung fehlgeschlagen.	Настройката не бе успешна.
+Einstellungen bearbeiten …	Редактирай настройките …
+Einstellungen geladen	Настройките са заредени
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Настройките не можаха да се запазят (заключен файл?): 
+Einstellungen konnten nicht gespeichert werden: 	Настройките не можаха да се запазят: 
+Einstellungen neu laden	Презареди настройките
+Emojis, Zeichenzähler, Farbpipette, Social	Емоджи, брояч на знаци, пипета за цвят, социални мрежи
+Ende: 	Край: 
+Entfernen fehlgeschlagen.	Премахването не бе успешно.
+Entfernt. Jetzt neu starten?	Премахнато. Рестартиране сега?
+Erledigt – die Touch Bar ist aktiv.	Готово – Touch Bar е активен.
+Erledigt. Jetzt neu starten?	Готово. Рестартиране сега?
+Erneut versuchen	Опитай отново
+Erst Text markieren	Първо маркирай текст
+Erst Text markieren, dann + tippen	Първо маркирай текст, после докосни +
+Erst Text markieren, dann Aktion tippen	Първо маркирай текст, после докосни действие
+F-Tasten (esc tippen = zurück)	F клавиши (докосни esc = назад)
+F-Tasten aus	F клавишите са изключени
+Fang den Punkt	Хвани точката
+Farbpipette	Пипета за цвят
+Farbsättigung ×	Наситеност ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Обобщи текста като кратък списък с точки (редове, започващи с •).
+Fehler	Грешка
+Fehler: 	Грешка: 
+Feuerwerk	Фойерверки
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Фойерверки, любимец, синтезатор, Ambilight, музика
+Fn halten	Задръж Fn
+Fokus	Фокус
+Fokus starten	Започни фокус
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Фокус, записки от лекции, карти, срокове, цитати
+Folie {0} / {1}	Слайд {0} / {1}
+Folie – / –	Слайд – / –
+Formeller	По-официално
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Пренапиши текста по-любезно и по-топло, без да го удължаваш.
+Formuliere den Text professionell und formell (Business-Ton).	Пренапиши текста в професионален, официален делови тон.
+Frei – sprich mich an 🙂	Свободен – заговори ме 🙂
+Freundlicher	По-любезно
+Gelöst	Решено
+Gerät	Устройство
+Gerät: 	Устройство: 
+Gespeichert: 	Запазено: 
+Gewitter	Гръмотевична буря
+Gewusst	Знаех
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Върни текста непроменен и добави на нов ред 5 подходящи хаштага.
+Gleiten	Плъзгане
+Glocke	Звънец
+Hausarbeit	Курсова работа
+Haustier	Любимец
+Hell	Ярко
+Heute gesamt	Днес общо
+Hihi ♥	Хихи ♥
+Huch?!	А?!
+Ich melde mich bis morgen bei Ihnen zurück.	Ще се свържа най-късно утре.
+Intern	Вътрешно
+JETZT!	СЕГА!
+JUHU!!	УРА!!
+Ja	Да
+Jetzt neu starten	Рестартирай сега
+Jetzt: 	Сега: 
+KI-Fehler: 	Грешка на ИИ: 
+KI-Text	ИИ текст
+Karteikarten	Карти
+Kein Ausgabegerät	Няма изходно устройство
+Kein gültiger Inhalt.	Няма валидно съдържание.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Няма срокове – докосни, за да ги въведеш в настройките (\"Deadlines\").
+Keine Antwort erhalten	Не е получен отговор
+Keine Audioausgabe verfügbar	Няма наличен аудиоизход
+Keine Kurse erreichbar	Курсовете не са налични
+Keine Sprechernotizen auf dieser Folie.	Няма бележки към този слайд.
+Keine weiteren Termine heute 🎉	Днес няма повече срещи 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Копирай нещо с Ctrl+C – последните ти текстове, връзки и изображения идват тук. Докосване = постави, задържане = закачи.
+Kopieren	Копирай
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Поправи правописа, граматиката и пунктуацията. Не променяй нищо друго.
+Korrigieren	Коригирай
+Krypto: 	Крипто: 
+Kunde A	Клиент A
+Kunde B	Клиент B
+Kurse	Курсове
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Съкрати значително текста, като запазиш основното послание и тона.
+Kürzen	Съкрати
+Lade Kurse …	Зареждане на курсове …
+Lade Wetter …	Зареждане на времето …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Постави един или няколко пръста на лентата и плъзгай – като Moog лента.
+Live tippen	Писане на живо
+Loopback-Fehler 0x	Грешка loopback 0x
+Los geht's!	Тръгваме!
+Lv 2: Schleife	Ниво 2: Панделка
+Lv 3: Sonnenbrille	Ниво 3: Слънчеви очила
+Lv 4: Krone	Ниво 4: Корона
+MacBook Pro mit T1 (2016/17)	MacBook Pro с T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro с T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Превърни това в увлекателна публикация за LinkedIn/Instagram с кукичка на първия ред и подходящи емоджи.
+Marketing & Kreativ	Маркетинг и творчество
+Markierung	Селекция
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Посочи цвят с мишката → докосни мострата = копирай HEX. Или плъзни пръст тук = вземи проба от ред на екрана.
+Max-Level!	Максимално ниво!
+Maximal	Максимум
+Meetings, Präsentationen, Zeiterfassung, Kurse	Срещи, презентации, отчитане на време, курсове
+Mehr!	Още!
+Meta-Desc.	Мета описание
+MfG	Поздрави
+Mikro an	Микрофон вкл.
+Mikrofon an	Микрофонът е включен
+Mikrofon stumm	Микрофонът е заглушен
+Mit Windows starten	Стартирай с Windows
+Mit freundlichen Grüßen\n	С уважение\n\n
+Mitschrift	Записки от лекции
+Mittag	Обяд
+Mjam!	Ням!
+Modus	Режим
+Nebel	Мъгла
+Nein	Не
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Тук минават новите известия на Windows – включително WhatsApp и др. от телефона, когато \"Phone Link\" е свързан.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Не е запазено – файлът с настройки е невалиден и няма да бъде презаписан. Поправи го и избери „Презареди настройките“.
+Niesel	Ръмеж
+Nochmal	Отново
+Nochmal?	Отново?
+Notizen	Бележки
+Nächstes Accessoire: 	Следващ аксесоар: 
+Ohne Testmodus	Без тестов режим
+Ort \"	Местоположение \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Имаш ли време тази седмица за кратко обаждане? Удобно ми е от вторник до четвъртък.
+Pause	Почивка
+Pause von 	Почивка от 
+Pause vorbei – weiter geht's!	Почивката свърши – продължаваме!
+Pausen-Spiele	Игри за почивка
+Pausiert	На пауза
+Pomodoro geschafft! 	Pomodoro завършен! 
+Pomodoro zurückgesetzt	Pomodoro нулиран
+Profil	Профил
+Profil: 	Профил: 
+Präsentation	Презентация
+Quelle	Източник
+Quelle: 	Източник: 
+Reaktionstest	Тест за реакция
+Rechteck	Правоъгълна
+Redezeit: 	Време за говорене: 
+Regen	Дъжд
+Rekord 	Рекорд 
+Ruhe-Ampel	Светлина за тишина
+Runner (Leertaste)	Бегач (интервал)
+Rückmeldung	Последващ контакт
+SEO-Titel	SEO заглавие
+Scharfe Schrift (halbfett)	Остър текст (полуудебелен)
+Schauer	Превалявания
+Schließen	Затвори
+Schnee	Сняг
+Schneeschauer	Снеговалежи
+Scrollen	Превъртане
+Secure Boot aus	Secure Boot изключен
+Senden fehlgeschlagen (Fehler 	Изпращането не бе успешно (грешка 
+Signatur	Подпис
+Sinus	Синус
+Skala	Гама
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Така изглежда известие на Touch Bar 👋
+Social Post	Публикация
+Spiegel	Огледално
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Игрите се отключват в почивката на Pomodoro 🙂 – започни Pomodoro в режим Фокус, след това са свободни.
+Spielen	Играй
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Езикът ще се приложи при следващото стартиране на BarX. Рестартиране сега?
+Standby – Zeit dazwischen nicht gezählt	Режим на готовност – времето междувременно не се брои
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Стартирай слайдшоу в PowerPoint (F5) – слайдове, бележки и управление се появяват тук. ◀ ▶ работят и в браузъри и PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Стартира автоматично, щом Teams, Zoom и др. използват микрофона.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Меню „Старт“, пряк път на работния плот, стартира с Windows
+Stichpunkte	Точки
+Studium	Учене
+Säge	Трион
+Tag	Ден
+Tagesziel erreicht: 	Дневната цел е постигната: 
+Tagesziel: 	Дневна цел: 
+Team-Call	Екипно обаждане
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Телепромптер: бележките на говорещия се появяват тук по време на презентацията.
+Termin	Среща
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Въведи срещите в \"DayEvents\" (Outlook се чете автоматично)
+Textbausteine	Текстови блокове
+Timer starten	Стартирай таймера
+Timer zurückgesetzt	Таймерът е нулиран
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Пиши навсякъде – всеки клавиш изстрелва искра точно над себе си. Интервал = вълна, Enter = ракета, докосване = фойерверки.
+Tippen = Antwort zeigen	Докосване = покажи отговора
+Tippen zum Starten	Докосни за старт
+Touch Bar als Display aktiv	Touch Bar е активен като дисплей
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar се нуждае от безплатния драйвер (с тестов режим)
+Touch Bar einrichten	Настройка на Touch Bar
+Touch Bar einrichten …	Настрой Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar е открит, но не може да се отвори (грешка 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar в режим F клавиши (Boot Camp) – докосването работи след инсталиране на драйвера
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar работи чрез стандартния драйвер на Windows (WinUSB)
+Touch Bar verbunden	Touch Bar е свързан
+Touch aktiv (	Докосването е активно (
+Touch nicht verfügbar (Fehler 	Докосването не е налично (грешка 
+Touch spiegeln (falls links/rechts vertauscht)	Огледално докосване (ако ляво/дясно са разменени)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Дисплеят на Touch Bar (DFRDisplayKm) не е намерен
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Да премахна ли настройката на Touch Bar? След рестарт Touch Bar отново показва обичайните F клавиши на Boot Camp.
+Touch-Bar-Helligkeit	Яркост на Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Да преинсталирам и присвоя отново драйвера на Touch Bar?\n(Помага, ако лентата остане черна.)
+Touch-Bar-Treiber neu zuweisen …	Присвои отново драйвера на Touch Bar …
+Touch-Digitizer nicht gefunden	Сензорният дигитайзер не е намерен
+Touch-Fehler: 	Грешка при докосване: 
+Treiber	Драйвер
+Treiber entfernen (zurück zu F-Tasten) …	Премахни драйвера (обратно към F клавишите) …
+Treiber installiert und aktiv!	Драйверът е инсталиран и активен!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Драйверът е инсталиран. Рестартирай сега – след това Touch Bar е активен (ако остане черен: рестартирай още веднъж).
+Treiber neu zuweisen	Присвои отново драйвера
+Treiber neu zuweisen oder neu starten	Присвои отново драйвера или рестартирай
+Treiber nicht gefunden	Драйверът не е намерен
+Treiberdatei fehlt im Programm: 	В програмата липсва файл на драйвера: 
+Umgestellt. Jetzt neu starten?	Превключено. Рестартиране сега?
+Ups!	Опа!
+Verwerfen	Отхвърли
+Vielen Dank für Ihre Nachricht! 	Благодаря за съобщението! 
+Vielleicht	Може би
+Vorlesung	Лекция
+Vorschau anzeigen	Покажи прегледа
+Vorstellung	Въведение
+Warte auf Grün …	Изчакай зелено …
+Weiterbildung	Допълнително обучение
+Wetter	Времето
+Wetter nicht erreichbar: 	Времето не е налично: 
+Wiiie!	Ихууу!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Добре дошли в BarX 👋\nИзбери профил – той определя кои режими се появяват на Touch Bar.\nМожеш да го смениш по всяко време с бутона Режим.
+Windows meldet Fehler 0x	Windows съобщава грешка 0x
+Windows-Testmodus	Тестов режим на Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Тестовият режим на Windows не можа да се включи (изключен ли е Secure Boot?).
+Wird beim nächsten Start von BarX übernommen.	Влиза в сила при следващото стартиране на BarX.
+Wofür nutzt du\ndie Touch Bar?	За какво използваш\nTouch Bar?
+Zeichen	Знаци
+Zeichen & Emojis	Знаци и емоджи
+Zeichen · 	знака · 
+Zeichenzähler	Брояч на знаци
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Часовникът тече – маркерите вече съдържат времето на записа
+Zeiterfassung	Отчитане на време
+Zeiterfassung gestoppt	Отчитането на време е спряно
+Zitat „“	Цитат „“
+Zitieren	Цитирай
+Zu früh! Nochmal tippen	Твърде рано! Докосни отново
+Zurück an die Arbeit? :(	Обратно на работа? :(
+Zwischenablage	Клипборд
+Zwischenablage gerade belegt	Клипбордът е зает в момента
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Клипборд, текстови блокове, знаци, превъртане
+Zählen	Броене
+\" nicht gefunden – in den Einstellungen (City) ändern	\" не е намерено – промени в настройките (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nИме Фамилия\nДлъжност | Фирма\nТел. +359 00 000 000
+\nDie bisherige Datei ist unverändert.	\n\nПредишният файл е непроменен.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nОбикновено Secure Boot все още е включен (Помощна програма за сигурност при стартиране → „Без защита“).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nИзключи Secure Boot: рестартирай Mac, като държиш Cmd+R → Помощни програми → Помощна програма за сигурност при стартиране → „Без защита“.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX засега използва стойности по подразбиране и НЯМА да презапише файла ти. Поправи го и избери „Презареди настройките“. Копие:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nЗаредено е последното работещо резервно копие. Невалидният ти файл е тук:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nДа отворя ли файла с настройки сега?
+\n\nErneut versuchen?	\n\n\n\nОпитай отново?
+automatisch · Fokus läuft	автоматично · тече фокус
+automatisch · im Call	автоматично · в разговор
+bcdedit meldet Fehler 	bcdedit съобщава грешка 
+darf an bleiben	може да остане включен
+fertig – BarX zeichnet direkt auf die Leiste	готово – BarX рисува директно върху лентата
+folgt nach der Einrichtung	следва след настройката
+glücklich	щастлив
+in Ordnung	OK
+kein Call	няма разговор
+keine Touch Bar	няма Touch Bar
+leicht bewölkt	частично облачно
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	трябва да е изключен в Помощната програма за сигурност при стартиране (виж по-долу)
+nicht ermittelbar – wird nach dem Neustart geprüft	не може да се определи – проверява се след рестарт
+noch 	остават 
+nur nötig, falls die Ausweichlösung greift	нужно само ако се задейства резервното решение
+pnputil meldet Fehler 	pnputil съобщава грешка 
+wird eingeschaltet (nötig für den freien Treiber)	ще бъде включен (нужен за безплатния драйвер)
+wird nach 	ще бъде копиран в 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	включва се само ако без тестов режим не работи
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	първо без тестов режим – тестов режим само като резерва
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} думи днес
+Übersetze den Text ins Deutsche.	Преведи текста на немски.
+Übersetze den Text ins Englische.	Преведи текста на английски.
+überzogen 	просрочено с 
+← wischen zum Scrollen →	← плъзни за превъртане →
+→ Deutsch	→ немски
+→ Englisch	→ английски
+● Vorlesung starten	● Започни лекция
+⚠ Einstellungen nicht gespeichert	⚠ Настройките не са запазени
+✅ Erledigt	✅ Готово
+✨ Eingefügt	✨ Поставено
+✨ Fertig – „Einfügen“ tippen	✨ Готово – докосни „Постави“
+❓ Nachfragen	❓ Да питам
+❗ Prüfungsrelevant	❗ Важно за изпита
+⭐ Wichtig	⭐ Важно
+🎺 Tusch	🎺 Фанфари
+👏 Applaus	👏 Аплодисменти
+📌 Merken	📌 Да запомня
+🔁 Wiederholen	🔁 Да преговоря
+🔔 Richtig	🔔 Вярно
+🕒 Zeit	🕒 Час
+🥁 Trommelwirbel	🥁 Барабанна дроб
+KI-Schlüssel (API-Key) eingeben …	Въведи ИИ ключ (API ключ) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Въведи своя API ключ на Anthropic. Той се запазва шифрован за твоя акаунт в Windows (DPAPI).
+Speichern	Запази
+Abbrechen	Отказ
+Schlüssel entfernen	Премахни ключа
+API-Schlüssel gespeichert (verschlüsselt)	API ключът е запазен (шифрован)
+API-Schlüssel entfernt	API ключът е премахнат
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API ключът не можа да бъде дешифриран – въведи го отново.
+Sprache	Език

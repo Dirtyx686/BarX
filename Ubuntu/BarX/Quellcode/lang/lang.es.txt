@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Récord 
+  ·  Profil: 	  ·  Perfil: 
+  · bis 	  · hasta 
+ (automatisch)	 (automático)
+ Finger)	 dedos)
+ Karten	 tarjetas
+ Marker gesetzt	 marca añadida
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min de pausa – ¿te apetece un juego?
+ Punkte gefangen!	 puntos atrapados!
+ Punkte – Leertaste/Tippen für Neustart	 puntos – Espacio/tocar para reiniciar
+ Std	 h
+ Tage 	 días 
+ Uhr	
+ Wörter	 palabras
+ Wörter! 🎉	 palabras! 🎉
+ beim Zuweisen (Touch Bar 	 al asignar (Touch Bar 
+ frei	 libre
+ gefangen – tippen für neue Runde	 atrapados – toca para otra ronda
+ gemerkt	 guardado
+ kopiert	 copiado
+ läuft	 en marcha
+ min erkannt – nicht gezählt	 min detectada – no contada
+ pausiert	 en pausa
+ zurückgesetzt	 reiniciado
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP por palabras, Pomodoros y caricias
+ · tippen zum Wechseln	 · toca para cambiar
+ – Blitz! ⚡	 – ¡rayo! ⚡
+(Autor et al., Jahr)	(Autor et al., año)
+(Autor, Jahr)	(Autor, año)
+(Autor, Jahr, S. )	(Autor, año, p. )
+(ebd., S. )	(ibid., p. )
+(vgl. Autor, Jahr, S. )	(cf. Autor, año, p. )
+Abgaben	Plazos
+Abstimmung	Encuesta
+Abstimmung zurückgesetzt	Encuesta reiniciada
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Solicitud de administrador rechazada – sin permisos de administrador no se puede instalar el controlador.
+Aktualisiere …	Actualizando …
+Alle Modi freigeschaltet	Todos los modos desbloqueados
+Alles	Todo
+Alles einrichten	Configurar todo
+Als Nächstes: 	A continuación: 
+Ampel: automatisch	Semáforo: automático
+Angeheftet	Fijado
+Audio nicht verfügbar	Audio no disponible
+Automatisch: Meeting	Automático: Reunión
+Automatisch: Präsentation	Automático: Presentación
+Autsch! 	¡Ay! 
+Balken	Barras
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX detecta tu dispositivo e instala solo lo necesario (controlador incluido).\nConfirmas la solicitud de administrador como mucho una vez.
+BarX installieren	Instalar BarX
+BarX installiert	BarX instalado
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX está instalado. Sin Touch Bar, la ventana de vista previa muestra la barra en pantalla.
+BarX läuft	BarX está en marcha
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX ya está en marcha (icono abajo a la derecha en la barra de tareas).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX funciona en modo vista previa – sin controlador ni modo de prueba
+BarX – Einstellungen	BarX – Ajustes
+BarX – Touch Bar einrichten	BarX – Configurar Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar para Windows
+BarX – Touch-Bar-Vorschau	BarX – Vista previa de la Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – ¿Para qué usas tu Touch Bar?
+BarX – nicht gespeichert	BarX – no guardado
+Baustein gelöscht	Fragmento eliminado
+Beat-Feuerwerk	Fuegos al ritmo
+Beenden	Salir
+Benachrichtigungen	Notificaciones
+Bild	Imagen
+Bilder kann man nicht anheften	Las imágenes no se pueden fijar
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Introduce una clave API en los ajustes (AnthropicKey)
+Bitte nicht stören	No molestar
+Bitte nur kurz	Solo si es rápido
+Claude schreibt: 	Claude está escribiendo: 
+Countdown neu berechnet	Cuenta atrás recalculada
+Danke	Gracias
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	El paquete del controlador sigue registrado en Windows (pnputil /enum-drivers).
+Dein Redeanteil	Tu tiempo de palabra
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	No se pudo asignar el controlador a la Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	No se pudo añadir el controlador a Windows.
+Die Datei ist leer.	El archivo está vacío.
+Die Einstellungsdatei ist fehlerhaft:\n	El archivo de ajustes no es válido:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	La Touch Bar (T1) no responde sin modo de prueba.\n\n¿Cambiar a la alternativa con controlador + modo de prueba? (Reiniciar después.)
+Die Treiberdateien konnten nicht entpackt werden.	No se pudieron extraer los archivos del controlador.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Llevas 3 minutos hablando sin parar – ¿y si haces una pregunta al grupo?
+Du redest – bist aber stumm!	Estás hablando – ¡pero tienes el micro silenciado!
+Einfügen	Pegar
+Einfügen (anderes Fenster!)	Pegar (¡otra ventana!)
+Einrichtung fehlgeschlagen.	La configuración ha fallado.
+Einstellungen bearbeiten …	Editar ajustes …
+Einstellungen geladen	Ajustes cargados
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	No se pudieron guardar los ajustes (¿archivo bloqueado?): 
+Einstellungen konnten nicht gespeichert werden: 	No se pudieron guardar los ajustes: 
+Einstellungen neu laden	Recargar ajustes
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, contador de caracteres, cuentagotas, redes sociales
+Ende: 	Fin: 
+Entfernen fehlgeschlagen.	La eliminación ha fallado.
+Entfernt. Jetzt neu starten?	Eliminado. ¿Reiniciar ahora?
+Erledigt – die Touch Bar ist aktiv.	Listo – la Touch Bar está activa.
+Erledigt. Jetzt neu starten?	Listo. ¿Reiniciar ahora?
+Erneut versuchen	Reintentar
+Erst Text markieren	Primero selecciona texto
+Erst Text markieren, dann + tippen	Primero selecciona texto y luego toca +
+Erst Text markieren, dann Aktion tippen	Primero selecciona texto y luego toca una acción
+F-Tasten (esc tippen = zurück)	Teclas F (tocar esc = volver)
+F-Tasten aus	Teclas F desactivadas
+Fang den Punkt	Atrapa el punto
+Farbpipette	Cuentagotas
+Farbsättigung ×	Saturación ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Resume el texto como una lista breve de viñetas (líneas que empiezan con •).
+Fehler	Error
+Fehler: 	Error: 
+Feuerwerk	Fuegos artificiales
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Fuegos, mascota, sintetizador, Ambilight, música
+Fn halten	Mantener Fn
+Fokus	Concentración
+Fokus starten	Iniciar concentración
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Concentración, apuntes de clase, tarjetas, plazos, citas
+Folie {0} / {1}	Diapositiva {0} / {1}
+Folie – / –	Diapositiva – / –
+Formeller	Más formal
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Reescribe el texto de forma más amable y cálida sin alargarlo.
+Formuliere den Text professionell und formell (Business-Ton).	Reescribe el texto con un tono profesional y formal.
+Frei – sprich mich an 🙂	Libre – háblame 🙂
+Freundlicher	Más amable
+Gelöst	Resuelto
+Gerät	Dispositivo
+Gerät: 	Dispositivo: 
+Gespeichert: 	Guardado: 
+Gewitter	Tormenta
+Gewusst	Lo sabía
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Devuelve el texto sin cambios y añade 5 hashtags adecuados en una línea nueva.
+Gleiten	Deslizar
+Glocke	Campana
+Hausarbeit	Trabajo escrito
+Haustier	Mascota
+Hell	Brillante
+Heute gesamt	Total de hoy
+Hihi ♥	Jeje ♥
+Huch?!	¿¡Eh!?
+Ich melde mich bis morgen bei Ihnen zurück.	Te respondo mañana como muy tarde.
+Intern	Interno
+JETZT!	¡YA!
+JUHU!!	¡¡BIEN!!
+Ja	Sí
+Jetzt neu starten	Reiniciar ahora
+Jetzt: 	Ahora: 
+KI-Fehler: 	Error de IA: 
+KI-Text	Texto IA
+Karteikarten	Tarjetas
+Kein Ausgabegerät	Sin dispositivo de salida
+Kein gültiger Inhalt.	Sin contenido válido.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	No hay plazos – toca para añadirlos en los ajustes (\"Deadlines\").
+Keine Antwort erhalten	No se recibió respuesta
+Keine Audioausgabe verfügbar	No hay salida de audio disponible
+Keine Kurse erreichbar	Cotizaciones no disponibles
+Keine Sprechernotizen auf dieser Folie.	No hay notas en esta diapositiva.
+Keine weiteren Termine heute 🎉	No hay más citas hoy 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Copia algo con Ctrl+C – tus últimos textos, enlaces e imágenes aparecen aquí. Tocar = pegar, mantener = fijar.
+Kopieren	Copiar
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Corrige la ortografía, la gramática y la puntuación. No cambies nada más.
+Korrigieren	Corregir
+Krypto: 	Cripto: 
+Kunde A	Cliente A
+Kunde B	Cliente B
+Kurse	Cotizaciones
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Acorta el texto notablemente, manteniendo el mensaje principal y el tono.
+Kürzen	Acortar
+Lade Kurse …	Cargando cotizaciones …
+Lade Wetter …	Cargando el tiempo …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Pon uno o varios dedos en la barra y desliza – como una cinta Moog.
+Live tippen	Escritura en vivo
+Loopback-Fehler 0x	Error de loopback 0x
+Los geht's!	¡Vamos!
+Lv 2: Schleife	Nv. 2: Lazo
+Lv 3: Sonnenbrille	Nv. 3: Gafas de sol
+Lv 4: Krone	Nv. 4: Corona
+MacBook Pro mit T1 (2016/17)	MacBook Pro con T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro con T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Convierte esto en una publicación atractiva para LinkedIn/Instagram con un gancho en la primera línea y emojis adecuados.
+Marketing & Kreativ	Marketing y creatividad
+Markierung	Selección
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Pasa el ratón sobre un color → toca la muestra = copiar HEX. O desliza un dedo aquí = muestrear una línea de la pantalla.
+Max-Level!	¡Nivel máximo!
+Maximal	Máximo
+Meetings, Präsentationen, Zeiterfassung, Kurse	Reuniones, presentaciones, control de tiempo, cotizaciones
+Mehr!	¡Más!
+Meta-Desc.	Meta desc.
+MfG	Saludos
+Mikro an	Micro activo
+Mikrofon an	Micrófono activo
+Mikrofon stumm	Micrófono silenciado
+Mit Windows starten	Iniciar con Windows
+Mit freundlichen Grüßen\n	Un saludo cordial\n\n
+Mitschrift	Apuntes de clase
+Mittag	Mediodía
+Mjam!	¡Ñam!
+Modus	Modo
+Nebel	Niebla
+Nein	No
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Aquí pasan las nuevas notificaciones de Windows – también WhatsApp y demás de tu móvil si \"Vincular teléfono\" está conectado.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	No guardado – el archivo de ajustes no es válido y no se sobrescribirá. Corrígelo y elige «Recargar ajustes».
+Niesel	Llovizna
+Nochmal	Otra vez
+Nochmal?	¿Otra vez?
+Notizen	Notas
+Nächstes Accessoire: 	Siguiente accesorio: 
+Ohne Testmodus	Sin modo de prueba
+Ort \"	Ubicación \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	¿Tienes tiempo para una llamada corta esta semana? Me viene bien de martes a jueves.
+Pause	Pausa
+Pause von 	Pausa de 
+Pause vorbei – weiter geht's!	Fin de la pausa – ¡seguimos!
+Pausen-Spiele	Juegos de pausa
+Pausiert	En pausa
+Pomodoro geschafft! 	¡Pomodoro completado! 
+Pomodoro zurückgesetzt	Pomodoro reiniciado
+Profil	Perfil
+Profil: 	Perfil: 
+Präsentation	Presentación
+Quelle	Fuente
+Quelle: 	Fuente: 
+Reaktionstest	Test de reacción
+Rechteck	Cuadrada
+Redezeit: 	Tiempo de palabra: 
+Regen	Lluvia
+Rekord 	Récord 
+Ruhe-Ampel	Semáforo de calma
+Runner (Leertaste)	Corredor (Espacio)
+Rückmeldung	Seguimiento
+SEO-Titel	Título SEO
+Scharfe Schrift (halbfett)	Texto nítido (seminegrita)
+Schauer	Chubascos
+Schließen	Cerrar
+Schnee	Nieve
+Schneeschauer	Chubascos de nieve
+Scrollen	Desplazamiento
+Secure Boot aus	Secure Boot desactivado
+Senden fehlgeschlagen (Fehler 	Error de envío (error 
+Signatur	Firma
+Sinus	Seno
+Skala	Escala
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Así se ve una notificación en la Touch Bar 👋
+Social Post	Post social
+Spiegel	Espejo
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Los juegos se desbloquean en la pausa Pomodoro 🙂 – inicia un Pomodoro en modo Concentración y luego quedan libres.
+Spielen	Jugar
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	El idioma se aplicará al próximo inicio de BarX. ¿Reiniciar ahora?
+Standby – Zeit dazwischen nicht gezählt	Suspensión – tiempo intermedio no contado
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Inicia una presentación de PowerPoint (F5) – diapositivas, notas y controles aparecen aquí. ◀ ▶ también funcionan en navegadores y PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Se inicia automáticamente en cuanto Teams, Zoom y similares usan tu micro.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Menú Inicio, acceso directo en el escritorio, se inicia con Windows
+Stichpunkte	Viñetas
+Studium	Estudios
+Säge	Diente de sierra
+Tag	Día
+Tagesziel erreicht: 	Objetivo diario alcanzado: 
+Tagesziel: 	Objetivo diario: 
+Team-Call	Llamada de equipo
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: tus notas de orador aparecen aquí durante la presentación.
+Termin	Cita
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Añade citas en \"DayEvents\" (Outlook se lee automáticamente)
+Textbausteine	Fragmentos
+Timer starten	Iniciar temporizador
+Timer zurückgesetzt	Temporizador reiniciado
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Escribe donde sea – cada tecla lanza una chispa justo encima. Espacio = ola, Intro = cohete, tocar = fuegos artificiales.
+Tippen = Antwort zeigen	Tocar = mostrar respuesta
+Tippen zum Starten	Toca para empezar
+Touch Bar als Display aktiv	Touch Bar activa como pantalla
+Touch Bar braucht den freien Treiber (mit Testmodus)	La Touch Bar necesita el controlador gratuito (con modo de prueba)
+Touch Bar einrichten	Configurar Touch Bar
+Touch Bar einrichten …	Configurar Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar encontrada, pero no se pudo abrir (error 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar en modo teclas F (Boot Camp) – el táctil funciona tras instalar el controlador
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	La Touch Bar funciona con el controlador estándar de Windows (WinUSB)
+Touch Bar verbunden	Touch Bar conectada
+Touch aktiv (	Táctil activo (
+Touch nicht verfügbar (Fehler 	Táctil no disponible (error 
+Touch spiegeln (falls links/rechts vertauscht)	Invertir táctil (si izquierda/derecha están cambiados)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Pantalla de la Touch Bar (DFRDisplayKm) no encontrada
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	¿Quitar la configuración de la Touch Bar? Tras reiniciar, la Touch Bar vuelve a mostrar las teclas F normales de Boot Camp.
+Touch-Bar-Helligkeit	Brillo de la Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	¿Reinstalar y reasignar el controlador de la Touch Bar?\n(Ayuda si la barra se queda negra.)
+Touch-Bar-Treiber neu zuweisen …	Reasignar controlador de la Touch Bar …
+Touch-Digitizer nicht gefunden	Digitalizador táctil no encontrado
+Touch-Fehler: 	Error táctil: 
+Treiber	Controlador
+Treiber entfernen (zurück zu F-Tasten) …	Quitar controlador (volver a teclas F) …
+Treiber installiert und aktiv!	¡Controlador instalado y activo!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Controlador instalado. Reinicia ahora – después la Touch Bar estará activa (si sigue negra: reinicia una segunda vez).
+Treiber neu zuweisen	Reasignar controlador
+Treiber neu zuweisen oder neu starten	Reasignar controlador o reiniciar
+Treiber nicht gefunden	Controlador no encontrado
+Treiberdatei fehlt im Programm: 	Falta un archivo del controlador en el programa: 
+Umgestellt. Jetzt neu starten?	Cambiado. ¿Reiniciar ahora?
+Ups!	¡Uy!
+Verwerfen	Descartar
+Vielen Dank für Ihre Nachricht! 	¡Gracias por tu mensaje! 
+Vielleicht	Quizá
+Vorlesung	Clase
+Vorschau anzeigen	Mostrar vista previa
+Vorstellung	Introducción
+Warte auf Grün …	Espera al verde …
+Weiterbildung	Formación continua
+Wetter	Tiempo
+Wetter nicht erreichbar: 	Tiempo no disponible: 
+Wiiie!	¡Yuju!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Bienvenido a BarX 👋\nElige un perfil – decide qué modos aparecen en tu Touch Bar.\nPuedes cambiarlo cuando quieras con el botón Modo.
+Windows meldet Fehler 0x	Windows informa del error 0x
+Windows-Testmodus	Modo de prueba de Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	No se pudo activar el modo de prueba de Windows (¿Secure Boot desactivado?).
+Wird beim nächsten Start von BarX übernommen.	Se aplica en el próximo inicio de BarX.
+Wofür nutzt du\ndie Touch Bar?	¿Para qué usas\nla Touch Bar?
+Zeichen	Caracteres
+Zeichen & Emojis	Caracteres y emojis
+Zeichen · 	caracteres · 
+Zeichenzähler	Contador de caracteres
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Reloj en marcha – las marcas incluyen ahora el tiempo de grabación
+Zeiterfassung	Control de tiempo
+Zeiterfassung gestoppt	Control de tiempo detenido
+Zitat „“	Cita «»
+Zitieren	Citar
+Zu früh! Nochmal tippen	¡Demasiado pronto! Toca otra vez
+Zurück an die Arbeit? :(	¿De vuelta al trabajo? :(
+Zwischenablage	Portapapeles
+Zwischenablage gerade belegt	El portapapeles está ocupado
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Portapapeles, fragmentos, caracteres, desplazamiento
+Zählen	Contar
+\" nicht gefunden – in den Einstellungen (City) ändern	\" no encontrado – cámbialo en los ajustes (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nNombre Apellido\nCargo | Empresa\nTel. +34 000 000 000
+\nDie bisherige Datei ist unverändert.	\n\nEl archivo anterior no ha cambiado.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nNormalmente Secure Boot sigue activado (Utilidad de Seguridad de Arranque → «Sin seguridad»).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nDesactivar Secure Boot: reinicia el Mac manteniendo Cmd+R → Utilidades → Utilidad de Seguridad de Arranque → «Sin seguridad».
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX usa por ahora valores predeterminados y NO sobrescribirá tu archivo. Corrígelo y elige «Recargar ajustes». Copia:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nSe cargó la última copia de seguridad válida. Tu archivo no válido está aquí:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\n¿Abrir ahora el archivo de ajustes?
+\n\nErneut versuchen?	\n\n\n\n¿Reintentar?
+automatisch · Fokus läuft	automático · concentración activa
+automatisch · im Call	automático · en llamada
+bcdedit meldet Fehler 	bcdedit informa del error 
+darf an bleiben	puede seguir activado
+fertig – BarX zeichnet direkt auf die Leiste	listo – BarX dibuja directamente en la barra
+folgt nach der Einrichtung	tras la configuración
+glücklich	contento
+in Ordnung	OK
+kein Call	sin llamada
+keine Touch Bar	sin Touch Bar
+leicht bewölkt	parcialmente nublado
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	debe desactivarse en la Utilidad de Seguridad de Arranque (ver abajo)
+nicht ermittelbar – wird nach dem Neustart geprüft	no se puede determinar – se comprueba tras reiniciar
+noch 	quedan 
+nur nötig, falls die Ausweichlösung greift	solo necesario si se usa la alternativa
+pnputil meldet Fehler 	pnputil informa del error 
+wird eingeschaltet (nötig für den freien Treiber)	se activará (necesario para el controlador gratuito)
+wird nach 	se copiará a 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	solo se activa si no funciona sin modo de prueba
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	primero sin modo de prueba – modo de prueba solo como alternativa
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} palabras hoy
+Übersetze den Text ins Deutsche.	Traduce el texto al alemán.
+Übersetze den Text ins Englische.	Traduce el texto al inglés.
+überzogen 	excedido 
+← wischen zum Scrollen →	← desliza para desplazarte →
+→ Deutsch	→ alemán
+→ Englisch	→ inglés
+● Vorlesung starten	● Iniciar clase
+⚠ Einstellungen nicht gespeichert	⚠ Ajustes no guardados
+✅ Erledigt	✅ Listo
+✨ Eingefügt	✨ Pegado
+✨ Fertig – „Einfügen“ tippen	✨ Listo – toca «Pegar»
+❓ Nachfragen	❓ Preguntar
+❗ Prüfungsrelevant	❗ Importante para el examen
+⭐ Wichtig	⭐ Importante
+🎺 Tusch	🎺 Fanfarria
+👏 Applaus	👏 Aplausos
+📌 Merken	📌 Recordar
+🔁 Wiederholen	🔁 Repasar
+🔔 Richtig	🔔 Correcto
+🕒 Zeit	🕒 Hora
+🥁 Trommelwirbel	🥁 Redoble
+KI-Schlüssel (API-Key) eingeben …	Introducir clave de IA (clave API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Introduce tu clave API de Anthropic. Se guarda cifrada para tu cuenta de Windows (DPAPI).
+Speichern	Guardar
+Abbrechen	Cancelar
+Schlüssel entfernen	Quitar clave
+API-Schlüssel gespeichert (verschlüsselt)	Clave API guardada (cifrada)
+API-Schlüssel entfernt	Clave API eliminada
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	No se pudo descifrar la clave API – introdúcela de nuevo.
+Sprache	Idioma

@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · til 
+ (automatisch)	 (automatisk)
+ Finger)	 fingre)
+ Karten	 kort
+ Marker gesetzt	 markering sat
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min pause – lyst til et spil?
+ Punkte gefangen!	 point fanget!
+ Punkte – Leertaste/Tippen für Neustart	 point – mellemrum/tryk for at starte forfra
+ Std	 t
+ Tage 	 dage 
+ Uhr	
+ Wörter	 ord
+ Wörter! 🎉	 ord! 🎉
+ beim Zuweisen (Touch Bar 	 ved tildeling (Touch Bar 
+ frei	 ledig
+ gefangen – tippen für neue Runde	 fanget – tryk for en ny runde
+ gemerkt	 gemt
+ kopiert	 kopieret
+ läuft	 kører
+ min erkannt – nicht gezählt	 min registreret – tælles ikke med
+ pausiert	 sat på pause
+ zurückgesetzt	 nulstillet
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP for ord, Pomodoros og kæl
+ · tippen zum Wechseln	 · tryk for at skifte
+ – Blitz! ⚡	 – lyn! ⚡
+(Autor et al., Jahr)	(Forfatter m.fl., år)
+(Autor, Jahr)	(Forfatter, år)
+(Autor, Jahr, S. )	(Forfatter, år, s. )
+(ebd., S. )	(smst., s. )
+(vgl. Autor, Jahr, S. )	(jf. Forfatter, år, s. )
+Abgaben	Deadlines
+Abstimmung	Afstemning
+Abstimmung zurückgesetzt	Afstemning nulstillet
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Administratoranmodning afvist – uden administratorrettigheder kan driveren ikke installeres.
+Aktualisiere …	Opdaterer …
+Alle Modi freigeschaltet	Alle tilstande låst op
+Alles	Alt
+Alles einrichten	Konfigurer alt
+Als Nächstes: 	Næste: 
+Ampel: automatisch	Trafiklys: automatisk
+Angeheftet	Fastgjort
+Audio nicht verfügbar	Lyd ikke tilgængelig
+Automatisch: Meeting	Automatisk: Møde
+Automatisch: Präsentation	Automatisk: Præsentation
+Autsch! 	Av! 
+Balken	Søjler
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX genkender din enhed og installerer kun det nødvendige (driver inkluderet).\nDu bekræfter administratoranmodningen højst én gang.
+BarX installieren	Installer BarX
+BarX installiert	BarX installeret
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX er installeret. Uden Touch Bar viser eksempelvinduet bjælken på skærmen.
+BarX läuft	BarX kører
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX kører allerede (ikon nederst til højre på proceslinjen).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX kører i eksempeltilstand – ingen driver eller testtilstand nødvendig
+BarX – Einstellungen	BarX – Indstillinger
+BarX – Touch Bar einrichten	BarX – Konfigurer Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar til Windows
+BarX – Touch-Bar-Vorschau	BarX – Eksempel på Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Hvad bruger du din Touch Bar til?
+BarX – nicht gespeichert	BarX – ikke gemt
+Baustein gelöscht	Tekstblok slettet
+Beat-Feuerwerk	Fyrværkeri i takt
+Beenden	Afslut
+Benachrichtigungen	Meddelelser
+Bild	Billede
+Bilder kann man nicht anheften	Billeder kan ikke fastgøres
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Indtast en API-nøgle i indstillingerne (AnthropicKey)
+Bitte nicht stören	Forstyr ikke
+Bitte nur kurz	Kun hvis det går hurtigt
+Claude schreibt: 	Claude skriver: 
+Countdown neu berechnet	Nedtælling genberegnet
+Danke	Tak
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Driverpakken er stadig registreret i Windows (pnputil /enum-drivers).
+Dein Redeanteil	Din taleandel
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Driveren kunne ikke tildeles Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Driveren kunne ikke føjes til Windows.
+Die Datei ist leer.	Filen er tom.
+Die Einstellungsdatei ist fehlerhaft:\n	Indstillingsfilen er ugyldig:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) reagerer ikke uden testtilstand.\n\nSkift til reserveløsningen med driver + testtilstand? (Genstart bagefter.)
+Die Treiberdateien konnten nicht entpackt werden.	Driverfilerne kunne ikke pakkes ud.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Du har talt i 3 minutter i træk – tid til at stille gruppen et spørgsmål?
+Du redest – bist aber stumm!	Du taler – men din mikrofon er slået fra!
+Einfügen	Indsæt
+Einfügen (anderes Fenster!)	Indsæt (andet vindue!)
+Einrichtung fehlgeschlagen.	Konfigurationen mislykkedes.
+Einstellungen bearbeiten …	Rediger indstillinger …
+Einstellungen geladen	Indstillinger indlæst
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Indstillingerne kunne ikke gemmes (fil låst?): 
+Einstellungen konnten nicht gespeichert werden: 	Indstillingerne kunne ikke gemmes: 
+Einstellungen neu laden	Genindlæs indstillinger
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, tegntæller, farvevælger, sociale medier
+Ende: 	Slut: 
+Entfernen fehlgeschlagen.	Fjernelse mislykkedes.
+Entfernt. Jetzt neu starten?	Fjernet. Genstart nu?
+Erledigt – die Touch Bar ist aktiv.	Færdig – Touch Bar er aktiv.
+Erledigt. Jetzt neu starten?	Færdig. Genstart nu?
+Erneut versuchen	Prøv igen
+Erst Text markieren	Marker tekst først
+Erst Text markieren, dann + tippen	Marker tekst først, og tryk derefter på +
+Erst Text markieren, dann Aktion tippen	Marker tekst først, og tryk derefter på en handling
+F-Tasten (esc tippen = zurück)	F-taster (tryk esc = tilbage)
+F-Tasten aus	F-taster slået fra
+Fang den Punkt	Fang prikken
+Farbpipette	Farvevælger
+Farbsättigung ×	Mætning ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Opsummer teksten som en kort punktliste (linjer der starter med •).
+Fehler	Fejl
+Fehler: 	Fejl: 
+Feuerwerk	Fyrværkeri
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Fyrværkeri, kæledyr, synth, Ambilight, musik
+Fn halten	Hold Fn nede
+Fokus	Fokus
+Fokus starten	Start fokus
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Fokus, forelæsningsnoter, kort, deadlines, citater
+Folie {0} / {1}	Dias {0} / {1}
+Folie – / –	Dias – / –
+Formeller	Mere formel
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Omskriv teksten venligere og varmere uden at gøre den længere.
+Formuliere den Text professionell und formell (Business-Ton).	Omskriv teksten i en professionel, formel forretningstone.
+Frei – sprich mich an 🙂	Ledig – tal til mig 🙂
+Freundlicher	Venligere
+Gelöst	Løst
+Gerät	Enhed
+Gerät: 	Enhed: 
+Gespeichert: 	Gemt: 
+Gewitter	Tordenvejr
+Gewusst	Kunne det
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Returner teksten uændret og tilføj 5 passende hashtags på en ny linje.
+Gleiten	Glid
+Glocke	Klokke
+Hausarbeit	Opgave
+Haustier	Kæledyr
+Hell	Lys
+Heute gesamt	I dag i alt
+Hihi ♥	Hihi ♥
+Huch?!	Hva?!
+Ich melde mich bis morgen bei Ihnen zurück.	Jeg vender tilbage senest i morgen.
+Intern	Internt
+JETZT!	NU!
+JUHU!!	JUBII!!
+Ja	Ja
+Jetzt neu starten	Genstart nu
+Jetzt: 	Nu: 
+KI-Fehler: 	AI-fejl: 
+KI-Text	AI-tekst
+Karteikarten	Kort
+Kein Ausgabegerät	Ingen outputenhed
+Kein gültiger Inhalt.	Intet gyldigt indhold.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Ingen deadlines endnu – tryk for at tilføje dem i indstillingerne (\"Deadlines\").
+Keine Antwort erhalten	Intet svar modtaget
+Keine Audioausgabe verfügbar	Intet lydoutput tilgængeligt
+Keine Kurse erreichbar	Kurser ikke tilgængelige
+Keine Sprechernotizen auf dieser Folie.	Ingen noter til dette dias.
+Keine weiteren Termine heute 🎉	Ikke flere aftaler i dag 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopier noget med Ctrl+C – dine seneste tekster, links og billeder lander her. Tryk = indsæt, langt tryk = fastgør.
+Kopieren	Kopier
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Ret stavning, grammatik og tegnsætning. Ændr ikke andet.
+Korrigieren	Korrekturlæs
+Krypto: 	Krypto: 
+Kunde A	Kunde A
+Kunde B	Kunde B
+Kurse	Kurser
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Forkort teksten markant, og bevar hovedbudskabet og tonen.
+Kürzen	Forkort
+Lade Kurse …	Indlæser kurser …
+Lade Wetter …	Indlæser vejr …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Læg en eller flere fingre på bjælken og glid – som et Moog-ribbon.
+Live tippen	Live-skrivning
+Loopback-Fehler 0x	Loopback-fejl 0x
+Los geht's!	Så kører vi!
+Lv 2: Schleife	Niv. 2: Sløjfe
+Lv 3: Sonnenbrille	Niv. 3: Solbriller
+Lv 4: Krone	Niv. 4: Krone
+MacBook Pro mit T1 (2016/17)	MacBook Pro med T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro med T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Gør dette til et fængende LinkedIn/Instagram-opslag med en krog i første linje og passende emojis.
+Marketing & Kreativ	Marketing & kreativt
+Markierung	Markering
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Hold over en farve → tryk på prøven = kopier HEX. Eller træk en finger her = aflæs en skærmlinje.
+Max-Level!	Maks. niveau!
+Maximal	Maksimal
+Meetings, Präsentationen, Zeiterfassung, Kurse	Møder, præsentationer, tidsregistrering, kurser
+Mehr!	Mere!
+Meta-Desc.	Metabeskr.
+MfG	Hilsen
+Mikro an	Mikrofon til
+Mikrofon an	Mikrofon slået til
+Mikrofon stumm	Mikrofon slået fra
+Mit Windows starten	Start med Windows
+Mit freundlichen Grüßen\n	Med venlig hilsen\n\n
+Mitschrift	Forelæsningsnoter
+Mittag	Middag
+Mjam!	Nam!
+Modus	Tilstand
+Nebel	Tåge
+Nein	Nej
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Nye Windows-meddelelser ruller forbi her – også WhatsApp m.m. fra din telefon, når \"Phone Link\" er forbundet.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Ikke gemt – indstillingsfilen er ugyldig og bliver ikke overskrevet. Ret den, og vælg “Genindlæs indstillinger”.
+Niesel	Støvregn
+Nochmal	Igen
+Nochmal?	Igen?
+Notizen	Noter
+Nächstes Accessoire: 	Næste tilbehør: 
+Ohne Testmodus	Uden testtilstand
+Ort \"	Sted \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Har du tid til et kort opkald i denne uge? Jeg kan tirsdag–torsdag.
+Pause	Pause
+Pause von 	Pause på 
+Pause vorbei – weiter geht's!	Pausen er slut – videre!
+Pausen-Spiele	Pausespil
+Pausiert	Sat på pause
+Pomodoro geschafft! 	Pomodoro fuldført! 
+Pomodoro zurückgesetzt	Pomodoro nulstillet
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Præsentation
+Quelle	Kilde
+Quelle: 	Kilde: 
+Reaktionstest	Reaktionstest
+Rechteck	Firkant
+Redezeit: 	Taletid: 
+Regen	Regn
+Rekord 	Rekord 
+Ruhe-Ampel	Rolys
+Runner (Leertaste)	Løber (mellemrum)
+Rückmeldung	Opfølgning
+SEO-Titel	SEO-titel
+Scharfe Schrift (halbfett)	Skarp tekst (halvfed)
+Schauer	Byger
+Schließen	Luk
+Schnee	Sne
+Schneeschauer	Snebyger
+Scrollen	Rulning
+Secure Boot aus	Secure Boot slået fra
+Senden fehlgeschlagen (Fehler 	Afsendelse mislykkedes (fejl 
+Signatur	Signatur
+Sinus	Sinus
+Skala	Skala
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Sådan ser en meddelelse ud på Touch Bar 👋
+Social Post	Opslag
+Spiegel	Spejl
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Spil låses op i Pomodoro-pausen 🙂 – start en Pomodoro i Fokus-tilstand, så er de frie.
+Spielen	Spil
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Sproget anvendes næste gang BarX starter. Genstart nu?
+Standby – Zeit dazwischen nicht gezählt	Dvale – tiden imellem tælles ikke med
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Start et PowerPoint-diasshow (F5) – dias, noter og knapper vises her. ◀ ▶ virker også i browsere og PDF'er.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Starter automatisk, så snart Teams, Zoom m.fl. bruger din mikrofon.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Startmenu, genvej på skrivebordet, starter med Windows
+Stichpunkte	Punktliste
+Studium	Studie
+Säge	Savtak
+Tag	Dag
+Tagesziel erreicht: 	Dagsmål nået: 
+Tagesziel: 	Dagsmål: 
+Team-Call	Teamopkald
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: dine talernoter vises her under præsentationen.
+Termin	Aftale
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Tilføj aftaler under \"DayEvents\" (Outlook læses automatisk)
+Textbausteine	Tekstblokke
+Timer starten	Start timer
+Timer zurückgesetzt	Timer nulstillet
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Skriv hvor som helst – hver tast sender en gnist op lige over sig. Mellemrum = bølge, Enter = raket, berøring = fyrværkeri.
+Tippen = Antwort zeigen	Tryk = vis svar
+Tippen zum Starten	Tryk for at starte
+Touch Bar als Display aktiv	Touch Bar aktiv som skærm
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar kræver den gratis driver (med testtilstand)
+Touch Bar einrichten	Konfigurer Touch Bar
+Touch Bar einrichten …	Konfigurer Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar fundet, men kunne ikke åbnes (fejl 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar i F-tasttilstand (Boot Camp) – touch virker efter installation af driveren
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar kører via Windows' standarddriver (WinUSB)
+Touch Bar verbunden	Touch Bar forbundet
+Touch aktiv (	Touch aktiv (
+Touch nicht verfügbar (Fehler 	Touch ikke tilgængelig (fejl 
+Touch spiegeln (falls links/rechts vertauscht)	Spejlvend touch (hvis venstre/højre er byttet om)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Bar-skærm (DFRDisplayKm) blev ikke fundet
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Fjern Touch Bar-konfigurationen? Efter genstart viser Touch Bar igen de normale Boot Camp-F-taster.
+Touch-Bar-Helligkeit	Touch Bar-lysstyrke
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Geninstaller og tildel Touch Bar-driveren igen?\n(Hjælper, hvis bjælken forbliver sort.)
+Touch-Bar-Treiber neu zuweisen …	Tildel Touch Bar-driver igen …
+Touch-Digitizer nicht gefunden	Touch-digitizer blev ikke fundet
+Touch-Fehler: 	Touch-fejl: 
+Treiber	Driver
+Treiber entfernen (zurück zu F-Tasten) …	Fjern driver (tilbage til F-taster) …
+Treiber installiert und aktiv!	Driver installeret og aktiv!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Driver installeret. Genstart nu – derefter er Touch Bar aktiv (forbliver den sort: genstart en gang til).
+Treiber neu zuweisen	Tildel driver igen
+Treiber neu zuweisen oder neu starten	Tildel driver igen eller genstart
+Treiber nicht gefunden	Driver ikke fundet
+Treiberdatei fehlt im Programm: 	Driverfil mangler i programmet: 
+Umgestellt. Jetzt neu starten?	Skiftet. Genstart nu?
+Ups!	Ups!
+Verwerfen	Kassér
+Vielen Dank für Ihre Nachricht! 	Tak for din besked! 
+Vielleicht	Måske
+Vorlesung	Forelæsning
+Vorschau anzeigen	Vis eksempel
+Vorstellung	Indledning
+Warte auf Grün …	Vent på grønt …
+Weiterbildung	Efteruddannelse
+Wetter	Vejr
+Wetter nicht erreichbar: 	Vejr ikke tilgængeligt: 
+Wiiie!	Wiii!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Velkommen til BarX 👋\nVælg en profil – den bestemmer, hvilke tilstande der vises på din Touch Bar.\nDu kan altid ændre den med knappen Tilstand.
+Windows meldet Fehler 0x	Windows rapporterer fejl 0x
+Windows-Testmodus	Windows-testtilstand
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Windows-testtilstand kunne ikke slås til (er Secure Boot slået fra?).
+Wird beim nächsten Start von BarX übernommen.	Træder i kraft næste gang BarX starter.
+Wofür nutzt du\ndie Touch Bar?	Hvad bruger du\nTouch Bar til?
+Zeichen	Tegn
+Zeichen & Emojis	Tegn & emojis
+Zeichen · 	tegn · 
+Zeichenzähler	Tegntæller
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Uret kører – markeringer indeholder nu optagetiden
+Zeiterfassung	Tidsregistrering
+Zeiterfassung gestoppt	Tidsregistrering stoppet
+Zitat „“	Citat ””
+Zitieren	Citér
+Zu früh! Nochmal tippen	For tidligt! Tryk igen
+Zurück an die Arbeit? :(	Tilbage til arbejdet? :(
+Zwischenablage	Udklipsholder
+Zwischenablage gerade belegt	Udklipsholderen er optaget
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Udklipsholder, tekstblokke, tegn, rulning
+Zählen	Tæl
+\" nicht gefunden – in den Einstellungen (City) ändern	\" ikke fundet – ret det i indstillingerne (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nFornavn Efternavn\nStilling | Virksomhed\nTlf. +45 00 00 00 00
+\nDie bisherige Datei ist unverändert.	\n\nDen tidligere fil er uændret.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nOftest er Secure Boot stadig slået til (Startsikkerhedsværktøj → “Ingen sikkerhed”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nSlå Secure Boot fra: genstart Mac'en med Cmd+R holdt nede → Værktøjer → Startsikkerhedsværktøj → “Ingen sikkerhed”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX bruger foreløbig standardværdier og overskriver IKKE din fil. Ret den, og vælg “Genindlæs indstillinger”. Kopi:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nDen seneste fungerende sikkerhedskopi blev indlæst. Din ugyldige fil ligger her:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nÅbn indstillingsfilen nu?
+\n\nErneut versuchen?	\n\n\n\nPrøv igen?
+automatisch · Fokus läuft	automatisk · fokus kører
+automatisch · im Call	automatisk · i opkald
+bcdedit meldet Fehler 	bcdedit rapporterer fejl 
+darf an bleiben	må være slået til
+fertig – BarX zeichnet direkt auf die Leiste	færdig – BarX tegner direkte på bjælken
+folgt nach der Einrichtung	følger efter konfigurationen
+glücklich	glad
+in Ordnung	OK
+kein Call	intet opkald
+keine Touch Bar	ingen Touch Bar
+leicht bewölkt	delvist skyet
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	skal være slået fra i Startsikkerhedsværktøjet (se nedenfor)
+nicht ermittelbar – wird nach dem Neustart geprüft	kan ikke afgøres – kontrolleres efter genstart
+noch 	tilbage 
+nur nötig, falls die Ausweichlösung greift	kun nødvendig, hvis reserveløsningen træder i kraft
+pnputil meldet Fehler 	pnputil rapporterer fejl 
+wird eingeschaltet (nötig für den freien Treiber)	slås til (nødvendig for den gratis driver)
+wird nach 	kopieres til 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	slås kun til, hvis det ikke virker uden testtilstand
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	først uden testtilstand – testtilstand kun som reserve
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} ord i dag
+Übersetze den Text ins Deutsche.	Oversæt teksten til tysk.
+Übersetze den Text ins Englische.	Oversæt teksten til engelsk.
+überzogen 	overskredet med 
+← wischen zum Scrollen →	← stryg for at rulle →
+→ Deutsch	→ tysk
+→ Englisch	→ engelsk
+● Vorlesung starten	● Start forelæsning
+⚠ Einstellungen nicht gespeichert	⚠ Indstillinger ikke gemt
+✅ Erledigt	✅ Færdig
+✨ Eingefügt	✨ Indsat
+✨ Fertig – „Einfügen“ tippen	✨ Færdig – tryk på “Indsæt”
+❓ Nachfragen	❓ Spørg
+❗ Prüfungsrelevant	❗ Eksamensrelevant
+⭐ Wichtig	⭐ Vigtigt
+🎺 Tusch	🎺 Fanfare
+👏 Applaus	👏 Bifald
+📌 Merken	📌 Husk
+🔁 Wiederholen	🔁 Repetér
+🔔 Richtig	🔔 Rigtigt
+🕒 Zeit	🕒 Tid
+🥁 Trommelwirbel	🥁 Trommehvirvel
+KI-Schlüssel (API-Key) eingeben …	Indtast AI-nøgle (API-nøgle) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Indtast din Anthropic-API-nøgle. Den gemmes krypteret til din Windows-konto (DPAPI).
+Speichern	Gem
+Abbrechen	Annuller
+Schlüssel entfernen	Fjern nøgle
+API-Schlüssel gespeichert (verschlüsselt)	API-nøgle gemt (krypteret)
+API-Schlüssel entfernt	API-nøgle fjernet
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API-nøglen kunne ikke dekrypteres – indtast den igen.
+Sprache	Sprog

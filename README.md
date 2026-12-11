@@ -1,17 +1,23 @@
 # BarX — Beta V4.5
-**Garage Lab AI · Touch Bar for Windows / Boot Camp · Version 0.9.4.5**
+**Garage Lab AI · Touch Bar for Windows / Boot Camp and Ubuntu · Windows 0.9.4.5 · Ubuntu 0.2.2**
 
 [Deutsch](README_DE.md) · **English** · [Download Beta V4.5](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.5-beta)
 
 ![BarX overview — generated demonstration mockup](docs/images/cover-en.png)
 
-BarX turns the Touch Bar of an Intel MacBook Pro running Windows into a configurable display with touch input: **31 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
+BarX turns the Touch Bar of an Intel MacBook Pro running Windows or Ubuntu into a configurable display with touch input: **31 modes across six profiles** for study, business, office, creative work and fun. The interface supports all 24 official EU languages; the guides and previews are available in German and English.
 
-## Beta / disclaimer
+## Ubuntu 24.04
+
+The native Ubuntu version includes all 31 original modules, a GTK settings window and GNOME integration. The launcher appears in **Show Applications**. **BarX top-panel icon → Einstellungen …** opens preferences. The display service reconnects the Touch Bar after reboot.
+
+Verified on MacBookPro15,1 with GNOME 46 / Wayland and a T2 kernel. See the [Ubuntu guide](Ubuntu/README.en.md) for installation and hardware requirements. [Deutsche Ubuntu-Anleitung](Ubuntu/README.md).
+
+## Windows beta / disclaimer
 
 **BETA SOFTWARE. Use at your own risk. Provided without warranty. Garage Lab AI accepts no liability for damage resulting from installation or use.**
 
-On T2 MacBooks the bundled driver requires Windows test-signing mode and Secure Boot disabled. Installation changes driver assignments and boot settings. Some anti-cheat games may not run in test-signing mode. When BarX is not running, the Touch Bar can remain black, including its Escape key. Read the guide before installing.
+Under Windows on T2 MacBooks the bundled driver requires Windows test-signing mode and Secure Boot disabled. Installation changes driver assignments and boot settings. Some anti-cheat games may not run in test-signing mode. When BarX is not running, the Touch Bar can remain black, including its Escape key. Read the guide before installing.
 
 ## Features
 

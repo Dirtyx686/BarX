@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · eddig: 
+ (automatisch)	 (automatikus)
+ Finger)	 ujj)
+ Karten	 kártya
+ Marker gesetzt	 jelölő beállítva
+ Min	 perc
+ Min Pause – Lust auf ein Spiel?	 perc szünet – egy játék?
+ Punkte gefangen!	 pont elkapva!
+ Punkte – Leertaste/Tippen für Neustart	 pont – szóköz/koppintás az újrakezdéshez
+ Std	 ó
+ Tage 	 nap 
+ Uhr	
+ Wörter	 szó
+ Wörter! 🎉	 szó! 🎉
+ beim Zuweisen (Touch Bar 	 hozzárendeléskor (Touch Bar 
+ frei	 szabad
+ gefangen – tippen für neue Runde	 elkapva – koppints egy új körért
+ gemerkt	 mentve
+ kopiert	 másolva
+ läuft	 fut
+ min erkannt – nicht gezählt	 perc észlelve – nem számít bele
+ pausiert	 szüneteltetve
+ zurückgesetzt	 visszaállítva
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP szavakért, Pomodorókért és simogatásért
+ · tippen zum Wechseln	 · koppints a váltáshoz
+ – Blitz! ⚡	 – villám! ⚡
+(Autor et al., Jahr)	(Szerző és mtsai, év)
+(Autor, Jahr)	(Szerző, év)
+(Autor, Jahr, S. )	(Szerző, év, o. )
+(ebd., S. )	(uo., o. )
+(vgl. Autor, Jahr, S. )	(vö. Szerző, év, o. )
+Abgaben	Határidők
+Abstimmung	Szavazás
+Abstimmung zurückgesetzt	Szavazás visszaállítva
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Rendszergazdai kérés elutasítva – rendszergazdai jogok nélkül az illesztőprogram nem telepíthető.
+Aktualisiere …	Frissítés …
+Alle Modi freigeschaltet	Minden mód feloldva
+Alles	Minden
+Alles einrichten	Minden beállítása
+Als Nächstes: 	Következő: 
+Ampel: automatisch	Jelzőlámpa: automatikus
+Angeheftet	Rögzítve
+Audio nicht verfügbar	Hang nem érhető el
+Automatisch: Meeting	Automatikus: Megbeszélés
+Automatisch: Präsentation	Automatikus: Bemutató
+Autsch! 	Jaj! 
+Balken	Oszlopok
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	A BarX felismeri az eszközöd, és csak a szükségeset állítja be (illesztőprogram mellékelve).\nA rendszergazdai kérést legfeljebb egyszer kell jóváhagynod.
+BarX installieren	BarX telepítése
+BarX installiert	BarX telepítve
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	A BarX telepítve van. Touch Bar nélkül az előnézeti ablak mutatja a sávot a képernyőn.
+BarX läuft	A BarX fut
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	A BarX már fut (ikon a tálca jobb alsó sarkában).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	A BarX előnézeti módban fut – nincs szükség illesztőprogramra vagy tesztmódra
+BarX – Einstellungen	BarX – Beállítások
+BarX – Touch Bar einrichten	BarX – Touch Bar beállítása
+BarX – Touch Bar für Windows	BarX – Touch Bar Windowshoz
+BarX – Touch-Bar-Vorschau	BarX – Touch Bar előnézet
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Mire használod a Touch Bart?
+BarX – nicht gespeichert	BarX – nincs mentve
+Baustein gelöscht	Szövegblokk törölve
+Beat-Feuerwerk	Tűzijáték ütemre
+Beenden	Kilépés
+Benachrichtigungen	Értesítések
+Bild	Kép
+Bilder kann man nicht anheften	Képeket nem lehet rögzíteni
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Add meg az API-kulcsot a beállításokban (AnthropicKey)
+Bitte nicht stören	Ne zavarj
+Bitte nur kurz	Csak ha gyors
+Claude schreibt: 	Claude ír: 
+Countdown neu berechnet	Visszaszámlálás újraszámolva
+Danke	Köszönöm
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Az illesztőprogram-csomag még regisztrálva van a Windowsban (pnputil /enum-drivers).
+Dein Redeanteil	Beszédarányod
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Az illesztőprogramot nem sikerült a Touch Barhoz rendelni.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Az illesztőprogramot nem sikerült hozzáadni a Windowshoz.
+Die Datei ist leer.	A fájl üres.
+Die Einstellungsdatei ist fehlerhaft:\n	A beállításfájl hibás:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	A Touch Bar (T1) tesztmód nélkül nem reagál.\n\nÁtváltsunk a tartalékmegoldásra illesztőprogrammal + tesztmóddal? (Utána indítsd újra.)
+Die Treiberdateien konnten nicht entpackt werden.	Az illesztőprogram fájljait nem sikerült kibontani.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Már 3 perce beszélsz megállás nélkül – mi lenne, ha kérdeznél valamit a csoporttól?
+Du redest – bist aber stumm!	Beszélsz – de a mikrofonod némítva van!
+Einfügen	Beillesztés
+Einfügen (anderes Fenster!)	Beillesztés (másik ablak!)
+Einrichtung fehlgeschlagen.	A beállítás nem sikerült.
+Einstellungen bearbeiten …	Beállítások szerkesztése …
+Einstellungen geladen	Beállítások betöltve
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	A beállításokat nem sikerült menteni (zárolt fájl?): 
+Einstellungen konnten nicht gespeichert werden: 	A beállításokat nem sikerült menteni: 
+Einstellungen neu laden	Beállítások újratöltése
+Emojis, Zeichenzähler, Farbpipette, Social	Emojik, karakterszámláló, színválasztó, közösségi média
+Ende: 	Vége: 
+Entfernen fehlgeschlagen.	Az eltávolítás nem sikerült.
+Entfernt. Jetzt neu starten?	Eltávolítva. Újraindítás most?
+Erledigt – die Touch Bar ist aktiv.	Kész – a Touch Bar aktív.
+Erledigt. Jetzt neu starten?	Kész. Újraindítás most?
+Erneut versuchen	Újra
+Erst Text markieren	Előbb jelölj ki szöveget
+Erst Text markieren, dann + tippen	Előbb jelölj ki szöveget, majd koppints a + gombra
+Erst Text markieren, dann Aktion tippen	Előbb jelölj ki szöveget, majd koppints egy műveletre
+F-Tasten (esc tippen = zurück)	F-billentyűk (esc koppintás = vissza)
+F-Tasten aus	F-billentyűk ki
+Fang den Punkt	Kapd el a pöttyöt
+Farbpipette	Színválasztó
+Farbsättigung ×	Telítettség ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Foglald össze a szöveget rövid felsorolásként (• jellel kezdődő sorok).
+Fehler	Hiba
+Fehler: 	Hiba: 
+Feuerwerk	Tűzijáték
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Tűzijáték, kedvenc, szinti, Ambilight, zene
+Fn halten	Tartsd lenyomva az Fn-t
+Fokus	Fókusz
+Fokus starten	Fókusz indítása
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Fókusz, előadásjegyzet, kártyák, határidők, hivatkozások
+Folie {0} / {1}	Dia {0} / {1}
+Folie – / –	Dia – / –
+Formeller	Hivatalosabb
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Írd át a szöveget barátságosabbra és melegebbre, anélkül hogy hosszabb lenne.
+Formuliere den Text professionell und formell (Business-Ton).	Írd át a szöveget professzionális, hivatalos üzleti hangnemben.
+Frei – sprich mich an 🙂	Szabad – szólíts meg 🙂
+Freundlicher	Barátságosabb
+Gelöst	Megoldva
+Gerät	Eszköz
+Gerät: 	Eszköz: 
+Gespeichert: 	Mentve: 
+Gewitter	Zivatar
+Gewusst	Tudtam
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Add vissza a szöveget változatlanul, és egy új sorba írj 5 illő hashtaget.
+Gleiten	Csúszás
+Glocke	Csengő
+Hausarbeit	Házi dolgozat
+Haustier	Kedvenc
+Hell	Világos
+Heute gesamt	Ma összesen
+Hihi ♥	Hihi ♥
+Huch?!	Mi?!
+Ich melde mich bis morgen bei Ihnen zurück.	Legkésőbb holnap jelentkezem.
+Intern	Belső
+JETZT!	MOST!
+JUHU!!	HURRÁ!!
+Ja	Igen
+Jetzt neu starten	Újraindítás most
+Jetzt: 	Most: 
+KI-Fehler: 	MI-hiba: 
+KI-Text	MI-szöveg
+Karteikarten	Kártyák
+Kein Ausgabegerät	Nincs kimeneti eszköz
+Kein gültiger Inhalt.	Nincs érvényes tartalom.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Még nincs határidő – koppints, és add meg a beállításokban (\"Deadlines\").
+Keine Antwort erhalten	Nem érkezett válasz
+Keine Audioausgabe verfügbar	Nincs elérhető hangkimenet
+Keine Kurse erreichbar	Árfolyamok nem érhetők el
+Keine Sprechernotizen auf dieser Folie.	Ehhez a diához nincs jegyzet.
+Keine weiteren Termine heute 🎉	Ma nincs több találkozó 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Másolj valamit Ctrl+C-vel – a legutóbbi szövegeid, linkjeid és képeid ide kerülnek. Koppintás = beillesztés, hosszú nyomás = rögzítés.
+Kopieren	Másolás
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Javítsd a helyesírást, a nyelvtant és az írásjeleket. Mást ne változtass.
+Korrigieren	Lektorálás
+Krypto: 	Kripto: 
+Kunde A	A ügyfél
+Kunde B	B ügyfél
+Kurse	Árfolyamok
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Rövidítsd jelentősen a szöveget, megtartva a fő üzenetet és a hangnemet.
+Kürzen	Rövidítés
+Lade Kurse …	Árfolyamok betöltése …
+Lade Wetter …	Időjárás betöltése …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Tegyél egy vagy több ujjat a sávra, és csúsztasd – mint egy Moog-szalagot.
+Live tippen	Élő gépelés
+Loopback-Fehler 0x	Loopback hiba 0x
+Los geht's!	Gyerünk!
+Lv 2: Schleife	2. szint: Masni
+Lv 3: Sonnenbrille	3. szint: Napszemüveg
+Lv 4: Krone	4. szint: Korona
+MacBook Pro mit T1 (2016/17)	MacBook Pro T1-gyel (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro T2-vel (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Alakítsd ezt egy lebilincselő LinkedIn/Instagram bejegyzéssé, az első sorban egy horoggal és illő emojikkal.
+Marketing & Kreativ	Marketing és kreatív
+Markierung	Kijelölés
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Vidd az egeret egy szín fölé → koppints a mintára = HEX másolása. Vagy húzd itt az ujjad = képernyősor mintavétele.
+Max-Level!	Max. szint!
+Maximal	Maximális
+Meetings, Präsentationen, Zeiterfassung, Kurse	Megbeszélések, bemutatók, időkövetés, árfolyamok
+Mehr!	Még!
+Meta-Desc.	Meta leírás
+MfG	Üdv
+Mikro an	Mikrofon be
+Mikrofon an	Mikrofon bekapcsolva
+Mikrofon stumm	Mikrofon némítva
+Mit Windows starten	Indítás a Windowszal
+Mit freundlichen Grüßen\n	Üdvözlettel\n\n
+Mitschrift	Előadásjegyzet
+Mittag	Dél
+Mjam!	Nyami!
+Modus	Mód
+Nebel	Köd
+Nein	Nem
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Itt futnak át az új Windows-értesítések – a telefonod WhatsApp-üzenetei is, ha a \"Phone Link\" csatlakoztatva van.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Nincs mentve – a beállításfájl hibás, és nem lesz felülírva. Javítsd ki, majd válaszd a „Beállítások újratöltése” lehetőséget.
+Niesel	Szitálás
+Nochmal	Újra
+Nochmal?	Újra?
+Notizen	Jegyzetek
+Nächstes Accessoire: 	Következő kiegészítő: 
+Ohne Testmodus	Tesztmód nélkül
+Ort \"	Helyszín \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Van időd a héten egy rövid hívásra? Kedd és csütörtök között ráérek.
+Pause	Szünet
+Pause von 	Szünet: 
+Pause vorbei – weiter geht's!	Vége a szünetnek – folytassuk!
+Pausen-Spiele	Szünetjátékok
+Pausiert	Szüneteltetve
+Pomodoro geschafft! 	Pomodoro kész! 
+Pomodoro zurückgesetzt	Pomodoro visszaállítva
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Bemutató
+Quelle	Forrás
+Quelle: 	Forrás: 
+Reaktionstest	Reakcióteszt
+Rechteck	Négyszög
+Redezeit: 	Beszédidő: 
+Regen	Eső
+Rekord 	Rekord 
+Ruhe-Ampel	Csendlámpa
+Runner (Leertaste)	Futó (szóköz)
+Rückmeldung	Utánkövetés
+SEO-Titel	SEO-cím
+Scharfe Schrift (halbfett)	Éles szöveg (félkövér)
+Schauer	Záporok
+Schließen	Bezárás
+Schnee	Hó
+Schneeschauer	Hózáporok
+Scrollen	Görgetés
+Secure Boot aus	Secure Boot kikapcsolva
+Senden fehlgeschlagen (Fehler 	Küldés sikertelen (hiba 
+Signatur	Aláírás
+Sinus	Szinusz
+Skala	Skála
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Így néz ki egy értesítés a Touch Baron 👋
+Social Post	Közösségi poszt
+Spiegel	Tükrözés
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	A játékok a Pomodoro-szünetben oldódnak fel 🙂 – indíts egy Pomodorót Fókusz módban, utána szabadok.
+Spielen	Játék
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	A nyelv a BarX következő indításakor lép életbe. Újraindítás most?
+Standby – Zeit dazwischen nicht gezählt	Alvó mód – a köztes idő nem számít bele
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Indíts egy PowerPoint-diavetítést (F5) – a diák, jegyzetek és vezérlők itt jelennek meg. ◀ ▶ böngészőkben és PDF-ekben is működik.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Automatikusan elindul, amint a Teams, a Zoom és társaik használják a mikrofont.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Start menü, asztali parancsikon, indul a Windowszal
+Stichpunkte	Felsorolás
+Studium	Tanulás
+Säge	Fűrész
+Tag	Nap
+Tagesziel erreicht: 	Napi cél elérve: 
+Tagesziel: 	Napi cél: 
+Team-Call	Csapathívás
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Súgógép: az előadói jegyzeteid itt jelennek meg a bemutató alatt.
+Termin	Találkozó
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Add meg a találkozókat a \"DayEvents\" alatt (az Outlookot automatikusan beolvassa)
+Textbausteine	Szövegblokkok
+Timer starten	Időzítő indítása
+Timer zurückgesetzt	Időzítő visszaállítva
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Gépelj bárhol – minden billentyű szikrát lő fel közvetlenül maga fölé. Szóköz = hullám, Enter = rakéta, érintés = tűzijáték.
+Tippen = Antwort zeigen	Koppintás = válasz megjelenítése
+Tippen zum Starten	Koppints az induláshoz
+Touch Bar als Display aktiv	Touch Bar kijelzőként aktív
+Touch Bar braucht den freien Treiber (mit Testmodus)	A Touch Barhoz az ingyenes illesztőprogram kell (tesztmóddal)
+Touch Bar einrichten	Touch Bar beállítása
+Touch Bar einrichten …	Touch Bar beállítása …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar megtalálva, de nem sikerült megnyitni (hiba 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar F-billentyű módban (Boot Camp) – az érintés az illesztőprogram telepítése után működik
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	A Touch Bar a Windows szabványos illesztőprogramjával fut (WinUSB)
+Touch Bar verbunden	Touch Bar csatlakoztatva
+Touch aktiv (	Érintés aktív (
+Touch nicht verfügbar (Fehler 	Érintés nem érhető el (hiba 
+Touch spiegeln (falls links/rechts vertauscht)	Érintés tükrözése (ha a bal/jobb fel van cserélve)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	A Touch Bar kijelzője (DFRDisplayKm) nem található
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Eltávolítod a Touch Bar beállítását? Újraindítás után a Touch Bar ismét a szokásos Boot Camp F-billentyűket mutatja.
+Touch-Bar-Helligkeit	Touch Bar fényereje
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Újratelepíted és újra hozzárendeled a Touch Bar illesztőprogramját?\n(Segít, ha a sáv fekete marad.)
+Touch-Bar-Treiber neu zuweisen …	Touch Bar illesztőprogram újbóli hozzárendelése …
+Touch-Digitizer nicht gefunden	Érintésdigitalizáló nem található
+Touch-Fehler: 	Érintési hiba: 
+Treiber	Illesztőprogram
+Treiber entfernen (zurück zu F-Tasten) …	Illesztőprogram eltávolítása (vissza az F-billentyűkhöz) …
+Treiber installiert und aktiv!	Illesztőprogram telepítve és aktív!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Illesztőprogram telepítve. Indítsd újra most – utána a Touch Bar aktív (ha fekete marad: indítsd újra még egyszer).
+Treiber neu zuweisen	Illesztőprogram újbóli hozzárendelése
+Treiber neu zuweisen oder neu starten	Illesztőprogram újbóli hozzárendelése vagy újraindítás
+Treiber nicht gefunden	Illesztőprogram nem található
+Treiberdatei fehlt im Programm: 	Hiányzik egy illesztőprogram-fájl a programból: 
+Umgestellt. Jetzt neu starten?	Átváltva. Újraindítás most?
+Ups!	Hoppá!
+Verwerfen	Elvetés
+Vielen Dank für Ihre Nachricht! 	Köszönöm az üzeneted! 
+Vielleicht	Talán
+Vorlesung	Előadás
+Vorschau anzeigen	Előnézet megjelenítése
+Vorstellung	Bevezetés
+Warte auf Grün …	Várj a zöldre …
+Weiterbildung	Továbbképzés
+Wetter	Időjárás
+Wetter nicht erreichbar: 	Időjárás nem érhető el: 
+Wiiie!	Hűha!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Üdv a BarX-ben 👋\nVálassz profilt – ez határozza meg, mely módok jelennek meg a Touch Baron.\nBármikor módosíthatod a Mód gombbal.
+Windows meldet Fehler 0x	A Windows hibát jelez: 0x
+Windows-Testmodus	Windows tesztmód
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	A Windows tesztmódot nem sikerült bekapcsolni (ki van kapcsolva a Secure Boot?).
+Wird beim nächsten Start von BarX übernommen.	A BarX következő indításakor lép életbe.
+Wofür nutzt du\ndie Touch Bar?	Mire használod\na Touch Bart?
+Zeichen	Karakterek
+Zeichen & Emojis	Karakterek és emojik
+Zeichen · 	karakter · 
+Zeichenzähler	Karakterszámláló
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Az óra jár – a jelölők most a felvétel idejét is tartalmazzák
+Zeiterfassung	Időkövetés
+Zeiterfassung gestoppt	Időkövetés leállítva
+Zitat „“	Idézet „”
+Zitieren	Hivatkozás
+Zu früh! Nochmal tippen	Túl korán! Koppints újra
+Zurück an die Arbeit? :(	Vissza a munkához? :(
+Zwischenablage	Vágólap
+Zwischenablage gerade belegt	A vágólap éppen foglalt
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Vágólap, szövegblokkok, karakterek, görgetés
+Zählen	Számlálás
+\" nicht gefunden – in den Einstellungen (City) ändern	\" nem található – módosítsd a beállításokban (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nVezetéknév Keresztnév\nBeosztás | Cég\nTel. +36 00 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nAz előző fájl változatlan.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nÁltalában a Secure Boot még be van kapcsolva (Rendszerindítási biztonsági segédprogram → „Nincs biztonság”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nSecure Boot kikapcsolása: indítsd újra a Macet a Cmd+R lenyomva tartásával → Segédprogramok → Rendszerindítási biztonsági segédprogram → „Nincs biztonság”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nA BarX egyelőre alapértékeket használ, és NEM írja felül a fájlodat. Javítsd ki, majd válaszd a „Beállítások újratöltése” lehetőséget. Másolat:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nBetöltődött az utolsó működő biztonsági mentés. A hibás fájlod itt található:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nMegnyitod most a beállításfájlt?
+\n\nErneut versuchen?	\n\n\n\nÚjrapróbálod?
+automatisch · Fokus läuft	automatikus · fókusz fut
+automatisch · im Call	automatikus · hívásban
+bcdedit meldet Fehler 	bcdedit hibát jelez 
+darf an bleiben	maradhat bekapcsolva
+fertig – BarX zeichnet direkt auf die Leiste	kész – a BarX közvetlenül a sávra rajzol
+folgt nach der Einrichtung	a beállítás után következik
+glücklich	boldog
+in Ordnung	OK
+kein Call	nincs hívás
+keine Touch Bar	nincs Touch Bar
+leicht bewölkt	részben felhős
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	ki kell kapcsolni a Rendszerindítási biztonsági segédprogramban (lásd lent)
+nicht ermittelbar – wird nach dem Neustart geprüft	nem állapítható meg – újraindítás után ellenőrizzük
+noch 	még 
+nur nötig, falls die Ausweichlösung greift	csak akkor kell, ha a tartalékmegoldás lép életbe
+pnputil meldet Fehler 	pnputil hibát jelez 
+wird eingeschaltet (nötig für den freien Treiber)	bekapcsoljuk (az ingyenes illesztőprogramhoz kell)
+wird nach 	ide másoljuk: 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	csak akkor kapcsoljuk be, ha tesztmód nélkül nem működik
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	először tesztmód nélkül – tesztmód csak tartalékként
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} szó ma
+Übersetze den Text ins Deutsche.	Fordítsd le a szöveget németre.
+Übersetze den Text ins Englische.	Fordítsd le a szöveget angolra.
+überzogen 	túllépve: 
+← wischen zum Scrollen →	← húzd a görgetéshez →
+→ Deutsch	→ német
+→ Englisch	→ angol
+● Vorlesung starten	● Előadás indítása
+⚠ Einstellungen nicht gespeichert	⚠ Beállítások nincsenek mentve
+✅ Erledigt	✅ Kész
+✨ Eingefügt	✨ Beillesztve
+✨ Fertig – „Einfügen“ tippen	✨ Kész – koppints a „Beillesztés” gombra
+❓ Nachfragen	❓ Rákérdezni
+❗ Prüfungsrelevant	❗ Vizsgán fontos
+⭐ Wichtig	⭐ Fontos
+🎺 Tusch	🎺 Fanfár
+👏 Applaus	👏 Taps
+📌 Merken	📌 Megjegyezni
+🔁 Wiederholen	🔁 Ismételni
+🔔 Richtig	🔔 Helyes
+🕒 Zeit	🕒 Idő
+🥁 Trommelwirbel	🥁 Dobpergés
+KI-Schlüssel (API-Key) eingeben …	MI-kulcs (API-kulcs) megadása …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Add meg az Anthropic API-kulcsodat. Titkosítva tároljuk a Windows-fiókodhoz (DPAPI).
+Speichern	Mentés
+Abbrechen	Mégse
+Schlüssel entfernen	Kulcs eltávolítása
+API-Schlüssel gespeichert (verschlüsselt)	API-kulcs mentve (titkosítva)
+API-Schlüssel entfernt	API-kulcs eltávolítva
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Az API-kulcsot nem sikerült visszafejteni – add meg újra.
+Sprache	Nyelv

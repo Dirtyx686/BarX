@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Record 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · până la 
+ (automatisch)	 (automat)
+ Finger)	 degete)
+ Karten	 cartonașe
+ Marker gesetzt	 marcaj setat
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min pauză – un joc?
+ Punkte gefangen!	 puncte prinse!
+ Punkte – Leertaste/Tippen für Neustart	 puncte – Spațiu/atinge pentru a reîncepe
+ Std	 h
+ Tage 	 zile 
+ Uhr	
+ Wörter	 cuvinte
+ Wörter! 🎉	 cuvinte! 🎉
+ beim Zuweisen (Touch Bar 	 la atribuire (Touch Bar 
+ frei	 liber
+ gefangen – tippen für neue Runde	 prinse – atinge pentru o rundă nouă
+ gemerkt	 salvat
+ kopiert	 copiat
+ läuft	 rulează
+ min erkannt – nicht gezählt	 min detectată – nu se numără
+ pausiert	 în pauză
+ zurückgesetzt	 resetat
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP pentru cuvinte, Pomodoro și mângâieri
+ · tippen zum Wechseln	 · atinge pentru a schimba
+ – Blitz! ⚡	 – fulger! ⚡
+(Autor et al., Jahr)	(Autor et al., an)
+(Autor, Jahr)	(Autor, an)
+(Autor, Jahr, S. )	(Autor, an, p. )
+(ebd., S. )	(ibidem, p. )
+(vgl. Autor, Jahr, S. )	(cf. Autor, an, p. )
+Abgaben	Termene
+Abstimmung	Sondaj
+Abstimmung zurückgesetzt	Sondaj resetat
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Solicitarea de administrator a fost refuzată – fără drepturi de administrator driverul nu poate fi instalat.
+Aktualisiere …	Se actualizează …
+Alle Modi freigeschaltet	Toate modurile deblocate
+Alles	Tot
+Alles einrichten	Configurează tot
+Als Nächstes: 	Urmează: 
+Ampel: automatisch	Semafor: automat
+Angeheftet	Fixat
+Audio nicht verfügbar	Audio indisponibil
+Automatisch: Meeting	Automat: Ședință
+Automatisch: Präsentation	Automat: Prezentare
+Autsch! 	Au! 
+Balken	Bare
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX recunoaște dispozitivul tău și configurează doar ce e necesar (driver inclus).\nConfirmi solicitarea de administrator cel mult o dată.
+BarX installieren	Instalează BarX
+BarX installiert	BarX instalat
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX este instalat. Fără Touch Bar, fereastra de previzualizare afișează bara pe ecran.
+BarX läuft	BarX rulează
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX rulează deja (pictograma din dreapta jos a barei de activități).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX rulează în modul previzualizare – nu e nevoie de driver sau mod de testare
+BarX – Einstellungen	BarX – Setări
+BarX – Touch Bar einrichten	BarX – Configurare Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar pentru Windows
+BarX – Touch-Bar-Vorschau	BarX – Previzualizare Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – La ce folosești Touch Bar?
+BarX – nicht gespeichert	BarX – nesalvat
+Baustein gelöscht	Bloc de text șters
+Beat-Feuerwerk	Artificii pe ritm
+Beenden	Ieșire
+Benachrichtigungen	Notificări
+Bild	Imagine
+Bilder kann man nicht anheften	Imaginile nu pot fi fixate
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Introdu o cheie API în setări (AnthropicKey)
+Bitte nicht stören	Nu deranjați
+Bitte nur kurz	Doar dacă e rapid
+Claude schreibt: 	Claude scrie: 
+Countdown neu berechnet	Numărătoare inversă recalculată
+Danke	Mulțumesc
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Pachetul driverului este încă înregistrat în Windows (pnputil /enum-drivers).
+Dein Redeanteil	Partea ta de vorbire
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Driverul nu a putut fi atribuit la Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Driverul nu a putut fi adăugat în Windows.
+Die Datei ist leer.	Fișierul este gol.
+Die Einstellungsdatei ist fehlerhaft:\n	Fișierul de setări este invalid:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) nu răspunde fără modul de testare.\n\nTreci la soluția de rezervă cu driver + mod de testare? (Repornește apoi.)
+Die Treiberdateien konnten nicht entpackt werden.	Fișierele driverului nu au putut fi extrase.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Vorbești de 3 minute fără pauză – ce-ar fi să pui o întrebare grupului?
+Du redest – bist aber stumm!	Vorbești – dar microfonul e dezactivat!
+Einfügen	Lipește
+Einfügen (anderes Fenster!)	Lipește (altă fereastră!)
+Einrichtung fehlgeschlagen.	Configurarea a eșuat.
+Einstellungen bearbeiten …	Editează setările …
+Einstellungen geladen	Setări încărcate
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Setările nu au putut fi salvate (fișier blocat?): 
+Einstellungen konnten nicht gespeichert werden: 	Setările nu au putut fi salvate: 
+Einstellungen neu laden	Reîncarcă setările
+Emojis, Zeichenzähler, Farbpipette, Social	Emoji, contor de caractere, selector de culori, social media
+Ende: 	Sfârșit: 
+Entfernen fehlgeschlagen.	Eliminarea a eșuat.
+Entfernt. Jetzt neu starten?	Eliminat. Repornești acum?
+Erledigt – die Touch Bar ist aktiv.	Gata – Touch Bar este activ.
+Erledigt. Jetzt neu starten?	Gata. Repornești acum?
+Erneut versuchen	Încearcă din nou
+Erst Text markieren	Selectează mai întâi un text
+Erst Text markieren, dann + tippen	Selectează mai întâi un text, apoi atinge +
+Erst Text markieren, dann Aktion tippen	Selectează mai întâi un text, apoi atinge o acțiune
+F-Tasten (esc tippen = zurück)	Taste F (atinge esc = înapoi)
+F-Tasten aus	Taste F dezactivate
+Fang den Punkt	Prinde punctul
+Farbpipette	Selector de culori
+Farbsättigung ×	Saturație ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Rezumă textul ca listă scurtă cu buline (rânduri care încep cu •).
+Fehler	Eroare
+Fehler: 	Eroare: 
+Feuerwerk	Artificii
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Artificii, animăluț, sintetizator, Ambilight, muzică
+Fn halten	Ține apăsat Fn
+Fokus	Concentrare
+Fokus starten	Pornește concentrarea
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Concentrare, notițe de curs, cartonașe, termene, citări
+Folie {0} / {1}	Diapozitiv {0} / {1}
+Folie – / –	Diapozitiv – / –
+Formeller	Mai formal
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Rescrie textul mai prietenos și mai cald, fără să-l lungești.
+Formuliere den Text professionell und formell (Business-Ton).	Rescrie textul într-un ton profesional și formal.
+Frei – sprich mich an 🙂	Liber – vorbește-mi 🙂
+Freundlicher	Mai prietenos
+Gelöst	Rezolvat
+Gerät	Dispozitiv
+Gerät: 	Dispozitiv: 
+Gespeichert: 	Salvat: 
+Gewitter	Furtună
+Gewusst	Am știut
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Returnează textul neschimbat și adaugă pe un rând nou 5 hashtaguri potrivite.
+Gleiten	Alunecare
+Glocke	Clopoțel
+Hausarbeit	Referat
+Haustier	Animăluț
+Hell	Luminos
+Heute gesamt	Total azi
+Hihi ♥	Hihi ♥
+Huch?!	Ce?!
+Ich melde mich bis morgen bei Ihnen zurück.	Revin cel târziu mâine.
+Intern	Intern
+JETZT!	ACUM!
+JUHU!!	URA!!
+Ja	Da
+Jetzt neu starten	Repornește acum
+Jetzt: 	Acum: 
+KI-Fehler: 	Eroare IA: 
+KI-Text	Text IA
+Karteikarten	Cartonașe
+Kein Ausgabegerät	Niciun dispozitiv de ieșire
+Kein gültiger Inhalt.	Niciun conținut valid.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Niciun termen – atinge pentru a le adăuga în setări (\"Deadlines\").
+Keine Antwort erhalten	Nu s-a primit niciun răspuns
+Keine Audioausgabe verfügbar	Nicio ieșire audio disponibilă
+Keine Kurse erreichbar	Cotații indisponibile
+Keine Sprechernotizen auf dieser Folie.	Nu există notițe pentru acest diapozitiv.
+Keine weiteren Termine heute 🎉	Nicio altă întâlnire azi 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Copiază ceva cu Ctrl+C – ultimele tale texte, linkuri și imagini ajung aici. Atingere = lipește, apăsare lungă = fixează.
+Kopieren	Copiază
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Corectează ortografia, gramatica și punctuația. Nu schimba nimic altceva.
+Korrigieren	Corectează
+Krypto: 	Cripto: 
+Kunde A	Client A
+Kunde B	Client B
+Kurse	Cotații
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Scurtează considerabil textul, păstrând mesajul principal și tonul.
+Kürzen	Scurtează
+Lade Kurse …	Se încarcă cotațiile …
+Lade Wetter …	Se încarcă vremea …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Pune unul sau mai multe degete pe bară și glisează – ca o panglică Moog.
+Live tippen	Tastare live
+Loopback-Fehler 0x	Eroare loopback 0x
+Los geht's!	Să mergem!
+Lv 2: Schleife	Niv. 2: Fundă
+Lv 3: Sonnenbrille	Niv. 3: Ochelari de soare
+Lv 4: Krone	Niv. 4: Coroană
+MacBook Pro mit T1 (2016/17)	MacBook Pro cu T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro cu T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Transformă asta într-o postare captivantă pentru LinkedIn/Instagram, cu un cârlig în primul rând și emoji potrivite.
+Marketing & Kreativ	Marketing și creație
+Markierung	Selecție
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Treci cu mouse-ul peste o culoare → atinge mostra = copiază HEX. Sau trage un deget aici = eșantionează un rând de ecran.
+Max-Level!	Nivel maxim!
+Maximal	Maxim
+Meetings, Präsentationen, Zeiterfassung, Kurse	Ședințe, prezentări, pontaj, cotații
+Mehr!	Mai mult!
+Meta-Desc.	Meta desc.
+MfG	Salutări
+Mikro an	Microfon pornit
+Mikrofon an	Microfon pornit
+Mikrofon stumm	Microfon dezactivat
+Mit Windows starten	Pornește cu Windows
+Mit freundlichen Grüßen\n	Cu stimă\n\n
+Mitschrift	Notițe de curs
+Mittag	Prânz
+Mjam!	Mmm!
+Modus	Mod
+Nebel	Ceață
+Nein	Nu
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Aici trec noile notificări Windows – inclusiv WhatsApp și altele de pe telefon când \"Phone Link\" este conectat.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Nesalvat – fișierul de setări este invalid și nu va fi suprascris. Corectează-l și alege „Reîncarcă setările”.
+Niesel	Burniță
+Nochmal	Din nou
+Nochmal?	Din nou?
+Notizen	Notițe
+Nächstes Accessoire: 	Următorul accesoriu: 
+Ohne Testmodus	Fără mod de testare
+Ort \"	Locație \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Ai timp săptămâna aceasta pentru un apel scurt? Îmi convine de marți până joi.
+Pause	Pauză
+Pause von 	Pauză de 
+Pause vorbei – weiter geht's!	Pauza s-a terminat – continuăm!
+Pausen-Spiele	Jocuri de pauză
+Pausiert	În pauză
+Pomodoro geschafft! 	Pomodoro terminat! 
+Pomodoro zurückgesetzt	Pomodoro resetat
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Prezentare
+Quelle	Sursă
+Quelle: 	Sursă: 
+Reaktionstest	Test de reacție
+Rechteck	Pătrat
+Redezeit: 	Timp de vorbire: 
+Regen	Ploaie
+Rekord 	Record 
+Ruhe-Ampel	Lumina liniștii
+Runner (Leertaste)	Alergător (Spațiu)
+Rückmeldung	Urmărire
+SEO-Titel	Titlu SEO
+Scharfe Schrift (halbfett)	Text clar (semibold)
+Schauer	Averse
+Schließen	Închide
+Schnee	Ninsoare
+Schneeschauer	Averse de ninsoare
+Scrollen	Derulare
+Secure Boot aus	Secure Boot dezactivat
+Senden fehlgeschlagen (Fehler 	Trimiterea a eșuat (eroare 
+Signatur	Semnătură
+Sinus	Sinus
+Skala	Gamă
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Așa arată o notificare pe Touch Bar 👋
+Social Post	Postare
+Spiegel	Oglindă
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Jocurile se deblochează în pauza Pomodoro 🙂 – pornește un Pomodoro în modul Concentrare, apoi sunt libere.
+Spielen	Joacă
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Limba se aplică la următoarea pornire a BarX. Repornești acum?
+Standby – Zeit dazwischen nicht gezählt	Repaus – timpul intermediar nu se numără
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Pornește o prezentare PowerPoint (F5) – diapozitivele, notițele și comenzile apar aici. ◀ ▶ funcționează și în browsere și PDF-uri.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Pornește automat imediat ce Teams, Zoom & co. folosesc microfonul.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Meniul Start, comandă rapidă pe desktop, pornește cu Windows
+Stichpunkte	Buline
+Studium	Studiu
+Säge	Dinți de fierăstrău
+Tag	Zi
+Tagesziel erreicht: 	Obiectiv zilnic atins: 
+Tagesziel: 	Obiectiv zilnic: 
+Team-Call	Apel de echipă
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: notițele vorbitorului apar aici în timpul prezentării.
+Termin	Programare
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Introdu programările la \"DayEvents\" (Outlook este citit automat)
+Textbausteine	Blocuri de text
+Timer starten	Pornește cronometrul
+Timer zurückgesetzt	Cronometru resetat
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Tastează oriunde – fiecare tastă aruncă o scânteie chiar deasupra ei. Spațiu = val, Enter = rachetă, atingere = artificii.
+Tippen = Antwort zeigen	Atingere = arată răspunsul
+Tippen zum Starten	Atinge pentru a începe
+Touch Bar als Display aktiv	Touch Bar activ ca ecran
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar are nevoie de driverul gratuit (cu mod de testare)
+Touch Bar einrichten	Configurare Touch Bar
+Touch Bar einrichten …	Configurează Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar găsit, dar nu s-a putut deschide (eroare 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar în modul taste F (Boot Camp) – atingerea funcționează după instalarea driverului
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar funcționează prin driverul standard Windows (WinUSB)
+Touch Bar verbunden	Touch Bar conectat
+Touch aktiv (	Atingere activă (
+Touch nicht verfügbar (Fehler 	Atingere indisponibilă (eroare 
+Touch spiegeln (falls links/rechts vertauscht)	Oglindește atingerea (dacă stânga/dreapta sunt inversate)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Ecranul Touch Bar (DFRDisplayKm) nu a fost găsit
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Elimini configurarea Touch Bar? După repornire, Touch Bar afișează din nou tastele F obișnuite din Boot Camp.
+Touch-Bar-Helligkeit	Luminozitate Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Reinstalezi și reatribui driverul Touch Bar?\n(Ajută dacă bara rămâne neagră.)
+Touch-Bar-Treiber neu zuweisen …	Reatribuie driverul Touch Bar …
+Touch-Digitizer nicht gefunden	Digitizorul tactil nu a fost găsit
+Touch-Fehler: 	Eroare de atingere: 
+Treiber	Driver
+Treiber entfernen (zurück zu F-Tasten) …	Elimină driverul (înapoi la tastele F) …
+Treiber installiert und aktiv!	Driver instalat și activ!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Driver instalat. Repornește acum – apoi Touch Bar este activ (dacă rămâne negru: repornește încă o dată).
+Treiber neu zuweisen	Reatribuie driverul
+Treiber neu zuweisen oder neu starten	Reatribuie driverul sau repornește
+Treiber nicht gefunden	Driverul nu a fost găsit
+Treiberdatei fehlt im Programm: 	Lipsește un fișier de driver din program: 
+Umgestellt. Jetzt neu starten?	Comutat. Repornești acum?
+Ups!	Hopa!
+Verwerfen	Renunță
+Vielen Dank für Ihre Nachricht! 	Mulțumesc pentru mesaj! 
+Vielleicht	Poate
+Vorlesung	Curs
+Vorschau anzeigen	Arată previzualizarea
+Vorstellung	Introducere
+Warte auf Grün …	Așteaptă verde …
+Weiterbildung	Formare continuă
+Wetter	Vreme
+Wetter nicht erreichbar: 	Vreme indisponibilă: 
+Wiiie!	Iuhuu!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Bun venit în BarX 👋\nAlege un profil – el decide ce moduri apar pe Touch Bar.\nÎl poți schimba oricând cu butonul Mod.
+Windows meldet Fehler 0x	Windows raportează eroarea 0x
+Windows-Testmodus	Mod de testare Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Modul de testare Windows nu a putut fi activat (Secure Boot dezactivat?).
+Wird beim nächsten Start von BarX übernommen.	Se aplică la următoarea pornire a BarX.
+Wofür nutzt du\ndie Touch Bar?	La ce folosești\nTouch Bar?
+Zeichen	Caractere
+Zeichen & Emojis	Caractere și emoji
+Zeichen · 	caractere · 
+Zeichenzähler	Contor de caractere
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Ceasul merge – marcajele includ acum timpul înregistrării
+Zeiterfassung	Pontaj
+Zeiterfassung gestoppt	Pontaj oprit
+Zitat „“	Citat „”
+Zitieren	Citează
+Zu früh! Nochmal tippen	Prea devreme! Atinge din nou
+Zurück an die Arbeit? :(	Înapoi la muncă? :(
+Zwischenablage	Clipboard
+Zwischenablage gerade belegt	Clipboardul este ocupat
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Clipboard, blocuri de text, caractere, derulare
+Zählen	Numără
+\" nicht gefunden – in den Einstellungen (City) ändern	\" nu a fost găsit – schimbă în setări (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nPrenume Nume\nFuncție | Companie\nTel. +40 000 000 000
+\nDie bisherige Datei ist unverändert.	\n\nFișierul anterior este neschimbat.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nDe obicei Secure Boot este încă activ (Utilitarul de securitate la pornire → „Fără securitate”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nDezactivează Secure Boot: repornește Mac-ul ținând Cmd+R → Utilitare → Utilitarul de securitate la pornire → „Fără securitate”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX folosește deocamdată valori implicite și NU va suprascrie fișierul tău. Corectează-l și alege „Reîncarcă setările”. Copie:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nS-a încărcat ultima copie de rezervă funcțională. Fișierul tău invalid se află aici:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nDeschizi acum fișierul de setări?
+\n\nErneut versuchen?	\n\n\n\nÎncerci din nou?
+automatisch · Fokus läuft	automat · concentrare în curs
+automatisch · im Call	automat · în apel
+bcdedit meldet Fehler 	bcdedit raportează eroarea 
+darf an bleiben	poate rămâne activ
+fertig – BarX zeichnet direkt auf die Leiste	gata – BarX desenează direct pe bară
+folgt nach der Einrichtung	urmează după configurare
+glücklich	fericit
+in Ordnung	OK
+kein Call	niciun apel
+keine Touch Bar	fără Touch Bar
+leicht bewölkt	parțial noros
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	trebuie dezactivat în Utilitarul de securitate la pornire (vezi mai jos)
+nicht ermittelbar – wird nach dem Neustart geprüft	nu se poate determina – se verifică după repornire
+noch 	mai sunt 
+nur nötig, falls die Ausweichlösung greift	necesar doar dacă intervine soluția de rezervă
+pnputil meldet Fehler 	pnputil raportează eroarea 
+wird eingeschaltet (nötig für den freien Treiber)	va fi activat (necesar pentru driverul gratuit)
+wird nach 	va fi copiat în 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	activat doar dacă nu funcționează fără mod de testare
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	întâi fără mod de testare – mod de testare doar ca rezervă
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} cuvinte azi
+Übersetze den Text ins Deutsche.	Tradu textul în germană.
+Übersetze den Text ins Englische.	Tradu textul în engleză.
+überzogen 	depășit cu 
+← wischen zum Scrollen →	← glisează pentru derulare →
+→ Deutsch	→ germană
+→ Englisch	→ engleză
+● Vorlesung starten	● Pornește cursul
+⚠ Einstellungen nicht gespeichert	⚠ Setări nesalvate
+✅ Erledigt	✅ Gata
+✨ Eingefügt	✨ Lipit
+✨ Fertig – „Einfügen“ tippen	✨ Gata – atinge „Lipește”
+❓ Nachfragen	❓ De întrebat
+❗ Prüfungsrelevant	❗ Important la examen
+⭐ Wichtig	⭐ Important
+🎺 Tusch	🎺 Fanfară
+👏 Applaus	👏 Aplauze
+📌 Merken	📌 De reținut
+🔁 Wiederholen	🔁 De repetat
+🔔 Richtig	🔔 Corect
+🕒 Zeit	🕒 Ora
+🥁 Trommelwirbel	🥁 Rafală de tobe
+KI-Schlüssel (API-Key) eingeben …	Introdu cheia IA (cheie API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Introdu cheia ta API Anthropic. Este salvată criptat pentru contul tău Windows (DPAPI).
+Speichern	Salvează
+Abbrechen	Anulează
+Schlüssel entfernen	Elimină cheia
+API-Schlüssel gespeichert (verschlüsselt)	Cheie API salvată (criptată)
+API-Schlüssel entfernt	Cheie API eliminată
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Cheia API nu a putut fi decriptată – introdu-o din nou.
+Sprache	Limbă

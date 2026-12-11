@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Ρεκόρ 
+  ·  Profil: 	  ·  Προφίλ: 
+  · bis 	  · έως 
+ (automatisch)	 (αυτόματα)
+ Finger)	 δάχτυλα)
+ Karten	 κάρτες
+ Marker gesetzt	 σημάδι προστέθηκε
+ Min	 λεπ.
+ Min Pause – Lust auf ein Spiel?	 λεπ. διάλειμμα – ένα παιχνίδι;
+ Punkte gefangen!	 πόντοι πιάστηκαν!
+ Punkte – Leertaste/Tippen für Neustart	 πόντοι – Space/άγγιγμα για επανεκκίνηση
+ Std	 ώ
+ Tage 	 ημέρες 
+ Uhr	
+ Wörter	 λέξεις
+ Wörter! 🎉	 λέξεις! 🎉
+ beim Zuweisen (Touch Bar 	 κατά την αντιστοίχιση (Touch Bar 
+ frei	 ελεύθερο
+ gefangen – tippen für neue Runde	 πιάστηκαν – άγγιξε για νέο γύρο
+ gemerkt	 αποθηκεύτηκε
+ kopiert	 αντιγράφηκε
+ läuft	 σε εξέλιξη
+ min erkannt – nicht gezählt	 λεπ. εντοπίστηκαν – δεν μετρούν
+ pausiert	 σε παύση
+ zurückgesetzt	 μηδενίστηκε
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP για λέξεις, Pomodoro και χάδια
+ · tippen zum Wechseln	 · άγγιξε για αλλαγή
+ – Blitz! ⚡	 – κεραυνός! ⚡
+(Autor et al., Jahr)	(Συγγραφέας κ.ά., έτος)
+(Autor, Jahr)	(Συγγραφέας, έτος)
+(Autor, Jahr, S. )	(Συγγραφέας, έτος, σ. )
+(ebd., S. )	(ό.π., σ. )
+(vgl. Autor, Jahr, S. )	(βλ. Συγγραφέας, έτος, σ. )
+Abgaben	Προθεσμίες
+Abstimmung	Ψηφοφορία
+Abstimmung zurückgesetzt	Η ψηφοφορία μηδενίστηκε
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Το αίτημα διαχειριστή απορρίφθηκε – χωρίς δικαιώματα διαχειριστή το πρόγραμμα οδήγησης δεν μπορεί να εγκατασταθεί.
+Aktualisiere …	Ενημέρωση …
+Alle Modi freigeschaltet	Όλες οι λειτουργίες ξεκλειδώθηκαν
+Alles	Όλα
+Alles einrichten	Ρύθμιση όλων
+Als Nächstes: 	Επόμενο: 
+Ampel: automatisch	Φανάρι: αυτόματα
+Angeheftet	Καρφιτσωμένο
+Audio nicht verfügbar	Ο ήχος δεν είναι διαθέσιμος
+Automatisch: Meeting	Αυτόματα: Σύσκεψη
+Automatisch: Präsentation	Αυτόματα: Παρουσίαση
+Autsch! 	Άου! 
+Balken	Μπάρες
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	Το BarX αναγνωρίζει τη συσκευή σου και ρυθμίζει μόνο ό,τι χρειάζεται (το πρόγραμμα οδήγησης περιλαμβάνεται).\nΕπιβεβαιώνεις το αίτημα διαχειριστή το πολύ μία φορά.
+BarX installieren	Εγκατάσταση BarX
+BarX installiert	Το BarX εγκαταστάθηκε
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	Το BarX είναι εγκατεστημένο. Χωρίς Touch Bar, το παράθυρο προεπισκόπησης δείχνει τη γραμμή στην οθόνη.
+BarX läuft	Το BarX εκτελείται
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	Το BarX εκτελείται ήδη (εικονίδιο κάτω δεξιά στη γραμμή εργασιών).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	Το BarX εκτελείται σε λειτουργία προεπισκόπησης – δεν χρειάζονται πρόγραμμα οδήγησης ή δοκιμαστική λειτουργία
+BarX – Einstellungen	BarX – Ρυθμίσεις
+BarX – Touch Bar einrichten	BarX – Ρύθμιση Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar για Windows
+BarX – Touch-Bar-Vorschau	BarX – Προεπισκόπηση Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Για τι χρησιμοποιείς το Touch Bar;
+BarX – nicht gespeichert	BarX – δεν αποθηκεύτηκε
+Baustein gelöscht	Το μπλοκ κειμένου διαγράφηκε
+Beat-Feuerwerk	Πυροτεχνήματα στον ρυθμό
+Beenden	Έξοδος
+Benachrichtigungen	Ειδοποιήσεις
+Bild	Εικόνα
+Bilder kann man nicht anheften	Οι εικόνες δεν μπορούν να καρφιτσωθούν
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Εισήγαγε κλειδί API στις ρυθμίσεις (AnthropicKey)
+Bitte nicht stören	Μην ενοχλείτε
+Bitte nur kurz	Μόνο αν είναι γρήγορο
+Claude schreibt: 	Το Claude γράφει: 
+Countdown neu berechnet	Η αντίστροφη μέτρηση υπολογίστηκε ξανά
+Danke	Ευχαριστώ
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Το πακέτο του προγράμματος οδήγησης είναι ακόμη καταχωρημένο στα Windows (pnputil /enum-drivers).
+Dein Redeanteil	Το μερίδιό σου στην ομιλία
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Δεν ήταν δυνατή η αντιστοίχιση του προγράμματος οδήγησης στο Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Δεν ήταν δυνατή η προσθήκη του προγράμματος οδήγησης στα Windows.
+Die Datei ist leer.	Το αρχείο είναι κενό.
+Die Einstellungsdatei ist fehlerhaft:\n	Το αρχείο ρυθμίσεων δεν είναι έγκυρο:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Το Touch Bar (T1) δεν αποκρίνεται χωρίς δοκιμαστική λειτουργία.\n\nΜετάβαση στη λύση εφεδρείας με πρόγραμμα οδήγησης + δοκιμαστική λειτουργία; (Μετά επανεκκίνηση.)
+Die Treiberdateien konnten nicht entpackt werden.	Δεν ήταν δυνατή η αποσυμπίεση των αρχείων του προγράμματος οδήγησης.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Μιλάς 3 λεπτά χωρίς διακοπή – μήπως να κάνεις μια ερώτηση στην ομάδα;
+Du redest – bist aber stumm!	Μιλάς – αλλά το μικρόφωνο είναι σε σίγαση!
+Einfügen	Επικόλληση
+Einfügen (anderes Fenster!)	Επικόλληση (άλλο παράθυρο!)
+Einrichtung fehlgeschlagen.	Η ρύθμιση απέτυχε.
+Einstellungen bearbeiten …	Επεξεργασία ρυθμίσεων …
+Einstellungen geladen	Οι ρυθμίσεις φορτώθηκαν
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων (κλειδωμένο αρχείο;): 
+Einstellungen konnten nicht gespeichert werden: 	Δεν ήταν δυνατή η αποθήκευση των ρυθμίσεων: 
+Einstellungen neu laden	Επαναφόρτωση ρυθμίσεων
+Emojis, Zeichenzähler, Farbpipette, Social	Emoji, μετρητής χαρακτήρων, επιλογέας χρώματος, social media
+Ende: 	Τέλος: 
+Entfernen fehlgeschlagen.	Η αφαίρεση απέτυχε.
+Entfernt. Jetzt neu starten?	Αφαιρέθηκε. Επανεκκίνηση τώρα;
+Erledigt – die Touch Bar ist aktiv.	Έτοιμο – το Touch Bar είναι ενεργό.
+Erledigt. Jetzt neu starten?	Έτοιμο. Επανεκκίνηση τώρα;
+Erneut versuchen	Δοκίμασε ξανά
+Erst Text markieren	Επίλεξε πρώτα κείμενο
+Erst Text markieren, dann + tippen	Επίλεξε πρώτα κείμενο και μετά άγγιξε +
+Erst Text markieren, dann Aktion tippen	Επίλεξε πρώτα κείμενο και μετά άγγιξε μια ενέργεια
+F-Tasten (esc tippen = zurück)	Πλήκτρα F (άγγιγμα esc = πίσω)
+F-Tasten aus	Πλήκτρα F απενεργοποιημένα
+Fang den Punkt	Πιάσε την τελεία
+Farbpipette	Επιλογέας χρώματος
+Farbsättigung ×	Κορεσμός ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Συνόψισε το κείμενο ως σύντομη λίστα κουκκίδων (γραμμές που αρχίζουν με •).
+Fehler	Σφάλμα
+Fehler: 	Σφάλμα: 
+Feuerwerk	Πυροτεχνήματα
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Πυροτεχνήματα, κατοικίδιο, synth, Ambilight, μουσική
+Fn halten	Κράτα πατημένο το Fn
+Fokus	Συγκέντρωση
+Fokus starten	Έναρξη συγκέντρωσης
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Συγκέντρωση, σημειώσεις διαλέξεων, κάρτες, προθεσμίες, παραπομπές
+Folie {0} / {1}	Διαφάνεια {0} / {1}
+Folie – / –	Διαφάνεια – / –
+Formeller	Πιο επίσημο
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Ξαναγράψε το κείμενο πιο φιλικά και ζεστά, χωρίς να το μακρύνεις.
+Formuliere den Text professionell und formell (Business-Ton).	Ξαναγράψε το κείμενο σε επαγγελματικό, επίσημο ύφος.
+Frei – sprich mich an 🙂	Ελεύθερος – μίλα μου 🙂
+Freundlicher	Πιο φιλικό
+Gelöst	Λύθηκε
+Gerät	Συσκευή
+Gerät: 	Συσκευή: 
+Gespeichert: 	Αποθηκεύτηκε: 
+Gewitter	Καταιγίδα
+Gewusst	Το ήξερα
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Επίστρεψε το κείμενο αμετάβλητο και πρόσθεσε σε νέα γραμμή 5 κατάλληλα hashtag.
+Gleiten	Γλίστρημα
+Glocke	Καμπάνα
+Hausarbeit	Εργασία
+Haustier	Κατοικίδιο
+Hell	Φωτεινό
+Heute gesamt	Σύνολο σήμερα
+Hihi ♥	Χιχι ♥
+Huch?!	Ε;!
+Ich melde mich bis morgen bei Ihnen zurück.	Θα επανέλθω το αργότερο αύριο.
+Intern	Εσωτερικό
+JETZT!	ΤΩΡΑ!
+JUHU!!	ΖΗΤΩ!!
+Ja	Ναι
+Jetzt neu starten	Επανεκκίνηση τώρα
+Jetzt: 	Τώρα: 
+KI-Fehler: 	Σφάλμα ΤΝ: 
+KI-Text	Κείμενο ΤΝ
+Karteikarten	Κάρτες
+Kein Ausgabegerät	Καμία συσκευή εξόδου
+Kein gültiger Inhalt.	Κανένα έγκυρο περιεχόμενο.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Δεν υπάρχουν προθεσμίες – άγγιξε για να τις προσθέσεις στις ρυθμίσεις (\"Deadlines\").
+Keine Antwort erhalten	Δεν ελήφθη απάντηση
+Keine Audioausgabe verfügbar	Δεν υπάρχει διαθέσιμη έξοδος ήχου
+Keine Kurse erreichbar	Οι τιμές δεν είναι διαθέσιμες
+Keine Sprechernotizen auf dieser Folie.	Δεν υπάρχουν σημειώσεις σε αυτή τη διαφάνεια.
+Keine weiteren Termine heute 🎉	Δεν υπάρχουν άλλα ραντεβού σήμερα 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Αντίγραψε κάτι με Ctrl+C – τα πιο πρόσφατα κείμενα, σύνδεσμοι και εικόνες σου εμφανίζονται εδώ. Άγγιγμα = επικόλληση, παρατεταμένο πάτημα = καρφίτσωμα.
+Kopieren	Αντιγραφή
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Διόρθωσε την ορθογραφία, τη γραμματική και τη στίξη. Μην αλλάξεις τίποτε άλλο.
+Korrigieren	Διόρθωση
+Krypto: 	Κρυπτο: 
+Kunde A	Πελάτης Α
+Kunde B	Πελάτης Β
+Kurse	Τιμές
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Σύντομευσε σημαντικά το κείμενο, κρατώντας το κύριο μήνυμα και το ύφος.
+Kürzen	Σύντμηση
+Lade Kurse …	Φόρτωση τιμών …
+Lade Wetter …	Φόρτωση καιρού …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Βάλε ένα ή περισσότερα δάχτυλα στη γραμμή και γλίστρα – σαν Moog ribbon.
+Live tippen	Ζωντανή πληκτρολόγηση
+Loopback-Fehler 0x	Σφάλμα loopback 0x
+Los geht's!	Πάμε!
+Lv 2: Schleife	Επ. 2: Φιόγκος
+Lv 3: Sonnenbrille	Επ. 3: Γυαλιά ηλίου
+Lv 4: Krone	Επ. 4: Στέμμα
+MacBook Pro mit T1 (2016/17)	MacBook Pro με T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro με T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Μετάτρεψε αυτό σε μια ελκυστική ανάρτηση για LinkedIn/Instagram με ένα «άγκιστρο» στην πρώτη γραμμή και κατάλληλα emoji.
+Marketing & Kreativ	Μάρκετινγκ και δημιουργικό
+Markierung	Επιλογή
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Πέρασε το ποντίκι πάνω από ένα χρώμα → άγγιξε το δείγμα = αντιγραφή HEX. Ή σύρε ένα δάχτυλο εδώ = δειγματοληψία μιας γραμμής της οθόνης.
+Max-Level!	Μέγιστο επίπεδο!
+Maximal	Μέγιστη
+Meetings, Präsentationen, Zeiterfassung, Kurse	Συσκέψεις, παρουσιάσεις, καταγραφή χρόνου, τιμές
+Mehr!	Κι άλλο!
+Meta-Desc.	Meta περιγρ.
+MfG	Χαιρετισμούς
+Mikro an	Μικρόφωνο ανοιχτό
+Mikrofon an	Μικρόφωνο ανοιχτό
+Mikrofon stumm	Μικρόφωνο σε σίγαση
+Mit Windows starten	Εκκίνηση με τα Windows
+Mit freundlichen Grüßen\n	Με εκτίμηση\n\n
+Mitschrift	Σημειώσεις διαλέξεων
+Mittag	Μεσημέρι
+Mjam!	Νιαμ!
+Modus	Λειτουργία
+Nebel	Ομίχλη
+Nein	Όχι
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Εδώ περνούν οι νέες ειδοποιήσεις των Windows – ακόμη και WhatsApp κ.λπ. από το κινητό, όταν είναι συνδεδεμένο το \"Phone Link\".
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Δεν αποθηκεύτηκε – το αρχείο ρυθμίσεων δεν είναι έγκυρο και δεν θα αντικατασταθεί. Διόρθωσέ το και επίλεξε «Επαναφόρτωση ρυθμίσεων».
+Niesel	Ψιχάλα
+Nochmal	Ξανά
+Nochmal?	Ξανά;
+Notizen	Σημειώσεις
+Nächstes Accessoire: 	Επόμενο αξεσουάρ: 
+Ohne Testmodus	Χωρίς δοκιμαστική λειτουργία
+Ort \"	Τοποθεσία \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Έχεις χρόνο αυτή την εβδομάδα για μια σύντομη κλήση; Μου ταιριάζει Τρίτη έως Πέμπτη.
+Pause	Διάλειμμα
+Pause von 	Διάλειμμα 
+Pause vorbei – weiter geht's!	Τέλος διαλείμματος – συνεχίζουμε!
+Pausen-Spiele	Παιχνίδια διαλείμματος
+Pausiert	Σε παύση
+Pomodoro geschafft! 	Το Pomodoro ολοκληρώθηκε! 
+Pomodoro zurückgesetzt	Το Pomodoro μηδενίστηκε
+Profil	Προφίλ
+Profil: 	Προφίλ: 
+Präsentation	Παρουσίαση
+Quelle	Πηγή
+Quelle: 	Πηγή: 
+Reaktionstest	Τεστ αντίδρασης
+Rechteck	Τετραγωνική
+Redezeit: 	Χρόνος ομιλίας: 
+Regen	Βροχή
+Rekord 	Ρεκόρ 
+Ruhe-Ampel	Φως ησυχίας
+Runner (Leertaste)	Δρομέας (Space)
+Rückmeldung	Συνέχεια
+SEO-Titel	Τίτλος SEO
+Scharfe Schrift (halbfett)	Καθαρό κείμενο (ημιέντονο)
+Schauer	Μπόρες
+Schließen	Κλείσιμο
+Schnee	Χιόνι
+Schneeschauer	Χιονόπτωση
+Scrollen	Κύλιση
+Secure Boot aus	Secure Boot απενεργοποιημένο
+Senden fehlgeschlagen (Fehler 	Η αποστολή απέτυχε (σφάλμα 
+Signatur	Υπογραφή
+Sinus	Ημίτονο
+Skala	Κλίμακα
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Έτσι φαίνεται μια ειδοποίηση στο Touch Bar 👋
+Social Post	Ανάρτηση
+Spiegel	Κατοπτρισμός
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Τα παιχνίδια ξεκλειδώνονται στο διάλειμμα Pomodoro 🙂 – ξεκίνα ένα Pomodoro στη λειτουργία Συγκέντρωση, μετά είναι ελεύθερα.
+Spielen	Παίξε
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Η γλώσσα θα εφαρμοστεί στην επόμενη εκκίνηση του BarX. Επανεκκίνηση τώρα;
+Standby – Zeit dazwischen nicht gezählt	Αναμονή – ο ενδιάμεσος χρόνος δεν μετρά
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Ξεκίνα μια προβολή παρουσίασης PowerPoint (F5) – διαφάνειες, σημειώσεις και χειριστήρια εμφανίζονται εδώ. ◀ ▶ λειτουργούν και σε προγράμματα περιήγησης και PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Ξεκινά αυτόματα μόλις Teams, Zoom κ.λπ. χρησιμοποιήσουν το μικρόφωνο.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Μενού Έναρξη, συντόμευση στην επιφάνεια εργασίας, ξεκινά με τα Windows
+Stichpunkte	Κουκκίδες
+Studium	Σπουδές
+Säge	Πριονωτή
+Tag	Ημέρα
+Tagesziel erreicht: 	Ο ημερήσιος στόχος επιτεύχθηκε: 
+Tagesziel: 	Ημερήσιος στόχος: 
+Team-Call	Κλήση ομάδας
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Τηλεπρόμπτερ: οι σημειώσεις ομιλητή εμφανίζονται εδώ κατά την παρουσίαση.
+Termin	Ραντεβού
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Πρόσθεσε ραντεβού στο \"DayEvents\" (το Outlook διαβάζεται αυτόματα)
+Textbausteine	Μπλοκ κειμένου
+Timer starten	Έναρξη χρονομέτρου
+Timer zurückgesetzt	Το χρονόμετρο μηδενίστηκε
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Γράψε οπουδήποτε – κάθε πλήκτρο πετάει μια σπίθα ακριβώς από πάνω του. Space = κύμα, Enter = πύραυλος, άγγιγμα = πυροτεχνήματα.
+Tippen = Antwort zeigen	Άγγιγμα = εμφάνιση απάντησης
+Tippen zum Starten	Άγγιξε για έναρξη
+Touch Bar als Display aktiv	Το Touch Bar είναι ενεργό ως οθόνη
+Touch Bar braucht den freien Treiber (mit Testmodus)	Το Touch Bar χρειάζεται το δωρεάν πρόγραμμα οδήγησης (με δοκιμαστική λειτουργία)
+Touch Bar einrichten	Ρύθμιση Touch Bar
+Touch Bar einrichten …	Ρύθμιση Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Το Touch Bar βρέθηκε, αλλά δεν άνοιξε (σφάλμα 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar σε λειτουργία πλήκτρων F (Boot Camp) – η αφή λειτουργεί μετά την εγκατάσταση του προγράμματος οδήγησης
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Το Touch Bar λειτουργεί μέσω του τυπικού προγράμματος οδήγησης των Windows (WinUSB)
+Touch Bar verbunden	Το Touch Bar συνδέθηκε
+Touch aktiv (	Αφή ενεργή (
+Touch nicht verfügbar (Fehler 	Αφή μη διαθέσιμη (σφάλμα 
+Touch spiegeln (falls links/rechts vertauscht)	Κατοπτρισμός αφής (αν αριστερά/δεξιά είναι αντεστραμμένα)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Η οθόνη του Touch Bar (DFRDisplayKm) δεν βρέθηκε
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Αφαίρεση της ρύθμισης του Touch Bar; Μετά την επανεκκίνηση το Touch Bar δείχνει ξανά τα κανονικά πλήκτρα F του Boot Camp.
+Touch-Bar-Helligkeit	Φωτεινότητα Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Επανεγκατάσταση και εκ νέου αντιστοίχιση του προγράμματος οδήγησης Touch Bar;\n(Βοηθά αν η γραμμή μένει μαύρη.)
+Touch-Bar-Treiber neu zuweisen …	Εκ νέου αντιστοίχιση προγράμματος οδήγησης Touch Bar …
+Touch-Digitizer nicht gefunden	Ο ψηφιοποιητής αφής δεν βρέθηκε
+Touch-Fehler: 	Σφάλμα αφής: 
+Treiber	Πρόγραμμα οδήγησης
+Treiber entfernen (zurück zu F-Tasten) …	Αφαίρεση προγράμματος οδήγησης (πίσω στα πλήκτρα F) …
+Treiber installiert und aktiv!	Το πρόγραμμα οδήγησης εγκαταστάθηκε και είναι ενεργό!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Το πρόγραμμα οδήγησης εγκαταστάθηκε. Κάνε επανεκκίνηση τώρα – μετά το Touch Bar είναι ενεργό (αν μείνει μαύρο: κάνε επανεκκίνηση άλλη μία φορά).
+Treiber neu zuweisen	Εκ νέου αντιστοίχιση προγράμματος οδήγησης
+Treiber neu zuweisen oder neu starten	Εκ νέου αντιστοίχιση προγράμματος οδήγησης ή επανεκκίνηση
+Treiber nicht gefunden	Το πρόγραμμα οδήγησης δεν βρέθηκε
+Treiberdatei fehlt im Programm: 	Λείπει αρχείο προγράμματος οδήγησης από το πρόγραμμα: 
+Umgestellt. Jetzt neu starten?	Άλλαξε. Επανεκκίνηση τώρα;
+Ups!	Ωχ!
+Verwerfen	Απόρριψη
+Vielen Dank für Ihre Nachricht! 	Ευχαριστώ για το μήνυμά σου! 
+Vielleicht	Ίσως
+Vorlesung	Διάλεξη
+Vorschau anzeigen	Εμφάνιση προεπισκόπησης
+Vorstellung	Εισαγωγή
+Warte auf Grün …	Περίμενε το πράσινο …
+Weiterbildung	Επιμόρφωση
+Wetter	Καιρός
+Wetter nicht erreichbar: 	Ο καιρός δεν είναι διαθέσιμος: 
+Wiiie!	Γιούπι!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Καλώς ήρθες στο BarX 👋\nΔιάλεξε ένα προφίλ – καθορίζει ποιες λειτουργίες εμφανίζονται στο Touch Bar.\nΜπορείς να το αλλάξεις οποτεδήποτε με το κουμπί Λειτουργία.
+Windows meldet Fehler 0x	Τα Windows αναφέρουν σφάλμα 0x
+Windows-Testmodus	Δοκιμαστική λειτουργία των Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Δεν ήταν δυνατή η ενεργοποίηση της δοκιμαστικής λειτουργίας των Windows (είναι απενεργοποιημένο το Secure Boot;).
+Wird beim nächsten Start von BarX übernommen.	Ισχύει από την επόμενη εκκίνηση του BarX.
+Wofür nutzt du\ndie Touch Bar?	Για τι χρησιμοποιείς\nτο Touch Bar;
+Zeichen	Χαρακτήρες
+Zeichen & Emojis	Χαρακτήρες και emoji
+Zeichen · 	χαρακτήρες · 
+Zeichenzähler	Μετρητής χαρακτήρων
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Το ρολόι τρέχει – τα σημάδια περιέχουν τώρα τον χρόνο ηχογράφησης
+Zeiterfassung	Καταγραφή χρόνου
+Zeiterfassung gestoppt	Η καταγραφή χρόνου σταμάτησε
+Zitat „“	Παράθεμα «»
+Zitieren	Παραπομπή
+Zu früh! Nochmal tippen	Πολύ νωρίς! Άγγιξε ξανά
+Zurück an die Arbeit? :(	Πίσω στη δουλειά; :(
+Zwischenablage	Πρόχειρο
+Zwischenablage gerade belegt	Το πρόχειρο είναι απασχολημένο
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Πρόχειρο, μπλοκ κειμένου, χαρακτήρες, κύλιση
+Zählen	Καταμέτρηση
+\" nicht gefunden – in den Einstellungen (City) ändern	\" δεν βρέθηκε – άλλαξέ το στις ρυθμίσεις (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nΌνομα Επώνυμο\nΘέση | Εταιρεία\nΤηλ. +30 000 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nΤο προηγούμενο αρχείο παραμένει αμετάβλητο.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nΣυνήθως το Secure Boot είναι ακόμη ενεργό (Βοήθημα ασφάλειας εκκίνησης → «Καμία ασφάλεια»).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nΑπενεργοποίηση Secure Boot: επανεκκίνησε το Mac κρατώντας Cmd+R → Βοηθήματα → Βοήθημα ασφάλειας εκκίνησης → «Καμία ασφάλεια».
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nΤο BarX χρησιμοποιεί προς το παρόν προεπιλεγμένες τιμές και ΔΕΝ θα αντικαταστήσει το αρχείο σου. Διόρθωσέ το και επίλεξε «Επαναφόρτωση ρυθμίσεων». Αντίγραφο:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nΦορτώθηκε το τελευταίο λειτουργικό αντίγραφο ασφαλείας. Το μη έγκυρο αρχείο σου βρίσκεται εδώ:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nΆνοιγμα του αρχείου ρυθμίσεων τώρα;
+\n\nErneut versuchen?	\n\n\n\nΝέα προσπάθεια;
+automatisch · Fokus läuft	αυτόματα · συγκέντρωση σε εξέλιξη
+automatisch · im Call	αυτόματα · σε κλήση
+bcdedit meldet Fehler 	το bcdedit αναφέρει σφάλμα 
+darf an bleiben	μπορεί να μείνει ενεργό
+fertig – BarX zeichnet direkt auf die Leiste	έτοιμο – το BarX σχεδιάζει απευθείας στη γραμμή
+folgt nach der Einrichtung	ακολουθεί μετά τη ρύθμιση
+glücklich	χαρούμενο
+in Ordnung	OK
+kein Call	καμία κλήση
+keine Touch Bar	χωρίς Touch Bar
+leicht bewölkt	μερικώς νεφελώδης
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	πρέπει να είναι απενεργοποιημένο στο Βοήθημα ασφάλειας εκκίνησης (βλ. παρακάτω)
+nicht ermittelbar – wird nach dem Neustart geprüft	δεν μπορεί να προσδιοριστεί – ελέγχεται μετά την επανεκκίνηση
+noch 	απομένουν 
+nur nötig, falls die Ausweichlösung greift	χρειάζεται μόνο αν ενεργοποιηθεί η λύση εφεδρείας
+pnputil meldet Fehler 	το pnputil αναφέρει σφάλμα 
+wird eingeschaltet (nötig für den freien Treiber)	θα ενεργοποιηθεί (απαιτείται για το δωρεάν πρόγραμμα οδήγησης)
+wird nach 	θα αντιγραφεί στο 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	ενεργοποιείται μόνο αν δεν λειτουργεί χωρίς δοκιμαστική λειτουργία
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	πρώτα χωρίς δοκιμαστική λειτουργία – δοκιμαστική λειτουργία μόνο ως εφεδρεία
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} λέξεις σήμερα
+Übersetze den Text ins Deutsche.	Μετάφρασε το κείμενο στα γερμανικά.
+Übersetze den Text ins Englische.	Μετάφρασε το κείμενο στα αγγλικά.
+überzogen 	υπέρβαση κατά 
+← wischen zum Scrollen →	← σύρε για κύλιση →
+→ Deutsch	→ γερμανικά
+→ Englisch	→ αγγλικά
+● Vorlesung starten	● Έναρξη διάλεξης
+⚠ Einstellungen nicht gespeichert	⚠ Οι ρυθμίσεις δεν αποθηκεύτηκαν
+✅ Erledigt	✅ Έτοιμο
+✨ Eingefügt	✨ Επικολλήθηκε
+✨ Fertig – „Einfügen“ tippen	✨ Έτοιμο – άγγιξε «Επικόλληση»
+❓ Nachfragen	❓ Να ρωτήσω
+❗ Prüfungsrelevant	❗ Σημαντικό για εξετάσεις
+⭐ Wichtig	⭐ Σημαντικό
+🎺 Tusch	🎺 Φανφάρα
+👏 Applaus	👏 Χειροκρότημα
+📌 Merken	📌 Να θυμάμαι
+🔁 Wiederholen	🔁 Επανάληψη
+🔔 Richtig	🔔 Σωστό
+🕒 Zeit	🕒 Ώρα
+🥁 Trommelwirbel	🥁 Τυμπανοκρουσία
+KI-Schlüssel (API-Key) eingeben …	Εισαγωγή κλειδιού ΤΝ (κλειδί API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Εισήγαγε το κλειδί API της Anthropic. Αποθηκεύεται κρυπτογραφημένο για τον λογαριασμό σου στα Windows (DPAPI).
+Speichern	Αποθήκευση
+Abbrechen	Ακύρωση
+Schlüssel entfernen	Αφαίρεση κλειδιού
+API-Schlüssel gespeichert (verschlüsselt)	Το κλειδί API αποθηκεύτηκε (κρυπτογραφημένο)
+API-Schlüssel entfernt	Το κλειδί API αφαιρέθηκε
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Δεν ήταν δυνατή η αποκρυπτογράφηση του κλειδιού API – εισήγαγέ το ξανά.
+Sprache	Γλώσσα

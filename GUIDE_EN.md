@@ -1,5 +1,8 @@
 # BarX Beta V4.5 – your Touch Bar on Windows
 
+Ubuntu 24.04 is also supported. Native Linux installation and usage are documented in the [Ubuntu guide](Ubuntu/README.en.md). The following driver and Boot Camp instructions apply to Windows.
+
+
 ## New in Beta V4.5: community update for all supported models
 
 - **Expandable control strip:** Up to three configurable quick actions and an expand button stay on the right. Access screen brightness, keyboard backlight, volume and media beside your current mode. The strip is optional.

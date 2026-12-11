@@ -1,0 +1,17 @@
+[Unit]
+Description=Connect the Apple Touch Bar display for BarX
+After=systemd-udev-trigger.service
+
+[Service]
+Type=oneshot
+ExecStartPre=/usr/sbin/modprobe uinput
+ExecStartPre=/usr/sbin/modprobe appletbdrm
+ExecStart=/usr/bin/python3 -I /usr/local/lib/barx-linux/barx-display-setup
+TimeoutStartSec=90
+ProtectHome=true
+ProtectSystem=strict
+PrivateTmp=true
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

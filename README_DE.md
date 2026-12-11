@@ -1,17 +1,23 @@
 # BarX — Beta V4.5
-**Garage Lab AI · Touch Bar unter Windows / Boot Camp · Version 0.9.4.5**
+**Garage Lab AI · Touch Bar unter Windows / Boot Camp und Ubuntu · Windows 0.9.4.5 · Ubuntu 0.2.2**
 
 **Deutsch** · [English](README.md) · [Beta V4.5 herunterladen](https://github.com/Dirtyx686/BarX/releases/tag/v0.9.4.5-beta)
 
 ![BarX-Übersicht — erzeugtes Demo-Mockup](docs/images/cover.png)
 
-BarX macht die Touch Bar eines Intel-MacBook Pro unter Windows zum konfigurierbaren Bildschirm mit Touch: **31 Modi in sechs Profilen** für Studium, Business, Office, kreative Arbeit und Fun. Die Oberfläche unterstützt alle 24 Amtssprachen der EU; Anleitungen und Vorschauen gibt es auf Deutsch und Englisch.
+BarX macht die Touch Bar eines Intel-MacBook Pro unter Windows oder Ubuntu zum konfigurierbaren Bildschirm mit Touch: **31 Modi in sechs Profilen** für Studium, Business, Office, kreative Arbeit und Fun. Die Oberfläche unterstützt alle 24 Amtssprachen der EU; Anleitungen und Vorschauen gibt es auf Deutsch und Englisch.
 
-## Beta / Haftungsausschluss
+## Ubuntu 24.04
+
+Die native Ubuntu-Version enthält die 31 Originalmodule, ein GTK-Einstellungsfenster und die GNOME-Anbindung. Das Startsymbol erscheint unter **Anwendungen anzeigen**. **BarX-Symbol oben → Einstellungen …** öffnet die Optionen. Der Displaydienst verbindet die Touch Bar auch nach einem Neustart.
+
+Geprüft auf MacBookPro15,1 mit GNOME 46 / Wayland und T2-Kernel. Installations- und Hardwarevoraussetzungen stehen in der [Ubuntu-Anleitung](Ubuntu/README.md). [English Ubuntu guide](Ubuntu/README.en.md).
+
+## Windows-Beta / Haftungsausschluss
 
 **BETA-SOFTWARE. Nutzung auf eigene Gefahr. Keine Gewährleistung. Garage Lab AI übernimmt keine Haftung für Schäden durch Installation oder Nutzung.**
 
-Auf T2-MacBooks benötigt der mitgelieferte Treiber den Windows-Testmodus und deaktiviertes Secure Boot. Die Installation verändert Treiberzuweisungen und Starteinstellungen. Manche Spiele mit Anti-Cheat starten im Testmodus nicht. Läuft BarX nicht, kann die Touch Bar einschließlich Escape schwarz bleiben. Bitte vor der Installation die Anleitung lesen.
+Unter Windows auf T2-MacBooks benötigt der mitgelieferte Treiber den Windows-Testmodus und deaktiviertes Secure Boot. Die Installation verändert Treiberzuweisungen und Starteinstellungen. Manche Spiele mit Anti-Cheat starten im Testmodus nicht. Läuft BarX nicht, kann die Touch Bar einschließlich Escape schwarz bleiben. Bitte vor der Installation die Anleitung lesen.
 
 ## Funktionen
 

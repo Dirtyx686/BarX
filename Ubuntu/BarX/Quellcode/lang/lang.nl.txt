@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Record 
+  ·  Profil: 	  ·  Profiel: 
+  · bis 	  · tot 
+ (automatisch)	 (automatisch)
+ Finger)	 vingers)
+ Karten	 kaarten
+ Marker gesetzt	 markering gezet
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min pauze – zin in een spelletje?
+ Punkte gefangen!	 punten gevangen!
+ Punkte – Leertaste/Tippen für Neustart	 punten – spatie/tik om opnieuw te beginnen
+ Std	 u
+ Tage 	 dagen 
+ Uhr	
+ Wörter	 woorden
+ Wörter! 🎉	 woorden! 🎉
+ beim Zuweisen (Touch Bar 	 bij het toewijzen (Touch Bar 
+ frei	 vrij
+ gefangen – tippen für neue Runde	 gevangen – tik voor een nieuwe ronde
+ gemerkt	 opgeslagen
+ kopiert	 gekopieerd
+ läuft	 loopt
+ min erkannt – nicht gezählt	 min gedetecteerd – niet geteld
+ pausiert	 gepauzeerd
+ zurückgesetzt	 gereset
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP voor woorden, Pomodoro's en aaien
+ · tippen zum Wechseln	 · tik om te wisselen
+ – Blitz! ⚡	 – bliksem! ⚡
+(Autor et al., Jahr)	(Auteur et al., jaar)
+(Autor, Jahr)	(Auteur, jaar)
+(Autor, Jahr, S. )	(Auteur, jaar, p. )
+(ebd., S. )	(ibid., p. )
+(vgl. Autor, Jahr, S. )	(vgl. Auteur, jaar, p. )
+Abgaben	Deadlines
+Abstimmung	Peiling
+Abstimmung zurückgesetzt	Peiling gereset
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Beheerdersvraag geweigerd – zonder beheerdersrechten kan het stuurprogramma niet worden geïnstalleerd.
+Aktualisiere …	Bijwerken …
+Alle Modi freigeschaltet	Alle modi ontgrendeld
+Alles	Alles
+Alles einrichten	Alles instellen
+Als Nächstes: 	Hierna: 
+Ampel: automatisch	Stoplicht: automatisch
+Angeheftet	Vastgezet
+Audio nicht verfügbar	Audio niet beschikbaar
+Automatisch: Meeting	Automatisch: Vergadering
+Automatisch: Präsentation	Automatisch: Presentatie
+Autsch! 	Au! 
+Balken	Balken
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX herkent je apparaat en installeert alleen wat nodig is (stuurprogramma inbegrepen).\nJe bevestigt de beheerdersvraag hooguit één keer.
+BarX installieren	BarX installeren
+BarX installiert	BarX geïnstalleerd
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX is geïnstalleerd. Zonder Touch Bar toont het voorbeeldvenster de balk op het scherm.
+BarX läuft	BarX is actief
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX draait al (pictogram rechtsonder in de taakbalk).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX draait in voorbeeldmodus – geen stuurprogramma of testmodus nodig
+BarX – Einstellungen	BarX – Instellingen
+BarX – Touch Bar einrichten	BarX – Touch Bar instellen
+BarX – Touch Bar für Windows	BarX – Touch Bar voor Windows
+BarX – Touch-Bar-Vorschau	BarX – Touch Bar-voorbeeld
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Waarvoor gebruik je je Touch Bar?
+BarX – nicht gespeichert	BarX – niet opgeslagen
+Baustein gelöscht	Tekstblok verwijderd
+Beat-Feuerwerk	Vuurwerk op de beat
+Beenden	Afsluiten
+Benachrichtigungen	Meldingen
+Bild	Afbeelding
+Bilder kann man nicht anheften	Afbeeldingen kunnen niet worden vastgezet
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Voer een API-sleutel in bij de instellingen (AnthropicKey)
+Bitte nicht stören	Niet storen
+Bitte nur kurz	Alleen als het kort is
+Claude schreibt: 	Claude schrijft: 
+Countdown neu berechnet	Aftelling opnieuw berekend
+Danke	Bedankt
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Het stuurprogrammapakket is nog geregistreerd in Windows (pnputil /enum-drivers).
+Dein Redeanteil	Jouw spreekaandeel
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Het stuurprogramma kon niet aan de Touch Bar worden toegewezen.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Het stuurprogramma kon niet aan Windows worden toegevoegd.
+Die Datei ist leer.	Het bestand is leeg.
+Die Einstellungsdatei ist fehlerhaft:\n	Het instellingenbestand is ongeldig:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	De Touch Bar (T1) reageert niet zonder testmodus.\n\nOverschakelen op de terugvaloptie met stuurprogramma + testmodus? (Daarna opnieuw opstarten.)
+Die Treiberdateien konnten nicht entpackt werden.	De stuurprogrammabestanden konden niet worden uitgepakt.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Je praat al 3 minuten aan één stuk – tijd om de groep iets te vragen?
+Du redest – bist aber stumm!	Je praat – maar je microfoon staat uit!
+Einfügen	Plakken
+Einfügen (anderes Fenster!)	Plakken (ander venster!)
+Einrichtung fehlgeschlagen.	Instellen mislukt.
+Einstellungen bearbeiten …	Instellingen bewerken …
+Einstellungen geladen	Instellingen geladen
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Instellingen konden niet worden opgeslagen (bestand vergrendeld?): 
+Einstellungen konnten nicht gespeichert werden: 	Instellingen konden niet worden opgeslagen: 
+Einstellungen neu laden	Instellingen opnieuw laden
+Emojis, Zeichenzähler, Farbpipette, Social	Emoji's, tekenteller, kleurkiezer, social
+Ende: 	Einde: 
+Entfernen fehlgeschlagen.	Verwijderen mislukt.
+Entfernt. Jetzt neu starten?	Verwijderd. Nu opnieuw opstarten?
+Erledigt – die Touch Bar ist aktiv.	Klaar – de Touch Bar is actief.
+Erledigt. Jetzt neu starten?	Klaar. Nu opnieuw opstarten?
+Erneut versuchen	Opnieuw proberen
+Erst Text markieren	Selecteer eerst tekst
+Erst Text markieren, dann + tippen	Selecteer eerst tekst en tik dan op +
+Erst Text markieren, dann Aktion tippen	Selecteer eerst tekst en tik dan op een actie
+F-Tasten (esc tippen = zurück)	F-toetsen (esc tikken = terug)
+F-Tasten aus	F-toetsen uit
+Fang den Punkt	Vang de stip
+Farbpipette	Kleurkiezer
+Farbsättigung ×	Verzadiging ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Vat de tekst samen als korte opsommingslijst (regels die met • beginnen).
+Fehler	Fout
+Fehler: 	Fout: 
+Feuerwerk	Vuurwerk
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Vuurwerk, huisdier, synth, Ambilight, muziek
+Fn halten	Fn ingedrukt houden
+Fokus	Focus
+Fokus starten	Focus starten
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Focus, collegenotities, flashcards, deadlines, citaten
+Folie {0} / {1}	Dia {0} / {1}
+Folie – / –	Dia – / –
+Formeller	Formeler
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Herschrijf de tekst vriendelijker en warmer zonder hem langer te maken.
+Formuliere den Text professionell und formell (Business-Ton).	Herschrijf de tekst in een professionele, formele zakelijke toon.
+Frei – sprich mich an 🙂	Vrij – spreek me aan 🙂
+Freundlicher	Vriendelijker
+Gelöst	Opgelost
+Gerät	Apparaat
+Gerät: 	Apparaat: 
+Gespeichert: 	Opgeslagen: 
+Gewitter	Onweer
+Gewusst	Wist ik
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Geef de tekst ongewijzigd terug en voeg op een nieuwe regel 5 passende hashtags toe.
+Gleiten	Glijden
+Glocke	Bel
+Hausarbeit	Werkstuk
+Haustier	Huisdier
+Hell	Helder
+Heute gesamt	Totaal vandaag
+Hihi ♥	Hihi ♥
+Huch?!	Hè?!
+Ich melde mich bis morgen bei Ihnen zurück.	Ik kom er morgen bij je op terug.
+Intern	Intern
+JETZT!	NU!
+JUHU!!	JIPPIE!!
+Ja	Ja
+Jetzt neu starten	Nu opnieuw opstarten
+Jetzt: 	Nu: 
+KI-Fehler: 	AI-fout: 
+KI-Text	AI-tekst
+Karteikarten	Flashcards
+Kein Ausgabegerät	Geen uitvoerapparaat
+Kein gültiger Inhalt.	Geen geldige inhoud.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Nog geen deadlines – tik om ze in te voeren bij de instellingen (\"Deadlines\").
+Keine Antwort erhalten	Geen antwoord ontvangen
+Keine Audioausgabe verfügbar	Geen audio-uitvoer beschikbaar
+Keine Kurse erreichbar	Koersen niet beschikbaar
+Keine Sprechernotizen auf dieser Folie.	Geen notities bij deze dia.
+Keine weiteren Termine heute 🎉	Vandaag geen afspraken meer 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopieer iets met Ctrl+C – je laatste teksten, links en afbeeldingen komen hier. Tikken = plakken, lang drukken = vastzetten.
+Kopieren	Kopiëren
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Corrigeer spelling, grammatica en interpunctie. Verander verder niets.
+Korrigieren	Corrigeren
+Krypto: 	Crypto: 
+Kunde A	Klant A
+Kunde B	Klant B
+Kurse	Koersen
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Kort de tekst flink in en behoud de kernboodschap en de toon.
+Kürzen	Inkorten
+Lade Kurse …	Koersen laden …
+Lade Wetter …	Weer laden …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Leg een of meer vingers op de balk en glijd – als een Moog-ribbon.
+Live tippen	Live typen
+Loopback-Fehler 0x	Loopback-fout 0x
+Los geht's!	Daar gaan we!
+Lv 2: Schleife	Lv 2: Strik
+Lv 3: Sonnenbrille	Lv 3: Zonnebril
+Lv 4: Krone	Lv 4: Kroon
+MacBook Pro mit T1 (2016/17)	MacBook Pro met T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro met T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Maak hier een pakkende LinkedIn/Instagram-post van met een haakje in de eerste regel en passende emoji's.
+Marketing & Kreativ	Marketing & creatief
+Markierung	Selectie
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Beweeg over een kleur → tik op het staal = HEX kopiëren. Of sleep hier een vinger = schermregel bemonsteren.
+Max-Level!	Max. niveau!
+Maximal	Maximaal
+Meetings, Präsentationen, Zeiterfassung, Kurse	Vergaderingen, presentaties, tijdregistratie, koersen
+Mehr!	Meer!
+Meta-Desc.	Meta-omschr.
+MfG	Groeten
+Mikro an	Microfoon aan
+Mikrofon an	Microfoon aan
+Mikrofon stumm	Microfoon gedempt
+Mit Windows starten	Starten met Windows
+Mit freundlichen Grüßen\n	Met vriendelijke groet\n\n
+Mitschrift	Collegenotities
+Mittag	Middag
+Mjam!	Mmm!
+Modus	Modus
+Nebel	Mist
+Nein	Nee
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Nieuwe Windows-meldingen lopen hier voorbij – ook WhatsApp & co. van je telefoon als \"Phone Link\" is verbonden.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Niet opgeslagen – het instellingenbestand is ongeldig en wordt niet overschreven. Corrigeer het en kies „Instellingen opnieuw laden”.
+Niesel	Motregen
+Nochmal	Nog eens
+Nochmal?	Nog eens?
+Notizen	Notities
+Nächstes Accessoire: 	Volgend accessoire: 
+Ohne Testmodus	Zonder testmodus
+Ort \"	Locatie \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Heb je deze week tijd voor een kort gesprek? Ik kan dinsdag t/m donderdag.
+Pause	Pauze
+Pause von 	Pauze van 
+Pause vorbei – weiter geht's!	Pauze voorbij – verder gaat het!
+Pausen-Spiele	Pauzespellen
+Pausiert	Gepauzeerd
+Pomodoro geschafft! 	Pomodoro voltooid! 
+Pomodoro zurückgesetzt	Pomodoro gereset
+Profil	Profiel
+Profil: 	Profiel: 
+Präsentation	Presentatie
+Quelle	Bron
+Quelle: 	Bron: 
+Reaktionstest	Reactietest
+Rechteck	Blok
+Redezeit: 	Spreektijd: 
+Regen	Regen
+Rekord 	Record 
+Ruhe-Ampel	Stiltelicht
+Runner (Leertaste)	Renner (spatie)
+Rückmeldung	Opvolging
+SEO-Titel	SEO-titel
+Scharfe Schrift (halbfett)	Scherpe tekst (halfvet)
+Schauer	Buien
+Schließen	Sluiten
+Schnee	Sneeuw
+Schneeschauer	Sneeuwbuien
+Scrollen	Scrollen
+Secure Boot aus	Secure Boot uit
+Senden fehlgeschlagen (Fehler 	Verzenden mislukt (fout 
+Signatur	Handtekening
+Sinus	Sinus
+Skala	Toonladder
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Zo ziet een melding eruit op de Touch Bar 👋
+Social Post	Social post
+Spiegel	Spiegelen
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Spelletjes worden vrijgegeven in de Pomodoro-pauze 🙂 – start een Pomodoro in de Focus-modus, daarna zijn ze vrij.
+Spielen	Spelen
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	De taal wordt bij de volgende start van BarX toegepast. Nu opnieuw opstarten?
+Standby – Zeit dazwischen nicht gezählt	Stand-by – tijd daartussen niet geteld
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Start een PowerPoint-diavoorstelling (F5) – dia's, notities en bediening verschijnen hier. ◀ ▶ werken ook in browsers en pdf's.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Start automatisch zodra Teams, Zoom & co. je microfoon gebruiken.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Startmenu, snelkoppeling op het bureaublad, start met Windows
+Stichpunkte	Opsomming
+Studium	Studie
+Säge	Zaagtand
+Tag	Dag
+Tagesziel erreicht: 	Dagdoel bereikt: 
+Tagesziel: 	Dagdoel: 
+Team-Call	Teamgesprek
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: je sprekersnotities verschijnen hier tijdens de presentatie.
+Termin	Afspraak
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Voer afspraken in onder \"DayEvents\" (Outlook wordt automatisch gelezen)
+Textbausteine	Tekstblokken
+Timer starten	Timer starten
+Timer zurückgesetzt	Timer gereset
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Typ waar je wilt – elke toets laat er precies boven een vonk ontstaan. Spatie = golf, Enter = raket, aanraken = vuurwerk.
+Tippen = Antwort zeigen	Tikken = antwoord tonen
+Tippen zum Starten	Tik om te starten
+Touch Bar als Display aktiv	Touch Bar actief als scherm
+Touch Bar braucht den freien Treiber (mit Testmodus)	De Touch Bar heeft het gratis stuurprogramma nodig (met testmodus)
+Touch Bar einrichten	Touch Bar instellen
+Touch Bar einrichten …	Touch Bar instellen …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar gevonden, maar openen mislukt (fout 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar in F-toetsmodus (Boot Camp) – aanraken werkt na installatie van het stuurprogramma
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	De Touch Bar werkt via het standaardstuurprogramma van Windows (WinUSB)
+Touch Bar verbunden	Touch Bar verbonden
+Touch aktiv (	Aanraken actief (
+Touch nicht verfügbar (Fehler 	Aanraken niet beschikbaar (fout 
+Touch spiegeln (falls links/rechts vertauscht)	Aanraken spiegelen (als links/rechts verwisseld zijn)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Bar-scherm (DFRDisplayKm) niet gevonden
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Touch Bar-instelling verwijderen? Na opnieuw opstarten toont de Touch Bar weer de normale Boot Camp-F-toetsen.
+Touch-Bar-Helligkeit	Helderheid Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Touch Bar-stuurprogramma opnieuw installeren en toewijzen?\n(Helpt als de balk zwart blijft.)
+Touch-Bar-Treiber neu zuweisen …	Touch Bar-stuurprogramma opnieuw toewijzen …
+Touch-Digitizer nicht gefunden	Aanraakdigitizer niet gevonden
+Touch-Fehler: 	Aanraakfout: 
+Treiber	Stuurprogramma
+Treiber entfernen (zurück zu F-Tasten) …	Stuurprogramma verwijderen (terug naar F-toetsen) …
+Treiber installiert und aktiv!	Stuurprogramma geïnstalleerd en actief!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Stuurprogramma geïnstalleerd. Start nu opnieuw op – daarna is de Touch Bar actief (blijft hij zwart: nog een keer opnieuw opstarten).
+Treiber neu zuweisen	Stuurprogramma opnieuw toewijzen
+Treiber neu zuweisen oder neu starten	Stuurprogramma opnieuw toewijzen of opnieuw opstarten
+Treiber nicht gefunden	Stuurprogramma niet gevonden
+Treiberdatei fehlt im Programm: 	Stuurprogrammabestand ontbreekt in het programma: 
+Umgestellt. Jetzt neu starten?	Omgeschakeld. Nu opnieuw opstarten?
+Ups!	Oeps!
+Verwerfen	Verwerpen
+Vielen Dank für Ihre Nachricht! 	Bedankt voor je bericht! 
+Vielleicht	Misschien
+Vorlesung	College
+Vorschau anzeigen	Voorbeeld tonen
+Vorstellung	Inleiding
+Warte auf Grün …	Wacht op groen …
+Weiterbildung	Bijscholing
+Wetter	Weer
+Wetter nicht erreichbar: 	Weer niet beschikbaar: 
+Wiiie!	Joepie!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Welkom bij BarX 👋\nKies een profiel – dat bepaalt welke modi op je Touch Bar verschijnen.\nJe kunt het altijd wijzigen met de knop Modus.
+Windows meldet Fehler 0x	Windows meldt fout 0x
+Windows-Testmodus	Windows-testmodus
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	De Windows-testmodus kon niet worden ingeschakeld (Secure Boot uit?).
+Wird beim nächsten Start von BarX übernommen.	Wordt bij de volgende start van BarX toegepast.
+Wofür nutzt du\ndie Touch Bar?	Waarvoor gebruik je\nde Touch Bar?
+Zeichen	Tekens
+Zeichen & Emojis	Tekens & emoji's
+Zeichen · 	tekens · 
+Zeichenzähler	Tekenteller
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Klok loopt – markeringen bevatten nu de opnametijd
+Zeiterfassung	Tijdregistratie
+Zeiterfassung gestoppt	Tijdregistratie gestopt
+Zitat „“	Citaat „”
+Zitieren	Citeren
+Zu früh! Nochmal tippen	Te vroeg! Tik nog eens
+Zurück an die Arbeit? :(	Weer aan het werk? :(
+Zwischenablage	Klembord
+Zwischenablage gerade belegt	Het klembord is bezet
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Klembord, tekstblokken, tekens, scrollen
+Zählen	Tellen
+\" nicht gefunden – in den Einstellungen (City) ändern	\" niet gevonden – wijzig het in de instellingen (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nVoornaam Achternaam\nFunctie | Bedrijf\nTel. +31 00 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nHet vorige bestand is ongewijzigd.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nMeestal staat Secure Boot nog aan (Opstartbeveiligingshulpprogramma → „Geen beveiliging”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nSecure Boot uitzetten: start de Mac opnieuw met Cmd+R ingedrukt → Hulpprogramma's → Opstartbeveiligingshulpprogramma → „Geen beveiliging”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX gebruikt voorlopig standaardwaarden en overschrijft je bestand NIET. Corrigeer het en kies „Instellingen opnieuw laden”. Kopie:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nDe laatste werkende back-up is geladen. Je ongeldige bestand staat hier:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nInstellingenbestand nu openen?
+\n\nErneut versuchen?	\n\n\n\nOpnieuw proberen?
+automatisch · Fokus läuft	automatisch · focus loopt
+automatisch · im Call	automatisch · in gesprek
+bcdedit meldet Fehler 	bcdedit meldt fout 
+darf an bleiben	mag aan blijven
+fertig – BarX zeichnet direkt auf die Leiste	klaar – BarX tekent direct op de balk
+folgt nach der Einrichtung	volgt na het instellen
+glücklich	blij
+in Ordnung	OK
+kein Call	geen gesprek
+keine Touch Bar	geen Touch Bar
+leicht bewölkt	half bewolkt
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	moet uit staan in het Opstartbeveiligingshulpprogramma (zie hieronder)
+nicht ermittelbar – wird nach dem Neustart geprüft	niet te bepalen – wordt na het opnieuw opstarten gecontroleerd
+noch 	nog 
+nur nötig, falls die Ausweichlösung greift	alleen nodig als de terugvaloptie ingrijpt
+pnputil meldet Fehler 	pnputil meldt fout 
+wird eingeschaltet (nötig für den freien Treiber)	wordt ingeschakeld (nodig voor het gratis stuurprogramma)
+wird nach 	wordt gekopieerd naar 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	alleen ingeschakeld als het zonder testmodus niet werkt
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	eerst zonder testmodus – testmodus alleen als terugvaloptie
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} woorden vandaag
+Übersetze den Text ins Deutsche.	Vertaal de tekst naar het Duits.
+Übersetze den Text ins Englische.	Vertaal de tekst naar het Engels.
+überzogen 	over met 
+← wischen zum Scrollen →	← veeg om te scrollen →
+→ Deutsch	→ Duits
+→ Englisch	→ Engels
+● Vorlesung starten	● College starten
+⚠ Einstellungen nicht gespeichert	⚠ Instellingen niet opgeslagen
+✅ Erledigt	✅ Klaar
+✨ Eingefügt	✨ Geplakt
+✨ Fertig – „Einfügen“ tippen	✨ Klaar – tik op „Plakken”
+❓ Nachfragen	❓ Navragen
+❗ Prüfungsrelevant	❗ Examenrelevant
+⭐ Wichtig	⭐ Belangrijk
+🎺 Tusch	🎺 Fanfare
+👏 Applaus	👏 Applaus
+📌 Merken	📌 Onthouden
+🔁 Wiederholen	🔁 Herhalen
+🔔 Richtig	🔔 Juist
+🕒 Zeit	🕒 Tijd
+🥁 Trommelwirbel	🥁 Tromgeroffel
+KI-Schlüssel (API-Key) eingeben …	AI-sleutel (API-sleutel) invoeren …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Voer je Anthropic-API-sleutel in. Hij wordt versleuteld opgeslagen voor je Windows-account (DPAPI).
+Speichern	Opslaan
+Abbrechen	Annuleren
+Schlüssel entfernen	Sleutel verwijderen
+API-Schlüssel gespeichert (verschlüsselt)	API-sleutel opgeslagen (versleuteld)
+API-Schlüssel entfernt	API-sleutel verwijderd
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	De API-sleutel kon niet worden ontsleuteld – voer hem opnieuw in.
+Sprache	Taal

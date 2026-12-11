@@ -1,0 +1,523 @@
+<?xml version='1.0' encoding='utf-8'?>
+<MixxxControllerPreset schemaVersion="1" mixxxVersion="2.4.0">
+  <info>
+    <name>BarX Linux</name>
+    <author>Garage Lab AI</author>
+    <description>BarX Linux – 4 decks, hotcues, loops, rate, filter, volume, crossfader</description>
+  </info>
+  <controller id="BarX Linux">
+    <controls>
+      <control>
+        <group>[Channel1]</group>
+        <key>play</key>
+        <status>0x90</status>
+        <midino>0x1</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>cue_default</key>
+        <status>0x90</status>
+        <midino>0x2</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>stop</key>
+        <status>0x90</status>
+        <midino>0x3</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>reloop_toggle</key>
+        <status>0x90</status>
+        <midino>0x4</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>loop_halve</key>
+        <status>0x90</status>
+        <midino>0x5</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>loop_double</key>
+        <status>0x90</status>
+        <midino>0x6</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>sync_enabled</key>
+        <status>0x90</status>
+        <midino>0x7</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>loop_in</key>
+        <status>0x90</status>
+        <midino>0xb</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel1]</group>
+        <key>loop_out</key>
+        <status>0x90</status>
+        <midino>0xc</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler1]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x24</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler2]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x25</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler3]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x26</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler4]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x27</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler5]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x28</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler6]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x29</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler7]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x2a</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler8]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x90</status>
+        <midino>0x2b</midino>
+        <options />
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel1]]</group>
+        <key>super1</key>
+        <status>0xb0</status>
+        <midino>0x9</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>play</key>
+        <status>0x91</status>
+        <midino>0x1</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>cue_default</key>
+        <status>0x91</status>
+        <midino>0x2</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>stop</key>
+        <status>0x91</status>
+        <midino>0x3</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>reloop_toggle</key>
+        <status>0x91</status>
+        <midino>0x4</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>loop_halve</key>
+        <status>0x91</status>
+        <midino>0x5</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>loop_double</key>
+        <status>0x91</status>
+        <midino>0x6</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>sync_enabled</key>
+        <status>0x91</status>
+        <midino>0x7</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>loop_in</key>
+        <status>0x91</status>
+        <midino>0xb</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel2]</group>
+        <key>loop_out</key>
+        <status>0x91</status>
+        <midino>0xc</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler1]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x24</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler2]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x25</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler3]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x26</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler4]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x27</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler5]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x28</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler6]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x29</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler7]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x2a</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler8]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x91</status>
+        <midino>0x2b</midino>
+        <options />
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel2]]</group>
+        <key>super1</key>
+        <status>0xb1</status>
+        <midino>0x9</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>play</key>
+        <status>0x92</status>
+        <midino>0x1</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>cue_default</key>
+        <status>0x92</status>
+        <midino>0x2</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>stop</key>
+        <status>0x92</status>
+        <midino>0x3</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>reloop_toggle</key>
+        <status>0x92</status>
+        <midino>0x4</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>loop_halve</key>
+        <status>0x92</status>
+        <midino>0x5</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>loop_double</key>
+        <status>0x92</status>
+        <midino>0x6</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>sync_enabled</key>
+        <status>0x92</status>
+        <midino>0x7</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>loop_in</key>
+        <status>0x92</status>
+        <midino>0xb</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel3]</group>
+        <key>loop_out</key>
+        <status>0x92</status>
+        <midino>0xc</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler1]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x24</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler2]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x25</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler3]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x26</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler4]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x27</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler5]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x28</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler6]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x29</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler7]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x2a</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler8]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x92</status>
+        <midino>0x2b</midino>
+        <options />
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel3]]</group>
+        <key>super1</key>
+        <status>0xb2</status>
+        <midino>0x9</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>play</key>
+        <status>0x93</status>
+        <midino>0x1</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>cue_default</key>
+        <status>0x93</status>
+        <midino>0x2</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>stop</key>
+        <status>0x93</status>
+        <midino>0x3</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>reloop_toggle</key>
+        <status>0x93</status>
+        <midino>0x4</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>loop_halve</key>
+        <status>0x93</status>
+        <midino>0x5</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>loop_double</key>
+        <status>0x93</status>
+        <midino>0x6</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>sync_enabled</key>
+        <status>0x93</status>
+        <midino>0x7</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>loop_in</key>
+        <status>0x93</status>
+        <midino>0xb</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Channel4]</group>
+        <key>loop_out</key>
+        <status>0x93</status>
+        <midino>0xc</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler1]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x24</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler2]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x25</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler3]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x26</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler4]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x27</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler5]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x28</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler6]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x29</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler7]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x2a</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Sampler8]</group>
+        <key>cue_gotoandplay</key>
+        <status>0x93</status>
+        <midino>0x2b</midino>
+        <options />
+      </control>
+      <control>
+        <group>[QuickEffectRack1_[Channel4]]</group>
+        <key>super1</key>
+        <status>0xb3</status>
+        <midino>0x9</midino>
+        <options />
+      </control>
+      <control>
+        <group>[Master]</group>
+        <key>crossfader</key>
+        <status>0xb0</status>
+        <midino>0x8</midino>
+        <options />
+      </control>
+    </controls>
+  </controller>
+</MixxxControllerPreset>
