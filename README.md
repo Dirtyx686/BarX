@@ -2,11 +2,13 @@
 
 **Garage Lab AI** · **English** · [Deutsch](README_DE.md)
 
+![BarX overview — generated demonstration mockup](docs/images/cover-en.png)
+
 BarX turns the Touch Bar of an Intel MacBook Pro into a piano, a presentation controller or a clipboard you can tap to paste. Choose from 31 modes in six profiles. The Windows edition also includes a MIDI ribbon synth, DJ controls and a media strip that stays beside the active mode.
 
 | Edition | Download | Guide |
 | --- | --- | --- |
-| Windows / Boot Camp · Beta V4.6 (0.9.4.6) | [Windows installer](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.6-beta/BarX-Beta-V4.6-Setup.exe) · [Windows source archive](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.6-beta/BarX-Beta-V4.6-Quellcode.zip) | [Windows guide](GUIDE_EN.md) |
+| Windows / Boot Camp · Beta V4.6 (0.9.4.6) | [Windows installer](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.6-beta/BarX-Beta-V4.6-Setup.exe) | [Windows guide](GUIDE_EN.md) |
 | Native Ubuntu 24.04 · 0.2.2 | [Download repository ZIP](https://github.com/Dirtyx686/BarX/archive/refs/tags/v0.9.4.6-beta.zip) | [Ubuntu setup](Ubuntu/README.en.md) |
 
 ## Windows V4.6 · Piano and MIDI
@@ -34,10 +36,32 @@ Run the Windows installer and choose **Set up everything**. Follow the checklist
 
 The Ubuntu edition includes 31 original modules, GTK settings and a GNOME top-panel icon. Install it from the repository’s **Ubuntu** directory. Open **BarX · Ubuntu** in Show Applications, then use **Einstellungen …** in the top-panel menu. The 2170 × 60 display, touch input and startup after reboot were verified on a MacBookPro15,1 with GNOME 46, Wayland and a T2 kernel. [Ubuntu guide](Ubuntu/README.en.md)
 
+## More modes and controls
+
+BarX rendered these two Touch Bar views with sample data. Piano and Visualizer are shown alongside the media controls.
+
+![Piano and media — actual application render with sample data](docs/images/v45-piano-media-en.png)
+
+![Visualizer and media — actual application render with sample data](docs/images/v45-visualizer-media-en.png)
+
+The cover and the six illustrations below are generated demo mockups.
+
+![Color picker](docs/images/color-picker-en.png)
+
+![Touch Bar pet](docs/images/pet-en.png)
+
+![Presentation controls](docs/images/presentation-en.png)
+
+![24 languages](docs/images/v4-languages-en.png)
+
+![Encrypted API key](docs/images/v4-api-key-en.png)
+
+![AI result actions](docs/images/ai-text-en.png)
+
 ## Project information
 
 The Windows interface supports all 24 official EU languages. Some new controls use English fallback text. Optional AI Text actions use your own Anthropic key and send the selected text to Anthropic. [AI Text setup and privacy](GUIDE_EN.md#set-up-ai-text-claude)
 
-The bundled DFRDisplayKm driver is by Bingxing Wang (imbushuo), distributed by Naozumi520. Its MIT license applies to the driver. The Windows source and build instructions are also in the repository. [Build instructions](Windows/BUILD.md) · [Third-party notices](THIRD_PARTY_NOTICES.md) · [Driver license](third-party/DFRDisplayKm-LICENSE.txt)
+The bundled DFRDisplayKm driver is by Bingxing Wang (imbushuo), distributed by Naozumi520. Its MIT license applies to the driver. [Third-party notices](THIRD_PARTY_NOTICES.md) · [Driver license](third-party/DFRDisplayKm-LICENSE.txt)
 
 For issue reports include your Mac model identifier, OS and BarX versions, and the steps to reproduce the problem. Remove API keys and private clipboard contents from screenshots or logs. [Report an issue](https://github.com/Dirtyx686/BarX/issues) · [Roadmap](ROADMAP.md)

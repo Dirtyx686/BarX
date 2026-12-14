@@ -7,9 +7,9 @@ Der BarX-Installer enthält DFRDisplayKm von Bingxing Wang (imbushuo), unter der
 - Driver distribution: https://github.com/Naozumi520/DFRDisplayKm (v0.1-alpha-Driver)
 - License / Lizenz: [DFRDisplayKm MIT license](third-party/DFRDisplayKm-LICENSE.txt)
 
-The MIT license above covers DFRDisplayKm. The Windows V4.6 release includes the BarX installer and the BarX application source archive. The project grants no separate open-source license for the BarX application.
+The MIT license above covers DFRDisplayKm. The project grants no separate open-source license for the BarX application.
 
-Die oben genannte MIT-Lizenz gilt für DFRDisplayKm. Die Windows-Version V4.6 enthält den BarX-Installer und das Quellarchiv der BarX-Anwendung. Das Projekt erteilt für die BarX-Anwendung keine gesonderte Open-Source-Lizenz.
+Die oben genannte MIT-Lizenz gilt für DFRDisplayKm. Das Projekt erteilt für die BarX-Anwendung keine gesonderte Open-Source-Lizenz.
 
 ## Protocol and platform references / Protokoll- und Plattformreferenzen
 

@@ -23,7 +23,7 @@ HERE=Path(__file__).resolve().parent
 SHARED=HERE.parents[1]/'MacTools-Ubuntu'
 sys.path[:0]=[str(SHARED),str(SHARED/'original')]
 from common import SystemStats, autostart, setup_hardware
-from bootstrap import BASE, runtime
+from bootstrap import runtime
 from hardware import Native
 from services import Desktop, Midi, Portal
 from impress import Impress
@@ -119,13 +119,8 @@ class Host(Gtk.Application):
             self.menu([])
             self.indicator.set_status(AI.IndicatorStatus.ACTIVE)
             self.desktop.clipboard.connect('owner-change',lambda *_:self.send('clipboard'))
-        mono,refs,env=runtime()
+        mono,_,env=runtime()
         binary=HERE/'BarX.dll'
-        if not binary.exists():binary=BASE/'apps/BarX/BarX.dll'
-        if not binary.exists():
-            from build_original import build
-            build()
-            mono,refs,env=runtime()
         self.config=Path(self.args.config) if self.args.config else config_dir()
         self.proc=subprocess.Popen([mono,str(binary)],stdin=subprocess.PIPE,stdout=subprocess.PIPE,env={
             **env,'BARX_SETTINGS':str(self.config),'BARX_FONTS':str(HERE/'fonts'),
@@ -432,11 +427,7 @@ def main():
             render=(args.render_all or folder/'frames').resolve()
             render.mkdir(parents=True,exist_ok=True)
             binary=HERE/'BarX.dll'
-            if not binary.exists():
-                from build_original import build
-                build()
-                binary=BASE/'apps/BarX/BarX.dll'
-            mono,refs,env=runtime()
+            mono,_,env=runtime()
             subprocess.run([mono,str(binary),'--verify',str(render)],env={**env,'BARX_SETTINGS':str(settings),'BARX_FONTS':str(HERE/'fonts')},stdout=subprocess.DEVNULL,check=True)
             args.config=str(settings)
             args.check=str(args.screenshot or folder/'current.png')

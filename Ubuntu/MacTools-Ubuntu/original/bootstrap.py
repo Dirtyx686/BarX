@@ -8,11 +8,11 @@ from pathlib import Path
 
 BASE = Path.home()/'.local/share/mactools-native'
 MONO = BASE/'mono'
-PACKAGES = ['mono-runtime','mono-mcs','libmono-system-windows-forms4.0-cil','libmono-system-web-extensions4.0-cil','libmono-microsoft-csharp4.0-cil','libgdiplus']
+PACKAGES = ['mono-runtime','libmono-system-windows-forms4.0-cil','libmono-system-web-extensions4.0-cil','libmono-microsoft-csharp4.0-cil','libgdiplus']
 
 
 def prepare():
-    if shutil.which('mono') and shutil.which('mcs') and Path('/usr/lib/mono/4.5/System.Web.Extensions.dll').exists():
+    if shutil.which('mono') and Path('/usr/lib/mono/4.5/System.Web.Extensions.dll').exists():
         return
     if (MONO/'.ready').exists():
         return

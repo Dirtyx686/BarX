@@ -13,7 +13,7 @@ bash Ubuntu/install.sh
 sudo bash Ubuntu/MacTools-Ubuntu/setup-hardware.sh
 ```
 
-Das erste Skript installiert die Ubuntu-Abhängigkeiten, kompiliert die C#-Engine und die native DRM-Bibliothek und legt **BarX · Ubuntu** unter **Anwendungen anzeigen** an. Das zweite richtet den Displaydienst und die gezielten Gerätezugriffsrechte ein. Es benötigt einen Kernel, der `appletbdrm` bereitstellt. Ein aktives tiny-dfr wird während der BarX-Einrichtung deaktiviert.
+Das erste Skript installiert die Ubuntu-Abhängigkeiten, prüft die mitgelieferte Ubuntu-Engine 0.2.2, kompiliert die native DRM-Bibliothek und legt **BarX · Ubuntu** unter **Anwendungen anzeigen** an. Das zweite richtet den Displaydienst und die gezielten Gerätezugriffsrechte ein. Es benötigt einen Kernel, der `appletbdrm` bereitstellt. Ein aktives tiny-dfr wird während der BarX-Einrichtung deaktiviert.
 
 Für die GNOME-Integration nach der Installation einmal ab- und anmelden und **BarX Desktop Bridge** in der Erweiterungsverwaltung aktivieren, falls GNOME sie noch als deaktiviert meldet.
 
