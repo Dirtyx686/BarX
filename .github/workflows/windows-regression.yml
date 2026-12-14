@@ -16,7 +16,7 @@ jobs:
   update:
     if: >-
       github.repository == 'Dirtyx686/BarX' && github.ref == 'refs/heads/main' &&
-      (github.event_name == 'workflow_dispatch' || github.event.before == 'e8b939fb5743bfffb889aeaf4714bf0e8374c28f')
+      (github.event_name == 'workflow_dispatch' || github.event.before == '6d946b4bc4d7ff794fb53f1b0011171ec1a4f39f')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

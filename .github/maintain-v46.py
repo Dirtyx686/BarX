@@ -37,9 +37,11 @@ def git(*args):
     return subprocess.check_output(["git", *args])
 
 
-def api(path, method="GET", data=None, binary=False):
+def api(path, method="GET", data=None, binary=False, release_download=False):
     cmd = ["gh", "api", "--method", method, f"repos/{REPO}/{path}"]
-    if binary:
+    # Release assets need an octet-stream request. The Actions ZIP endpoint
+    # expects the default JSON Accept header before redirecting to its blob.
+    if release_download:
         cmd += ["-H", "Accept: application/octet-stream"]
     if data is not None:
         cmd += ["--input", "-"]
@@ -104,11 +106,14 @@ def old_artifacts():
 def update_manifest(existing):
     digest = "sha256:" + hashlib.sha256(MANIFEST).hexdigest()
     if existing is not None:
-        if existing["digest"] == digest:
+        if existing["digest"] == digest and existing["state"] == "uploaded":
             return
-        require(existing["id"] == 880211639 and existing["digest"] ==
-                "sha256:b94e72148381ec6a4f72901ca6f7a59cdd3641f753a30131cc72542674a44c92",
-                "Unexpected checksum asset")
+        original = (existing["id"] == 880211639 and existing["digest"] ==
+                    "sha256:b94e72148381ec6a4f72901ca6f7a59cdd3641f753a30131cc72542674a44c92")
+        # GitHub can leave a zero-byte starter asset after an interrupted upload.
+        unfinished = (existing["state"] == "starter" and existing["size"] == 0 and
+                      existing["uploader"]["login"] == "github-actions[bot]")
+        require(original or unfinished, "Unexpected checksum asset")
         api(f"releases/assets/{existing['id']}", "DELETE")
     # An interrupted replacement resumes here using the same download filename and release ID.
     request = urllib.request.Request(f"https://uploads.github.com/repos/{REPO}/{RELEASE}/assets?name={SUMS}",
@@ -131,7 +136,7 @@ def main():
         return
     notes = git("show", f"{target}:docs/releases/v4.6.md").decode()
     require(INSTALLER_URL in notes and SOURCE not in notes, "Release notes must link to the published installer")
-    installer = api(f"releases/assets/{assets[EXE]['id']}", binary=True)
+    installer = api(f"releases/assets/{assets[EXE]['id']}", binary=True, release_download=True)
     require(hashlib.sha256(installer).hexdigest() == EXE_HASH, "Downloaded installer hash differs")
     previous_artifacts = old_artifacts()
     update_manifest(assets.get(SUMS))
