@@ -1,0 +1,386 @@
+0|·   Rekord
+1|·  Profil:
+2|· till
+3|(automatiskt)
+4|fingrar)
+5|kort
+6|markering satt
+7|min
+8|min paus – sugen på ett spel?
+9|poäng fångade!
+10|poäng – mellanslag/tryck för att börja om
+11|h
+12|dagar
+13|
+14|ord
+15|ord! 🎉
+16|vid tilldelning (Touch Bar
+17|ledig
+18|fångade – tryck för en ny runda
+19|sparat
+20|kopierat
+21|pågår
+22|min upptäckt – räknas inte
+23|pausad
+24|nollställd
+25|· XP för ord, Pomodoros och klappar
+26|· tryck för att byta
+27|– blixt! ⚡
+28|(Författare m.fl., år)
+29|(Författare, år)
+30|(Författare, år, s. )
+31|(a.a., s. )
+32|(jfr Författare, år, s. )
+33|Deadlines
+34|Omröstning
+35|Omröstning nollställd
+36|Administratörsfrågan nekades – utan administratörsrättigheter kan drivrutinen inte installeras.
+37|Uppdaterar …
+38|Alla lägen upplåsta
+39|Allt
+40|Konfigurera allt
+41|Härnäst:
+42|Trafikljus: automatiskt
+43|Fäst
+44|Ljud inte tillgängligt
+45|Automatiskt: Möte
+46|Automatiskt: Presentation
+47|Aj!
+48|Staplar
+49|BarX känner igen din enhet och installerar bara det som behövs (drivrutin ingår).\nDu bekräftar administratörsfrågan högst en gång.
+50|Installera BarX
+51|BarX installerat
+52|BarX är installerat. Utan Touch Bar visar förhandsgranskningsfönstret listen på skärmen.
+53|BarX körs
+54|BarX körs redan (ikon längst ner till höger i aktivitetsfältet).
+55|BarX körs i förhandsgranskningsläge – ingen drivrutin eller testläge behövs
+56|BarX – Inställningar
+57|BarX – Konfigurera Touch Bar
+58|BarX – Touch Bar för Windows
+59|BarX – Förhandsgranskning av Touch Bar
+60|BarX – Vad använder du din Touch Bar till?
+61|BarX – inte sparat
+62|Textblock borttaget
+63|Fyrverkeri i takt
+64|Avsluta
+65|Aviseringar
+66|Bild
+67|Bilder kan inte fästas
+68|Ange en API-nyckel i inställningarna (AnthropicKey)
+69|Stör ej
+70|Bara om det går fort
+71|Claude skriver:
+72|Nedräkning omräknad
+73|Tack
+74|Drivrutinspaketet är fortfarande registrerat i Windows (pnputil /enum-drivers).
+75|Din taltid
+76|Drivrutinen kunde inte tilldelas Touch Bar.
+77|Drivrutinen kunde inte läggas till i Windows.
+78|Filen är tom.
+79|Inställningsfilen är felaktig:\n
+80|Touch Bar (T1) svarar inte utan testläge.\n\nByta till reservlösningen med drivrutin + testläge? (Starta om efteråt.)
+81|Drivrutinsfilerna kunde inte packas upp.
+82|Du har pratat i 3 minuter i sträck – dags att ställa en fråga till gruppen?
+83|Du pratar – men mikrofonen är avstängd!
+84|Klistra in
+85|Klistra in (annat fönster!)
+86|Konfigurationen misslyckades.
+87|Redigera inställningar …
+88|Inställningar inlästa
+89|Inställningarna kunde inte sparas (filen låst?):
+90|Inställningarna kunde inte sparas:
+91|Läs in inställningar igen
+92|Emojis, teckenräknare, färgväljare, sociala medier
+93|Slut:
+94|Borttagningen misslyckades.
+95|Borttaget. Starta om nu?
+96|Klart – Touch Bar är aktiv.
+97|Klart. Starta om nu?
+98|Försök igen
+99|Markera text först
+100|Markera text först, tryck sedan på +
+101|Markera text först, tryck sedan på en åtgärd
+102|F-tangenter (tryck esc = tillbaka)
+103|F-tangenter av
+104|Fånga pricken
+105|Färgväljare
+106|Mättnad ×
+107|Sammanfatta texten som en kort punktlista (rader som börjar med •).
+108|Fel
+109|Fel:
+110|Fyrverkeri
+111|Fyrverkeri, husdjur, synt, Ambilight, musik
+112|Håll in Fn
+113|Fokus
+114|Starta fokus
+115|Fokus, föreläsningsanteckningar, kort, deadlines, citat
+116|Bild {0} / {1}
+117|Bild – / –
+118|Formellare
+119|Skriv om texten vänligare och varmare utan att göra den längre.
+120|Skriv om texten i en professionell, formell affärston.
+121|Ledig – prata med mig 🙂
+122|Vänligare
+123|Löst
+124|Enhet
+125|Enhet:
+126|Sparat:
+127|Åska
+128|Kunde det
+129|Returnera texten oförändrad och lägg till 5 passande hashtaggar på en ny rad.
+130|Glid
+131|Klocka
+132|Uppsats
+133|Husdjur
+134|Ljus
+135|Totalt i dag
+136|Hihi ♥
+137|Va?!
+138|Jag återkommer senast i morgon.
+139|Internt
+140|NU!
+141|JIPPI!!
+142|Ja
+143|Starta om nu
+144|Nu:
+145|AI-fel:
+146|AI-text
+147|Kort
+148|Ingen utenhet
+149|Inget giltigt innehåll.
+150|Inga deadlines än – tryck för att lägga till dem i inställningarna (\"Deadlines\").
+151|Inget svar mottogs
+152|Ingen ljudutgång tillgänglig
+153|Kurser inte tillgängliga
+154|Inga anteckningar för den här bilden.
+155|Inga fler möten i dag 🎉
+156|Kopiera något med Ctrl+C – dina senaste texter, länkar och bilder hamnar här. Tryck = klistra in, håll = fäst.
+157|Kopiera
+158|Rätta stavning, grammatik och interpunktion. Ändra inget annat.
+159|Korrekturläs
+160|Krypto:
+161|Kund A
+162|Kund B
+163|Kurser
+164|Korta texten rejält, behåll kärnbudskapet och tonen.
+165|Korta
+166|Läser in kurser …
+167|Läser in väder …
+168|Lägg ett eller flera fingrar på listen och glid – som ett Moog-ribbon.
+169|Live-skrivning
+170|Loopback-fel 0x
+171|Kör!
+172|Niv 2: Rosett
+173|Niv 3: Solglasögon
+174|Niv 4: Krona
+175|MacBook Pro med T1 (2016/17)
+176|MacBook Pro med T2 (2018–2020)
+177|Gör om detta till ett engagerande LinkedIn/Instagram-inlägg med en krok på första raden och passande emojis.
+178|Marknadsföring & kreativt
+179|Markering
+180|Håll över en färg → tryck på provet = kopiera HEX. Eller dra ett finger här = sampla en skärmrad.
+181|Max-nivå!
+182|Maximal
+183|Möten, presentationer, tidrapportering, kurser
+184|Mer!
+185|Metabeskr.
+186|Hälsningar
+187|Mikrofon på
+188|Mikrofon på
+189|Mikrofon avstängd
+190|Starta med Windows
+191|Vänliga hälsningar\n
+192|Föreläsningsanteckningar
+193|Lunch
+194|Mums!
+195|Läge
+196|Dimma
+197|Nej
+198|Nya Windows-aviseringar rullar förbi här – även WhatsApp m.fl. från telefonen när \"Phone Link\" är ansluten.
+199|Inte sparat – inställningsfilen är felaktig och skrivs inte över. Rätta den och välj ”Läs in inställningar igen”.
+200|Duggregn
+201|Igen
+202|Igen?
+203|Anteckningar
+204|Nästa tillbehör:
+205|Utan testläge
+206|Plats \"
+207|Har du tid för ett kort samtal den här veckan? Jag kan tisdag–torsdag.
+208|Paus
+209|Paus på
+210|Pausen är slut – nu kör vi!
+211|Pausspel
+212|Pausad
+213|Pomodoro klar!
+214|Pomodoro nollställd
+215|Profil
+216|Profil:
+217|Presentation
+218|Källa
+219|Källa:
+220|Reaktionstest
+221|Fyrkant
+222|Taltid:
+223|Regn
+224|Rekord
+225|Tystnadsljus
+226|Löpare (mellanslag)
+227|Uppföljning
+228|SEO-titel
+229|Skarp text (halvfet)
+230|Skurar
+231|Stäng
+232|Snö
+233|Snöbyar
+234|Rullning
+235|Secure Boot av
+236|Sändning misslyckades (fel
+237|Signatur
+238|Sinus
+239|Skala
+240|Så här ser en avisering ut på Touch Bar 👋
+241|Inlägg
+242|Spegla
+243|Spelen låses upp i Pomodoro-pausen 🙂 – starta en Pomodoro i Fokusläget, sedan är de fria.
+244|Spela
+245|Språket används nästa gång BarX startar. Starta om nu?
+246|Viloläge – tiden däremellan räknas inte
+247|Starta ett PowerPoint-bildspel (F5) – bilder, anteckningar och kontroller visas här. ◀ ▶ fungerar även i webbläsare och PDF.
+248|Startar automatiskt så fort Teams, Zoom m.fl. använder mikrofonen.
+249|Startmeny, genväg på skrivbordet, startar med Windows
+250|Punktlista
+251|Studier
+252|Sågtand
+253|Dag
+254|Dagsmål uppnått:
+255|Dagsmål:
+256|Teamsamtal
+257|Teleprompter: dina talaranteckningar visas här under presentationen.
+258|Möte
+259|Ange möten under \"DayEvents\" (Outlook läses automatiskt)
+260|Textblock
+261|Starta timer
+262|Timer nollställd
+263|Skriv var som helst – varje tangent skjuter upp en gnista precis ovanför. Mellanslag = våg, Enter = raket, tryck = fyrverkeri.
+264|Tryck = visa svar
+265|Tryck för att starta
+266|Touch Bar aktiv som skärm
+267|Touch Bar behöver den kostnadsfria drivrutinen (med testläge)
+268|Konfigurera Touch Bar
+269|Konfigurera Touch Bar …
+270|Touch Bar hittades men kunde inte öppnas (fel
+271|Touch Bar i F-tangentläge (Boot Camp) – touch fungerar efter installation av drivrutinen
+272|Touch Bar körs via Windows standarddrivrutin (WinUSB)
+273|Touch Bar ansluten
+274|Touch aktiv (
+275|Touch inte tillgänglig (fel
+276|Spegla touch (om vänster/höger är omkastade)
+277|Touch Bar-skärm (DFRDisplayKm) hittades inte
+278|Ta bort Touch Bar-konfigurationen? Efter en omstart visar Touch Bar de vanliga Boot Camp-F-tangenterna igen.
+279|Touch Bar-ljusstyrka
+280|Installera om och tilldela Touch Bar-drivrutinen igen?\n(Hjälper om listen förblir svart.)
+281|Tilldela Touch Bar-drivrutin igen …
+282|Touch-digitizer hittades inte
+283|Touch-fel:
+284|Drivrutin
+285|Ta bort drivrutin (tillbaka till F-tangenter) …
+286|Drivrutin installerad och aktiv!
+287|Drivrutin installerad. Starta om nu – därefter är Touch Bar aktiv (förblir den svart: starta om en gång till).
+288|Tilldela drivrutin igen
+289|Tilldela drivrutin igen eller starta om
+290|Drivrutin hittades inte
+291|Drivrutinsfil saknas i programmet:
+292|Bytt. Starta om nu?
+293|Hoppsan!
+294|Kasta
+295|Tack för ditt meddelande!
+296|Kanske
+297|Föreläsning
+298|Visa förhandsgranskning
+299|Inledning
+300|Vänta på grönt …
+301|Fortbildning
+302|Väder
+303|Väder inte tillgängligt:
+304|Wiii!
+305|Välkommen till BarX 👋\nVälj en profil – den avgör vilka lägen som visas på din Touch Bar.\nDu kan ändra den när som helst med knappen Läge.
+306|Windows rapporterar fel 0x
+307|Windows testläge
+308|Windows testläge kunde inte aktiveras (är Secure Boot av?).
+309|Gäller nästa gång BarX startar.
+310|Vad använder du\nTouch Bar till?
+311|Tecken
+312|Tecken & emojis
+313|tecken ·
+314|Teckenräknare
+315|Klockan går – markeringarna innehåller nu inspelningstiden
+316|Tidrapportering
+317|Tidrapportering stoppad
+318|Citat ””
+319|Citera
+320|För tidigt! Tryck igen
+321|Tillbaka till jobbet? :(
+322|Urklipp
+323|Urklipp är upptaget just nu
+324|Urklipp, textblock, tecken, rullning
+325|Räkna
+326|\" hittades inte – ändra det i inställningarna (City)
+327|\n--\nFörnamn Efternamn\nBefattning | Företag\nTel. +46 00 000 00 00
+328|\nDen tidigare filen är oförändrad.
+329|\nOftast är Secure Boot fortfarande på (Startsäkerhetsverktyg → ”Ingen säkerhet”).
+330|\nStäng av Secure Boot: starta om Macen med Cmd+R nedtryckt → Verktyg → Startsäkerhetsverktyg → ”Ingen säkerhet”.
+331|\n\nBarX använder standardvärden tills vidare och skriver INTE över din fil. Rätta den och välj ”Läs in inställningar igen”. Kopia:\n
+332|\n\nDen senaste fungerande säkerhetskopian lästes in. Din felaktiga fil finns här:\n
+333|\n\nÖppna inställningsfilen nu?
+334|\n\nFörsöka igen?
+335|automatiskt · fokus pågår
+336|automatiskt · i samtal
+337|bcdedit rapporterar fel
+338|får vara på
+339|klart – BarX ritar direkt på listen
+340|följer efter konfigurationen
+341|glad
+342|OK
+343|inget samtal
+344|ingen Touch Bar
+345|halvklart
+346|måste vara av i Startsäkerhetsverktyget (se nedan)
+347|kan inte avgöras – kontrolleras efter omstarten
+348|kvar
+349|behövs bara om reservlösningen träder in
+350|pnputil rapporterar fel
+351|aktiveras (behövs för den kostnadsfria drivrutinen)
+352|kopieras till
+353|aktiveras bara om det inte fungerar utan testläge
+354|först utan testläge – testläge bara som reserv
+355|{0:N0} / {1:N0} ord i dag
+356|Översätt texten till tyska.
+357|Översätt texten till engelska.
+358|över med
+359|← svep för att rulla →
+360|→ tyska
+361|→ engelska
+362|● Starta föreläsning
+363|⚠ Inställningar inte sparade
+364|✅ Klart
+365|✨ Inklistrat
+366|✨ Klart – tryck på ”Klistra in”
+367|❓ Fråga
+368|❗ Tentaviktigt
+369|⭐ Viktigt
+370|🎺 Fanfar
+371|👏 Applåder
+372|📌 Kom ihåg
+373|🔁 Repetera
+374|🔔 Rätt
+375|🕒 Tid
+376|🥁 Trumvirvel
+377|Ange AI-nyckel (API-nyckel) …
+378|Ange din Anthropic-API-nyckel. Den sparas krypterad för ditt Windows-konto (DPAPI).
+379|Spara
+380|Avbryt
+381|Ta bort nyckel
+382|API-nyckel sparad (krypterad)
+383|API-nyckel borttagen
+384|API-nyckeln kunde inte dekrypteras – ange den igen.
+385|Språk

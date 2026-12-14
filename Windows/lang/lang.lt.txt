@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekordas 
+  ·  Profil: 	  ·  Profilis: 
+  · bis 	  · iki 
+ (automatisch)	 (automatiškai)
+ Finger)	 pirštai)
+ Karten	 kortelės
+ Marker gesetzt	 žymė pridėta
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min pertrauka – gal žaidžiam?
+ Punkte gefangen!	 taškų pagauta!
+ Punkte – Leertaste/Tippen für Neustart	 taškų – tarpas/palieskite, kad pradėtumėte iš naujo
+ Std	 val.
+ Tage 	 d. 
+ Uhr	
+ Wörter	 žodžių
+ Wörter! 🎉	 žodžių! 🎉
+ beim Zuweisen (Touch Bar 	 priskiriant (Touch Bar 
+ frei	 laisva
+ gefangen – tippen für neue Runde	 pagauta – palieskite naujam raundui
+ gemerkt	 išsaugota
+ kopiert	 nukopijuota
+ läuft	 vyksta
+ min erkannt – nicht gezählt	 min aptikta – neįskaičiuota
+ pausiert	 pristabdyta
+ zurückgesetzt	 atstatyta
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP už žodžius, Pomodoro ir glostymą
+ · tippen zum Wechseln	 · palieskite, kad perjungtumėte
+ – Blitz! ⚡	 – žaibas! ⚡
+(Autor et al., Jahr)	(Autorius ir kt., metai)
+(Autor, Jahr)	(Autorius, metai)
+(Autor, Jahr, S. )	(Autorius, metai, p. )
+(ebd., S. )	(ten pat, p. )
+(vgl. Autor, Jahr, S. )	(plg. Autorius, metai, p. )
+Abgaben	Terminai
+Abstimmung	Apklausa
+Abstimmung zurückgesetzt	Apklausa atstatyta
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Administratoriaus užklausa atmesta – be administratoriaus teisių tvarkyklės įdiegti negalima.
+Aktualisiere …	Atnaujinama …
+Alle Modi freigeschaltet	Visi režimai atrakinti
+Alles	Viskas
+Alles einrichten	Nustatyti viską
+Als Nächstes: 	Toliau: 
+Ampel: automatisch	Šviesoforas: automatiškai
+Angeheftet	Prisegta
+Audio nicht verfügbar	Garsas nepasiekiamas
+Automatisch: Meeting	Automatiškai: Susitikimas
+Automatisch: Präsentation	Automatiškai: Pristatymas
+Autsch! 	Ai! 
+Balken	Stulpeliai
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX atpažįsta jūsų įrenginį ir nustato tik tai, ko reikia (tvarkyklė įtraukta).\nAdministratoriaus užklausą patvirtinate daugiausia vieną kartą.
+BarX installieren	Įdiegti BarX
+BarX installiert	BarX įdiegta
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX įdiegta. Be Touch Bar peržiūros langas rodo juostą ekrane.
+BarX läuft	BarX veikia
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX jau veikia (piktograma apatiniame dešiniajame užduočių juostos kampe).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX veikia peržiūros režimu – tvarkyklės ir bandomojo režimo nereikia
+BarX – Einstellungen	BarX – Nustatymai
+BarX – Touch Bar einrichten	BarX – Nustatyti Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar sistemai Windows
+BarX – Touch-Bar-Vorschau	BarX – Touch Bar peržiūra
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Kam naudojate Touch Bar?
+BarX – nicht gespeichert	BarX – neišsaugota
+Baustein gelöscht	Teksto blokas ištrintas
+Beat-Feuerwerk	Fejerverkai ritmu
+Beenden	Baigti
+Benachrichtigungen	Pranešimai
+Bild	Vaizdas
+Bilder kann man nicht anheften	Vaizdų prisegti negalima
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Nustatymuose įveskite API raktą (AnthropicKey)
+Bitte nicht stören	Netrukdyti
+Bitte nur kurz	Tik jei greitai
+Claude schreibt: 	Claude rašo: 
+Countdown neu berechnet	Atgalinis skaičiavimas perskaičiuotas
+Danke	Ačiū
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Tvarkyklės paketas vis dar užregistruotas Windows (pnputil /enum-drivers).
+Dein Redeanteil	Jūsų kalbėjimo dalis
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Tvarkyklės nepavyko priskirti Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Tvarkyklės nepavyko pridėti prie Windows.
+Die Datei ist leer.	Failas tuščias.
+Die Einstellungsdatei ist fehlerhaft:\n	Nustatymų failas netinkamas:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) nereaguoja be bandomojo režimo.\n\nPerjungti į atsarginį sprendimą su tvarkykle + bandomuoju režimu? (Po to paleiskite iš naujo.)
+Die Treiberdateien konnten nicht entpackt werden.	Tvarkyklės failų nepavyko išskleisti.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Kalbate jau 3 minutes be pertraukos – gal užduokite grupei klausimą?
+Du redest – bist aber stumm!	Kalbate – bet mikrofonas nutildytas!
+Einfügen	Įklijuoti
+Einfügen (anderes Fenster!)	Įklijuoti (kitas langas!)
+Einrichtung fehlgeschlagen.	Nustatymas nepavyko.
+Einstellungen bearbeiten …	Redaguoti nustatymus …
+Einstellungen geladen	Nustatymai įkelti
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Nustatymų nepavyko išsaugoti (failas užrakintas?): 
+Einstellungen konnten nicht gespeichert werden: 	Nustatymų nepavyko išsaugoti: 
+Einstellungen neu laden	Iš naujo įkelti nustatymus
+Emojis, Zeichenzähler, Farbpipette, Social	Jaustukai, simbolių skaitiklis, spalvų pipetė, socialiniai tinklai
+Ende: 	Pabaiga: 
+Entfernen fehlgeschlagen.	Pašalinti nepavyko.
+Entfernt. Jetzt neu starten?	Pašalinta. Paleisti iš naujo dabar?
+Erledigt – die Touch Bar ist aktiv.	Atlikta – Touch Bar aktyvi.
+Erledigt. Jetzt neu starten?	Atlikta. Paleisti iš naujo dabar?
+Erneut versuchen	Bandyti dar kartą
+Erst Text markieren	Pirmiausia pažymėkite tekstą
+Erst Text markieren, dann + tippen	Pirmiausia pažymėkite tekstą, tada palieskite +
+Erst Text markieren, dann Aktion tippen	Pirmiausia pažymėkite tekstą, tada palieskite veiksmą
+F-Tasten (esc tippen = zurück)	F klavišai (palieskite esc = atgal)
+F-Tasten aus	F klavišai išjungti
+Fang den Punkt	Pagauk tašką
+Farbpipette	Spalvų pipetė
+Farbsättigung ×	Sodrumas ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Apibendrink tekstą trumpu punktų sąrašu (eilutės prasideda •).
+Fehler	Klaida
+Fehler: 	Klaida: 
+Feuerwerk	Fejerverkai
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Fejerverkai, augintinis, sintezatorius, Ambilight, muzika
+Fn halten	Laikykite Fn
+Fokus	Susikaupimas
+Fokus starten	Pradėti susikaupimą
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Susikaupimas, paskaitų užrašai, kortelės, terminai, citatos
+Folie {0} / {1}	Skaidrė {0} / {1}
+Folie – / –	Skaidrė – / –
+Formeller	Oficialiau
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Perrašyk tekstą draugiškiau ir šilčiau, jo nepailgindamas.
+Formuliere den Text professionell und formell (Business-Ton).	Perrašyk tekstą profesionaliu, oficialiu dalykiniu tonu.
+Frei – sprich mich an 🙂	Laisva – užkalbink mane 🙂
+Freundlicher	Draugiškiau
+Gelöst	Išspręsta
+Gerät	Įrenginys
+Gerät: 	Įrenginys: 
+Gespeichert: 	Išsaugota: 
+Gewitter	Perkūnija
+Gewusst	Žinojau
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Grąžink tekstą nepakeistą ir naujoje eilutėje pridėk 5 tinkamas grotažymes.
+Gleiten	Slydimas
+Glocke	Varpas
+Hausarbeit	Rašto darbas
+Haustier	Augintinis
+Hell	Šviesu
+Heute gesamt	Šiandien iš viso
+Hihi ♥	Cha ♥
+Huch?!	Ką?!
+Ich melde mich bis morgen bei Ihnen zurück.	Atsakysiu ne vėliau kaip rytoj.
+Intern	Vidinis
+JETZT!	DABAR!
+JUHU!!	VALIO!!
+Ja	Taip
+Jetzt neu starten	Paleisti iš naujo dabar
+Jetzt: 	Dabar: 
+KI-Fehler: 	DI klaida: 
+KI-Text	DI tekstas
+Karteikarten	Kortelės
+Kein Ausgabegerät	Nėra išvesties įrenginio
+Kein gültiger Inhalt.	Nėra tinkamo turinio.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Terminų nėra – palieskite, kad įvestumėte juos nustatymuose (\"Deadlines\").
+Keine Antwort erhalten	Atsakymas negautas
+Keine Audioausgabe verfügbar	Nėra garso išvesties
+Keine Kurse erreichbar	Kursai nepasiekiami
+Keine Sprechernotizen auf dieser Folie.	Šioje skaidrėje nėra užrašų.
+Keine weiteren Termine heute 🎉	Šiandien daugiau susitikimų nėra 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Nukopijuokite ką nors su Ctrl+C – jūsų naujausi tekstai, nuorodos ir vaizdai atsiranda čia. Paliesti = įklijuoti, ilgai laikyti = prisegti.
+Kopieren	Kopijuoti
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Ištaisyk rašybą, gramatiką ir skyrybą. Nieko kito nekeisk.
+Korrigieren	Taisyti
+Krypto: 	Kripto: 
+Kunde A	Klientas A
+Kunde B	Klientas B
+Kurse	Kursai
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Gerokai sutrumpink tekstą, išlaikydamas pagrindinę mintį ir toną.
+Kürzen	Sutrumpinti
+Lade Kurse …	Įkeliami kursai …
+Lade Wetter …	Įkeliami orai …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Uždėkite vieną ar kelis pirštus ant juostos ir slyskite – kaip Moog juosta.
+Live tippen	Rašymas tiesiogiai
+Loopback-Fehler 0x	Loopback klaida 0x
+Los geht's!	Pirmyn!
+Lv 2: Schleife	2 lyg.: Kaspinas
+Lv 3: Sonnenbrille	3 lyg.: Akiniai nuo saulės
+Lv 4: Krone	4 lyg.: Karūna
+MacBook Pro mit T1 (2016/17)	MacBook Pro su T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro su T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Paversk tai patraukliu LinkedIn/Instagram įrašu su kabliuku pirmoje eilutėje ir tinkamais jaustukais.
+Marketing & Kreativ	Rinkodara ir kūryba
+Markierung	Žymėjimas
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Užveskite pelę ant spalvos → palieskite pavyzdį = kopijuoti HEX. Arba braukite pirštu čia = nuskaityti ekrano eilutę.
+Max-Level!	Maks. lygis!
+Maximal	Maksimalus
+Meetings, Präsentationen, Zeiterfassung, Kurse	Susitikimai, pristatymai, laiko apskaita, kursai
+Mehr!	Daugiau!
+Meta-Desc.	Meta aprašas
+MfG	Linkėjimai
+Mikro an	Mikrofonas įjungtas
+Mikrofon an	Mikrofonas įjungtas
+Mikrofon stumm	Mikrofonas nutildytas
+Mit Windows starten	Paleisti kartu su Windows
+Mit freundlichen Grüßen\n	Pagarbiai\n\n
+Mitschrift	Paskaitų užrašai
+Mittag	Vidurdienis
+Mjam!	Niam!
+Modus	Režimas
+Nebel	Rūkas
+Nein	Ne
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Čia slenka nauji Windows pranešimai – taip pat WhatsApp ir kt. iš telefono, kai prijungta \"Phone Link\".
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Neišsaugota – nustatymų failas netinkamas ir nebus perrašytas. Ištaisykite jį ir pasirinkite „Iš naujo įkelti nustatymus“.
+Niesel	Dulksna
+Nochmal	Dar kartą
+Nochmal?	Dar kartą?
+Notizen	Užrašai
+Nächstes Accessoire: 	Kitas aksesuaras: 
+Ohne Testmodus	Be bandomojo režimo
+Ort \"	Vieta \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Ar turite šią savaitę laiko trumpam skambučiui? Man tinka nuo antradienio iki ketvirtadienio.
+Pause	Pertrauka
+Pause von 	Pertrauka 
+Pause vorbei – weiter geht's!	Pertrauka baigėsi – tęsiam!
+Pausen-Spiele	Pertraukos žaidimai
+Pausiert	Pristabdyta
+Pomodoro geschafft! 	Pomodoro baigtas! 
+Pomodoro zurückgesetzt	Pomodoro atstatytas
+Profil	Profilis
+Profil: 	Profilis: 
+Präsentation	Pristatymas
+Quelle	Šaltinis
+Quelle: 	Šaltinis: 
+Reaktionstest	Reakcijos testas
+Rechteck	Stačiakampė
+Redezeit: 	Kalbėjimo laikas: 
+Regen	Lietus
+Rekord 	Rekordas 
+Ruhe-Ampel	Tylos šviesa
+Runner (Leertaste)	Bėgikas (tarpas)
+Rückmeldung	Tolesni veiksmai
+SEO-Titel	SEO pavadinimas
+Scharfe Schrift (halbfett)	Ryškus tekstas (pusjuodis)
+Schauer	Liūtys
+Schließen	Uždaryti
+Schnee	Sniegas
+Schneeschauer	Snygis
+Scrollen	Slinkimas
+Secure Boot aus	Secure Boot išjungtas
+Senden fehlgeschlagen (Fehler 	Siuntimas nepavyko (klaida 
+Signatur	Parašas
+Sinus	Sinusas
+Skala	Gama
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Taip atrodo pranešimas Touch Bar 👋
+Social Post	Įrašas
+Spiegel	Atspindėti
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Žaidimai atrakinami per Pomodoro pertrauką 🙂 – pradėkite Pomodoro susikaupimo režimu, tada jie laisvi.
+Spielen	Žaisti
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Kalba bus pritaikyta kitą kartą paleidus BarX. Paleisti iš naujo dabar?
+Standby – Zeit dazwischen nicht gezählt	Budėjimas – tarpinis laikas neįskaičiuotas
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Paleiskite PowerPoint skaidrių demonstraciją (F5) – skaidrės, užrašai ir valdikliai rodomi čia. ◀ ▶ veikia ir naršyklėse bei PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Paleidžiama automatiškai, kai tik Teams, Zoom ir kt. naudoja mikrofoną.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Meniu Pradžia, nuoroda darbalaukyje, paleidžiama kartu su Windows
+Stichpunkte	Punktai
+Studium	Studijos
+Säge	Pjūklas
+Tag	Diena
+Tagesziel erreicht: 	Dienos tikslas pasiektas: 
+Tagesziel: 	Dienos tikslas: 
+Team-Call	Komandos skambutis
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompteris: pranešėjo užrašai rodomi čia pristatymo metu.
+Termin	Susitikimas
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Įveskite susitikimus skiltyje \"DayEvents\" (Outlook nuskaitomas automatiškai)
+Textbausteine	Teksto blokai
+Timer starten	Paleisti laikmatį
+Timer zurückgesetzt	Laikmatis atstatytas
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Rašykite bet kur – kiekvienas klavišas iššauna kibirkštį tiesiai virš savęs. Tarpas = banga, Enter = raketa, prisilietimas = fejerverkai.
+Tippen = Antwort zeigen	Paliesti = rodyti atsakymą
+Tippen zum Starten	Palieskite, kad pradėtumėte
+Touch Bar als Display aktiv	Touch Bar aktyvi kaip ekranas
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar reikia nemokamos tvarkyklės (su bandomuoju režimu)
+Touch Bar einrichten	Nustatyti Touch Bar
+Touch Bar einrichten …	Nustatyti Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar rasta, bet atidaryti nepavyko (klaida 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar F klavišų režimu (Boot Camp) – lietimas veikia įdiegus tvarkyklę
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar veikia per standartinę Windows tvarkyklę (WinUSB)
+Touch Bar verbunden	Touch Bar prijungta
+Touch aktiv (	Lietimas aktyvus (
+Touch nicht verfügbar (Fehler 	Lietimas nepasiekiamas (klaida 
+Touch spiegeln (falls links/rechts vertauscht)	Atspindėti lietimą (jei sukeista kairė/dešinė)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Bar ekranas (DFRDisplayKm) nerastas
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Pašalinti Touch Bar nustatymus? Paleidus iš naujo Touch Bar vėl rodys įprastus Boot Camp F klavišus.
+Touch-Bar-Helligkeit	Touch Bar ryškumas
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Iš naujo įdiegti ir priskirti Touch Bar tvarkyklę?\n(Padeda, jei juosta lieka juoda.)
+Touch-Bar-Treiber neu zuweisen …	Iš naujo priskirti Touch Bar tvarkyklę …
+Touch-Digitizer nicht gefunden	Lietimo skaitmenintuvas nerastas
+Touch-Fehler: 	Lietimo klaida: 
+Treiber	Tvarkyklė
+Treiber entfernen (zurück zu F-Tasten) …	Pašalinti tvarkyklę (atgal į F klavišus) …
+Treiber installiert und aktiv!	Tvarkyklė įdiegta ir aktyvi!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Tvarkyklė įdiegta. Dabar paleiskite iš naujo – tada Touch Bar bus aktyvi (jei liks juoda: paleiskite iš naujo antrą kartą).
+Treiber neu zuweisen	Iš naujo priskirti tvarkyklę
+Treiber neu zuweisen oder neu starten	Iš naujo priskirti tvarkyklę arba paleisti iš naujo
+Treiber nicht gefunden	Tvarkyklė nerasta
+Treiberdatei fehlt im Programm: 	Programoje trūksta tvarkyklės failo: 
+Umgestellt. Jetzt neu starten?	Perjungta. Paleisti iš naujo dabar?
+Ups!	Oi!
+Verwerfen	Atmesti
+Vielen Dank für Ihre Nachricht! 	Ačiū už žinutę! 
+Vielleicht	Galbūt
+Vorlesung	Paskaita
+Vorschau anzeigen	Rodyti peržiūrą
+Vorstellung	Įvadas
+Warte auf Grün …	Laukite žalios …
+Weiterbildung	Kvalifikacijos kėlimas
+Wetter	Orai
+Wetter nicht erreichbar: 	Orai nepasiekiami: 
+Wiiie!	Valio!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Sveiki atvykę į BarX 👋\nPasirinkite profilį – jis nusprendžia, kurie režimai rodomi Touch Bar.\nJį galite bet kada pakeisti mygtuku Režimas.
+Windows meldet Fehler 0x	Windows praneša apie klaidą 0x
+Windows-Testmodus	Windows bandomasis režimas
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Nepavyko įjungti Windows bandomojo režimo (ar Secure Boot išjungtas?).
+Wird beim nächsten Start von BarX übernommen.	Įsigalios kitą kartą paleidus BarX.
+Wofür nutzt du\ndie Touch Bar?	Kam naudojate\nTouch Bar?
+Zeichen	Simboliai
+Zeichen & Emojis	Simboliai ir jaustukai
+Zeichen · 	simbolių · 
+Zeichenzähler	Simbolių skaitiklis
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Laikrodis eina – žymėse dabar yra įrašo laikas
+Zeiterfassung	Laiko apskaita
+Zeiterfassung gestoppt	Laiko apskaita sustabdyta
+Zitat „“	Citata „“
+Zitieren	Cituoti
+Zu früh! Nochmal tippen	Per anksti! Palieskite dar kartą
+Zurück an die Arbeit? :(	Atgal į darbą? :(
+Zwischenablage	Iškarpinė
+Zwischenablage gerade belegt	Iškarpinė šiuo metu užimta
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Iškarpinė, teksto blokai, simboliai, slinkimas
+Zählen	Skaičiuoti
+\" nicht gefunden – in den Einstellungen (City) ändern	\" nerasta – pakeiskite nustatymuose (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nVardas Pavardė\nPareigos | Įmonė\nTel. +370 000 00000
+\nDie bisherige Datei ist unverändert.	\n\nAnkstesnis failas nepakeistas.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nDažniausiai Secure Boot dar įjungtas (Paleisties saugos priemonė → „Jokios saugos“).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nIšjungti Secure Boot: paleiskite Mac iš naujo laikydami Cmd+R → Priemonės → Paleisties saugos priemonė → „Jokios saugos“.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX kol kas naudoja numatytąsias reikšmes ir jūsų failo NEPERRAŠYS. Ištaisykite jį ir pasirinkite „Iš naujo įkelti nustatymus“. Kopija:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nĮkelta paskutinė veikianti atsarginė kopija. Jūsų netinkamas failas yra čia:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nAtidaryti nustatymų failą dabar?
+\n\nErneut versuchen?	\n\n\n\nBandyti dar kartą?
+automatisch · Fokus läuft	automatiškai · vyksta susikaupimas
+automatisch · im Call	automatiškai · pokalbyje
+bcdedit meldet Fehler 	bcdedit praneša apie klaidą 
+darf an bleiben	gali likti įjungtas
+fertig – BarX zeichnet direkt auf die Leiste	atlikta – BarX piešia tiesiai ant juostos
+folgt nach der Einrichtung	seka po nustatymo
+glücklich	laimingas
+in Ordnung	Gerai
+kein Call	nėra pokalbio
+keine Touch Bar	nėra Touch Bar
+leicht bewölkt	nepastoviai debesuota
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	turi būti išjungtas Paleisties saugos priemonėje (žr. žemiau)
+nicht ermittelbar – wird nach dem Neustart geprüft	nustatyti negalima – tikrinama paleidus iš naujo
+noch 	liko 
+nur nötig, falls die Ausweichlösung greift	reikia tik naudojant atsarginį sprendimą
+pnputil meldet Fehler 	pnputil praneša apie klaidą 
+wird eingeschaltet (nötig für den freien Treiber)	bus įjungtas (reikalingas nemokamai tvarkyklei)
+wird nach 	bus nukopijuota į 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	įjungiamas tik jei be bandomojo režimo neveikia
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	pirmiausia be bandomojo režimo – bandomasis režimas tik kaip atsarginis
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} žodžių šiandien
+Übersetze den Text ins Deutsche.	Išversk tekstą į vokiečių kalbą.
+Übersetze den Text ins Englische.	Išversk tekstą į anglų kalbą.
+überzogen 	viršyta 
+← wischen zum Scrollen →	← braukite, kad slinktumėte →
+→ Deutsch	→ vokiečių
+→ Englisch	→ anglų
+● Vorlesung starten	● Pradėti paskaitą
+⚠ Einstellungen nicht gespeichert	⚠ Nustatymai neišsaugoti
+✅ Erledigt	✅ Atlikta
+✨ Eingefügt	✨ Įklijuota
+✨ Fertig – „Einfügen“ tippen	✨ Atlikta – palieskite „Įklijuoti“
+❓ Nachfragen	❓ Paklausti
+❗ Prüfungsrelevant	❗ Svarbu egzaminui
+⭐ Wichtig	⭐ Svarbu
+🎺 Tusch	🎺 Fanfaros
+👏 Applaus	👏 Plojimai
+📌 Merken	📌 Įsiminti
+🔁 Wiederholen	🔁 Pakartoti
+🔔 Richtig	🔔 Teisingai
+🕒 Zeit	🕒 Laikas
+🥁 Trommelwirbel	🥁 Būgnų tratėjimas
+KI-Schlüssel (API-Key) eingeben …	Įvesti DI raktą (API raktą) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Įveskite savo Anthropic API raktą. Jis saugomas užšifruotas jūsų Windows paskyrai (DPAPI).
+Speichern	Išsaugoti
+Abbrechen	Atšaukti
+Schlüssel entfernen	Pašalinti raktą
+API-Schlüssel gespeichert (verschlüsselt)	API raktas išsaugotas (užšifruotas)
+API-Schlüssel entfernt	API raktas pašalintas
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API rakto nepavyko iššifruoti – įveskite jį dar kartą.
+Sprache	Kalba

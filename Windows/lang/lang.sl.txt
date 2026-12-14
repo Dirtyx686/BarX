@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · do 
+ (automatisch)	 (samodejno)
+ Finger)	 prstov)
+ Karten	 kartic
+ Marker gesetzt	 oznaka dodana
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min odmora – greva igrat?
+ Punkte gefangen!	 točk ujetih!
+ Punkte – Leertaste/Tippen für Neustart	 točk – preslednica/dotik za ponovni začetek
+ Std	 h
+ Tage 	 dni 
+ Uhr	
+ Wörter	 besed
+ Wörter! 🎉	 besed! 🎉
+ beim Zuweisen (Touch Bar 	 pri dodeljevanju (Touch Bar 
+ frei	 prosto
+ gefangen – tippen für neue Runde	 ujetih – dotaknite se za nov krog
+ gemerkt	 shranjeno
+ kopiert	 kopirano
+ läuft	 teče
+ min erkannt – nicht gezählt	 min zaznana – ni šteta
+ pausiert	 zaustavljeno
+ zurückgesetzt	 ponastavljeno
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP za besede, Pomodore in božanje
+ · tippen zum Wechseln	 · dotaknite se za preklop
+ – Blitz! ⚡	 – strela! ⚡
+(Autor et al., Jahr)	(Avtor idr., leto)
+(Autor, Jahr)	(Avtor, leto)
+(Autor, Jahr, S. )	(Avtor, leto, str. )
+(ebd., S. )	(prav tam, str. )
+(vgl. Autor, Jahr, S. )	(prim. Avtor, leto, str. )
+Abgaben	Roki
+Abstimmung	Anketa
+Abstimmung zurückgesetzt	Anketa ponastavljena
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Zahteva skrbnika zavrnjena – brez skrbniških pravic gonilnika ni mogoče namestiti.
+Aktualisiere …	Posodabljanje …
+Alle Modi freigeschaltet	Vsi načini odklenjeni
+Alles	Vse
+Alles einrichten	Nastavi vse
+Als Nächstes: 	Naslednje: 
+Ampel: automatisch	Semafor: samodejno
+Angeheftet	Pripeto
+Audio nicht verfügbar	Zvok ni na voljo
+Automatisch: Meeting	Samodejno: Sestanek
+Automatisch: Präsentation	Samodejno: Predstavitev
+Autsch! 	Av! 
+Balken	Stolpci
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX prepozna vašo napravo in nastavi le potrebno (gonilnik je vključen).\nZahtevo skrbnika potrdite največ enkrat.
+BarX installieren	Namesti BarX
+BarX installiert	BarX nameščen
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX je nameščen. Brez Touch Bar okno predogleda prikaže vrstico na zaslonu.
+BarX läuft	BarX teče
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX že teče (ikona spodaj desno v opravilni vrstici).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX teče v načinu predogleda – gonilnik in preizkusni način nista potrebna
+BarX – Einstellungen	BarX – Nastavitve
+BarX – Touch Bar einrichten	BarX – Nastavitev Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar za Windows
+BarX – Touch-Bar-Vorschau	BarX – Predogled Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Za kaj uporabljate Touch Bar?
+BarX – nicht gespeichert	BarX – ni shranjeno
+Baustein gelöscht	Besedilni blok izbrisan
+Beat-Feuerwerk	Ognjemet v ritmu
+Beenden	Končaj
+Benachrichtigungen	Obvestila
+Bild	Slika
+Bilder kann man nicht anheften	Slik ni mogoče pripeti
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	V nastavitvah vnesite ključ API (AnthropicKey)
+Bitte nicht stören	Ne moti
+Bitte nur kurz	Samo če je hitro
+Claude schreibt: 	Claude piše: 
+Countdown neu berechnet	Odštevanje preračunano
+Danke	Hvala
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Paket gonilnika je še vedno registriran v sistemu Windows (pnputil /enum-drivers).
+Dein Redeanteil	Vaš delež govora
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Gonilnika ni bilo mogoče dodeliti Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Gonilnika ni bilo mogoče dodati v Windows.
+Die Datei ist leer.	Datoteka je prazna.
+Die Einstellungsdatei ist fehlerhaft:\n	Datoteka z nastavitvami je neveljavna:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) se brez preizkusnega načina ne odziva.\n\nPreklopim na nadomestno rešitev z gonilnikom + preizkusnim načinom? (Nato znova zaženite.)
+Die Treiberdateien konnten nicht entpackt werden.	Datotek gonilnika ni bilo mogoče razpakirati.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Govorite že 3 minute v enem kosu – ali bi skupini zastavili vprašanje?
+Du redest – bist aber stumm!	Govorite – a mikrofon je utišan!
+Einfügen	Prilepi
+Einfügen (anderes Fenster!)	Prilepi (drugo okno!)
+Einrichtung fehlgeschlagen.	Nastavitev ni uspela.
+Einstellungen bearbeiten …	Uredi nastavitve …
+Einstellungen geladen	Nastavitve naložene
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Nastavitev ni bilo mogoče shraniti (datoteka zaklenjena?): 
+Einstellungen konnten nicht gespeichert werden: 	Nastavitev ni bilo mogoče shraniti: 
+Einstellungen neu laden	Znova naloži nastavitve
+Emojis, Zeichenzähler, Farbpipette, Social	Emodžiji, števec znakov, kapalka barv, družbena omrežja
+Ende: 	Konec: 
+Entfernen fehlgeschlagen.	Odstranitev ni uspela.
+Entfernt. Jetzt neu starten?	Odstranjeno. Znova zaženem zdaj?
+Erledigt – die Touch Bar ist aktiv.	Končano – Touch Bar je aktiven.
+Erledigt. Jetzt neu starten?	Končano. Znova zaženem zdaj?
+Erneut versuchen	Poskusi znova
+Erst Text markieren	Najprej označite besedilo
+Erst Text markieren, dann + tippen	Najprej označite besedilo, nato se dotaknite +
+Erst Text markieren, dann Aktion tippen	Najprej označite besedilo, nato se dotaknite dejanja
+F-Tasten (esc tippen = zurück)	Tipke F (dotik esc = nazaj)
+F-Tasten aus	Tipke F izklopljene
+Fang den Punkt	Ujemi piko
+Farbpipette	Kapalka barv
+Farbsättigung ×	Nasičenost ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Povzemi besedilo kot kratek seznam alinej (vrstice se začnejo z •).
+Fehler	Napaka
+Fehler: 	Napaka: 
+Feuerwerk	Ognjemet
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Ognjemet, ljubljenček, sintetizator, Ambilight, glasba
+Fn halten	Držite Fn
+Fokus	Osredotočenost
+Fokus starten	Začni osredotočenost
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Osredotočenost, zapiski predavanj, kartice, roki, citati
+Folie {0} / {1}	Diapozitiv {0} / {1}
+Folie – / –	Diapozitiv – / –
+Formeller	Bolj formalno
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Prepiši besedilo prijazneje in topleje, ne da bi ga podaljšal.
+Formuliere den Text professionell und formell (Business-Ton).	Prepiši besedilo v profesionalnem, formalnem poslovnem tonu.
+Frei – sprich mich an 🙂	Prost – nagovorite me 🙂
+Freundlicher	Prijazneje
+Gelöst	Rešeno
+Gerät	Naprava
+Gerät: 	Naprava: 
+Gespeichert: 	Shranjeno: 
+Gewitter	Nevihta
+Gewusst	Vedel sem
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Vrni besedilo nespremenjeno in v novo vrstico dodaj 5 ustreznih ključnikov.
+Gleiten	Drsenje
+Glocke	Zvonec
+Hausarbeit	Seminarska naloga
+Haustier	Ljubljenček
+Hell	Svetlo
+Heute gesamt	Danes skupaj
+Hihi ♥	Hihi ♥
+Huch?!	Kaj?!
+Ich melde mich bis morgen bei Ihnen zurück.	Oglasim se najpozneje jutri.
+Intern	Interno
+JETZT!	ZDAJ!
+JUHU!!	JUHU!!
+Ja	Da
+Jetzt neu starten	Znova zaženi zdaj
+Jetzt: 	Zdaj: 
+KI-Fehler: 	Napaka UI: 
+KI-Text	Besedilo UI
+Karteikarten	Kartice
+Kein Ausgabegerät	Ni izhodne naprave
+Kein gültiger Inhalt.	Ni veljavne vsebine.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Ni rokov – dotaknite se, da jih vnesete v nastavitvah (\"Deadlines\").
+Keine Antwort erhalten	Odgovor ni prispel
+Keine Audioausgabe verfügbar	Zvočni izhod ni na voljo
+Keine Kurse erreichbar	Tečaji niso na voljo
+Keine Sprechernotizen auf dieser Folie.	Ta diapozitiv nima zapiskov.
+Keine weiteren Termine heute 🎉	Danes ni več sestankov 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopirajte nekaj s Ctrl+C – vaša zadnja besedila, povezave in slike pristanejo tukaj. Dotik = prilepi, dolg pritisk = pripni.
+Kopieren	Kopiraj
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Popravi črkovanje, slovnico in ločila. Ničesar drugega ne spreminjaj.
+Korrigieren	Lektoriraj
+Krypto: 	Kripto: 
+Kunde A	Stranka A
+Kunde B	Stranka B
+Kurse	Tečaji
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Besedilo občutno skrajšaj, ohrani bistvo sporočila in ton.
+Kürzen	Skrajšaj
+Lade Kurse …	Nalaganje tečajev …
+Lade Wetter …	Nalaganje vremena …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Položite enega ali več prstov na vrstico in drsite – kot Moogov trak.
+Live tippen	Tipkanje v živo
+Loopback-Fehler 0x	Napaka loopback 0x
+Los geht's!	Gremo!
+Lv 2: Schleife	Rav. 2: Pentlja
+Lv 3: Sonnenbrille	Rav. 3: Sončna očala
+Lv 4: Krone	Rav. 4: Krona
+MacBook Pro mit T1 (2016/17)	MacBook Pro s T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro s T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Iz tega naredi privlačno objavo za LinkedIn/Instagram s kavljem v prvi vrstici in ustreznimi emodžiji.
+Marketing & Kreativ	Marketing in ustvarjalnost
+Markierung	Izbor
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Premaknite miško nad barvo → dotaknite se vzorca = kopiraj HEX. Ali povlecite prst tukaj = vzorči vrstico zaslona.
+Max-Level!	Najvišja raven!
+Maximal	Največja
+Meetings, Präsentationen, Zeiterfassung, Kurse	Sestanki, predstavitve, beleženje časa, tečaji
+Mehr!	Še!
+Meta-Desc.	Meta opis
+MfG	Lep pozdrav
+Mikro an	Mikrofon vklopljen
+Mikrofon an	Mikrofon vklopljen
+Mikrofon stumm	Mikrofon utišan
+Mit Windows starten	Zaženi z Windows
+Mit freundlichen Grüßen\n	Lep pozdrav\n\n
+Mitschrift	Zapiski predavanj
+Mittag	Opoldne
+Mjam!	Njam!
+Modus	Način
+Nebel	Megla
+Nein	Ne
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Tukaj se pomikajo nova obvestila sistema Windows – tudi WhatsApp idr. s telefona, ko je povezan \"Phone Link\".
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Ni shranjeno – datoteka z nastavitvami je neveljavna in ne bo prepisana. Popravite jo in izberite »Znova naloži nastavitve«.
+Niesel	Rosenje
+Nochmal	Znova
+Nochmal?	Znova?
+Notizen	Zapiski
+Nächstes Accessoire: 	Naslednji dodatek: 
+Ohne Testmodus	Brez preizkusnega načina
+Ort \"	Kraj \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Imate ta teden čas za kratek klic? Ustreza mi od torka do četrtka.
+Pause	Odmor
+Pause von 	Odmor 
+Pause vorbei – weiter geht's!	Odmora je konec – gremo naprej!
+Pausen-Spiele	Igre za odmor
+Pausiert	Zaustavljeno
+Pomodoro geschafft! 	Pomodoro končan! 
+Pomodoro zurückgesetzt	Pomodoro ponastavljen
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Predstavitev
+Quelle	Vir
+Quelle: 	Vir: 
+Reaktionstest	Test odziva
+Rechteck	Pravokotni
+Redezeit: 	Čas govora: 
+Regen	Dež
+Rekord 	Rekord 
+Ruhe-Ampel	Luč tišine
+Runner (Leertaste)	Tekač (preslednica)
+Rückmeldung	Nadaljevanje
+SEO-Titel	Naslov SEO
+Scharfe Schrift (halbfett)	Ostro besedilo (polkrepko)
+Schauer	Plohe
+Schließen	Zapri
+Schnee	Sneg
+Schneeschauer	Snežne plohe
+Scrollen	Pomikanje
+Secure Boot aus	Secure Boot izklopljen
+Senden fehlgeschlagen (Fehler 	Pošiljanje ni uspelo (napaka 
+Signatur	Podpis
+Sinus	Sinus
+Skala	Lestvica
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Tako je videti obvestilo na Touch Bar 👋
+Social Post	Objava
+Spiegel	Zrcali
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Igre se odklenejo med odmorom Pomodoro 🙂 – zaženite Pomodoro v načinu Osredotočenost, potem so proste.
+Spielen	Igraj
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Jezik bo uporabljen ob naslednjem zagonu BarX. Znova zaženem zdaj?
+Standby – Zeit dazwischen nicht gezählt	Stanje pripravljenosti – vmesni čas ni štet
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Zaženite diaprojekcijo PowerPoint (F5) – diapozitivi, zapiski in kontrolniki se prikažejo tukaj. ◀ ▶ delujeta tudi v brskalnikih in PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Zažene se samodejno, ko Teams, Zoom idr. uporabijo mikrofon.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Meni Start, bližnjica na namizju, zažene se z Windows
+Stichpunkte	Alineje
+Studium	Študij
+Säge	Žaga
+Tag	Dan
+Tagesziel erreicht: 	Dnevni cilj dosežen: 
+Tagesziel: 	Dnevni cilj: 
+Team-Call	Klic ekipe
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: zapiski govornika se tukaj prikažejo med predstavitvijo.
+Termin	Sestanek
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Sestanke vnesite pod \"DayEvents\" (Outlook se prebere samodejno)
+Textbausteine	Besedilni bloki
+Timer starten	Zaženi časovnik
+Timer zurückgesetzt	Časovnik ponastavljen
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Tipkajte kjerkoli – vsaka tipka izstreli iskro tik nad seboj. Preslednica = val, Enter = raketa, dotik = ognjemet.
+Tippen = Antwort zeigen	Dotik = prikaži odgovor
+Tippen zum Starten	Dotaknite se za začetek
+Touch Bar als Display aktiv	Touch Bar aktiven kot zaslon
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar potrebuje brezplačni gonilnik (s preizkusnim načinom)
+Touch Bar einrichten	Nastavi Touch Bar
+Touch Bar einrichten …	Nastavi Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar najden, a ga ni bilo mogoče odpreti (napaka 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar v načinu tipk F (Boot Camp) – dotik deluje po namestitvi gonilnika
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar deluje prek standardnega gonilnika Windows (WinUSB)
+Touch Bar verbunden	Touch Bar povezan
+Touch aktiv (	Dotik aktiven (
+Touch nicht verfügbar (Fehler 	Dotik ni na voljo (napaka 
+Touch spiegeln (falls links/rechts vertauscht)	Zrcali dotik (če sta levo/desno zamenjana)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Zaslona Touch Bar (DFRDisplayKm) ni mogoče najti
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Odstranim nastavitev Touch Bar? Po ponovnem zagonu Touch Bar spet prikaže običajne tipke F Boot Camp.
+Touch-Bar-Helligkeit	Svetlost Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Znova namestim in dodelim gonilnik Touch Bar?\n(Pomaga, če vrstica ostane črna.)
+Touch-Bar-Treiber neu zuweisen …	Znova dodeli gonilnik Touch Bar …
+Touch-Digitizer nicht gefunden	Digitalnika dotika ni mogoče najti
+Touch-Fehler: 	Napaka dotika: 
+Treiber	Gonilnik
+Treiber entfernen (zurück zu F-Tasten) …	Odstrani gonilnik (nazaj na tipke F) …
+Treiber installiert und aktiv!	Gonilnik nameščen in aktiven!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Gonilnik nameščen. Zdaj znova zaženite – nato bo Touch Bar aktiven (če ostane črn: znova zaženite še enkrat).
+Treiber neu zuweisen	Znova dodeli gonilnik
+Treiber neu zuweisen oder neu starten	Znova dodeli gonilnik ali znova zaženi
+Treiber nicht gefunden	Gonilnika ni mogoče najti
+Treiberdatei fehlt im Programm: 	V programu manjka datoteka gonilnika: 
+Umgestellt. Jetzt neu starten?	Preklopljeno. Znova zaženem zdaj?
+Ups!	Ojoj!
+Verwerfen	Zavrzi
+Vielen Dank für Ihre Nachricht! 	Hvala za sporočilo! 
+Vielleicht	Morda
+Vorlesung	Predavanje
+Vorschau anzeigen	Prikaži predogled
+Vorstellung	Uvod
+Warte auf Grün …	Počakajte na zeleno …
+Weiterbildung	Izpopolnjevanje
+Wetter	Vreme
+Wetter nicht erreichbar: 	Vreme ni na voljo: 
+Wiiie!	Juhu!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Dobrodošli v BarX 👋\nIzberite profil – določa, kateri načini se prikažejo na Touch Bar.\nKadarkoli ga lahko spremenite z gumbom Način.
+Windows meldet Fehler 0x	Windows sporoča napako 0x
+Windows-Testmodus	Preizkusni način Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Preizkusnega načina Windows ni bilo mogoče vklopiti (ali je Secure Boot izklopljen?).
+Wird beim nächsten Start von BarX übernommen.	Uveljavi se ob naslednjem zagonu BarX.
+Wofür nutzt du\ndie Touch Bar?	Za kaj uporabljate\nTouch Bar?
+Zeichen	Znaki
+Zeichen & Emojis	Znaki in emodžiji
+Zeichen · 	znakov · 
+Zeichenzähler	Števec znakov
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Ura teče – oznake zdaj vsebujejo čas posnetka
+Zeiterfassung	Beleženje časa
+Zeiterfassung gestoppt	Beleženje časa ustavljeno
+Zitat „“	Navedek »«
+Zitieren	Citiraj
+Zu früh! Nochmal tippen	Prezgodaj! Dotaknite se znova
+Zurück an die Arbeit? :(	Nazaj na delo? :(
+Zwischenablage	Odložišče
+Zwischenablage gerade belegt	Odložišče je trenutno zasedeno
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Odložišče, besedilni bloki, znaki, pomikanje
+Zählen	Štej
+\" nicht gefunden – in den Einstellungen (City) ändern	\" ni najden – spremenite v nastavitvah (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nIme Priimek\nPoložaj | Podjetje\nTel. +386 00 000 000
+\nDie bisherige Datei ist unverändert.	\n\nPrejšnja datoteka je nespremenjena.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nNajpogosteje je Secure Boot še vklopljen (Pripomoček za varnost zagona → »Brez varnosti«).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nIzklop Secure Boot: znova zaženite Mac in držite Cmd+R → Pripomočki → Pripomoček za varnost zagona → »Brez varnosti«.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX za zdaj uporablja privzete vrednosti in vaše datoteke NE bo prepisal. Popravite jo in izberite »Znova naloži nastavitve«. Kopija:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nNaložena je bila zadnja delujoča varnostna kopija. Vaša neveljavna datoteka je tukaj:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nOdprem datoteko z nastavitvami zdaj?
+\n\nErneut versuchen?	\n\n\n\nPoskusim znova?
+automatisch · Fokus läuft	samodejno · osredotočenost teče
+automatisch · im Call	samodejno · v klicu
+bcdedit meldet Fehler 	bcdedit sporoča napako 
+darf an bleiben	lahko ostane vklopljen
+fertig – BarX zeichnet direkt auf die Leiste	končano – BarX riše neposredno na vrstico
+folgt nach der Einrichtung	sledi po nastavitvi
+glücklich	vesel
+in Ordnung	V redu
+kein Call	ni klica
+keine Touch Bar	ni Touch Bar
+leicht bewölkt	delno oblačno
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	mora biti izklopljen v Pripomočku za varnost zagona (glejte spodaj)
+nicht ermittelbar – wird nach dem Neustart geprüft	ni mogoče ugotoviti – preveri se po ponovnem zagonu
+noch 	še 
+nur nötig, falls die Ausweichlösung greift	potrebno le, če se uporabi nadomestna rešitev
+pnputil meldet Fehler 	pnputil sporoča napako 
+wird eingeschaltet (nötig für den freien Treiber)	bo vklopljen (potreben za brezplačni gonilnik)
+wird nach 	bo kopiran v 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	vklopi se le, če brez preizkusnega načina ne deluje
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	najprej brez preizkusnega načina – preizkusni način le kot rezerva
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} besed danes
+Übersetze den Text ins Deutsche.	Prevedi besedilo v nemščino.
+Übersetze den Text ins Englische.	Prevedi besedilo v angleščino.
+überzogen 	prekoračeno za 
+← wischen zum Scrollen →	← podrsajte za pomikanje →
+→ Deutsch	→ nemščina
+→ Englisch	→ angleščina
+● Vorlesung starten	● Začni predavanje
+⚠ Einstellungen nicht gespeichert	⚠ Nastavitve niso shranjene
+✅ Erledigt	✅ Končano
+✨ Eingefügt	✨ Prilepljeno
+✨ Fertig – „Einfügen“ tippen	✨ Končano – dotaknite se »Prilepi«
+❓ Nachfragen	❓ Vprašati
+❗ Prüfungsrelevant	❗ Za izpit
+⭐ Wichtig	⭐ Pomembno
+🎺 Tusch	🎺 Fanfara
+👏 Applaus	👏 Aplavz
+📌 Merken	📌 Zapomniti
+🔁 Wiederholen	🔁 Ponoviti
+🔔 Richtig	🔔 Pravilno
+🕒 Zeit	🕒 Čas
+🥁 Trommelwirbel	🥁 Bobnanje
+KI-Schlüssel (API-Key) eingeben …	Vnesi ključ UI (ključ API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Vnesite svoj ključ API Anthropic. Shrani se šifrirano za vaš račun Windows (DPAPI).
+Speichern	Shrani
+Abbrechen	Prekliči
+Schlüssel entfernen	Odstrani ključ
+API-Schlüssel gespeichert (verschlüsselt)	Ključ API shranjen (šifrirano)
+API-Schlüssel entfernt	Ključ API odstranjen
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Ključa API ni bilo mogoče dešifrirati – vnesite ga znova.
+Sprache	Jezik

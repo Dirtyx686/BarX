@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · till 
+ (automatisch)	 (automatiskt)
+ Finger)	 fingrar)
+ Karten	 kort
+ Marker gesetzt	 markering satt
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min paus – sugen på ett spel?
+ Punkte gefangen!	 poäng fångade!
+ Punkte – Leertaste/Tippen für Neustart	 poäng – mellanslag/tryck för att börja om
+ Std	 h
+ Tage 	 dagar 
+ Uhr	
+ Wörter	 ord
+ Wörter! 🎉	 ord! 🎉
+ beim Zuweisen (Touch Bar 	 vid tilldelning (Touch Bar 
+ frei	 ledig
+ gefangen – tippen für neue Runde	 fångade – tryck för en ny runda
+ gemerkt	 sparat
+ kopiert	 kopierat
+ läuft	 pågår
+ min erkannt – nicht gezählt	 min upptäckt – räknas inte
+ pausiert	 pausad
+ zurückgesetzt	 nollställd
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP för ord, Pomodoros och klappar
+ · tippen zum Wechseln	 · tryck för att byta
+ – Blitz! ⚡	 – blixt! ⚡
+(Autor et al., Jahr)	(Författare m.fl., år)
+(Autor, Jahr)	(Författare, år)
+(Autor, Jahr, S. )	(Författare, år, s. )
+(ebd., S. )	(a.a., s. )
+(vgl. Autor, Jahr, S. )	(jfr Författare, år, s. )
+Abgaben	Deadlines
+Abstimmung	Omröstning
+Abstimmung zurückgesetzt	Omröstning nollställd
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Administratörsfrågan nekades – utan administratörsrättigheter kan drivrutinen inte installeras.
+Aktualisiere …	Uppdaterar …
+Alle Modi freigeschaltet	Alla lägen upplåsta
+Alles	Allt
+Alles einrichten	Konfigurera allt
+Als Nächstes: 	Härnäst: 
+Ampel: automatisch	Trafikljus: automatiskt
+Angeheftet	Fäst
+Audio nicht verfügbar	Ljud inte tillgängligt
+Automatisch: Meeting	Automatiskt: Möte
+Automatisch: Präsentation	Automatiskt: Presentation
+Autsch! 	Aj! 
+Balken	Staplar
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX känner igen din enhet och installerar bara det som behövs (drivrutin ingår).\nDu bekräftar administratörsfrågan högst en gång.
+BarX installieren	Installera BarX
+BarX installiert	BarX installerat
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX är installerat. Utan Touch Bar visar förhandsgranskningsfönstret listen på skärmen.
+BarX läuft	BarX körs
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX körs redan (ikon längst ner till höger i aktivitetsfältet).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX körs i förhandsgranskningsläge – ingen drivrutin eller testläge behövs
+BarX – Einstellungen	BarX – Inställningar
+BarX – Touch Bar einrichten	BarX – Konfigurera Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar för Windows
+BarX – Touch-Bar-Vorschau	BarX – Förhandsgranskning av Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Vad använder du din Touch Bar till?
+BarX – nicht gespeichert	BarX – inte sparat
+Baustein gelöscht	Textblock borttaget
+Beat-Feuerwerk	Fyrverkeri i takt
+Beenden	Avsluta
+Benachrichtigungen	Aviseringar
+Bild	Bild
+Bilder kann man nicht anheften	Bilder kan inte fästas
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Ange en API-nyckel i inställningarna (AnthropicKey)
+Bitte nicht stören	Stör ej
+Bitte nur kurz	Bara om det går fort
+Claude schreibt: 	Claude skriver: 
+Countdown neu berechnet	Nedräkning omräknad
+Danke	Tack
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Drivrutinspaketet är fortfarande registrerat i Windows (pnputil /enum-drivers).
+Dein Redeanteil	Din taltid
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Drivrutinen kunde inte tilldelas Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Drivrutinen kunde inte läggas till i Windows.
+Die Datei ist leer.	Filen är tom.
+Die Einstellungsdatei ist fehlerhaft:\n	Inställningsfilen är felaktig:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) svarar inte utan testläge.\n\nByta till reservlösningen med drivrutin + testläge? (Starta om efteråt.)
+Die Treiberdateien konnten nicht entpackt werden.	Drivrutinsfilerna kunde inte packas upp.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Du har pratat i 3 minuter i sträck – dags att ställa en fråga till gruppen?
+Du redest – bist aber stumm!	Du pratar – men mikrofonen är avstängd!
+Einfügen	Klistra in
+Einfügen (anderes Fenster!)	Klistra in (annat fönster!)
+Einrichtung fehlgeschlagen.	Konfigurationen misslyckades.
+Einstellungen bearbeiten …	Redigera inställningar …
+Einstellungen geladen	Inställningar inlästa
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Inställningarna kunde inte sparas (filen låst?): 
+Einstellungen konnten nicht gespeichert werden: 	Inställningarna kunde inte sparas: 
+Einstellungen neu laden	Läs in inställningar igen
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, teckenräknare, färgväljare, sociala medier
+Ende: 	Slut: 
+Entfernen fehlgeschlagen.	Borttagningen misslyckades.
+Entfernt. Jetzt neu starten?	Borttaget. Starta om nu?
+Erledigt – die Touch Bar ist aktiv.	Klart – Touch Bar är aktiv.
+Erledigt. Jetzt neu starten?	Klart. Starta om nu?
+Erneut versuchen	Försök igen
+Erst Text markieren	Markera text först
+Erst Text markieren, dann + tippen	Markera text först, tryck sedan på +
+Erst Text markieren, dann Aktion tippen	Markera text först, tryck sedan på en åtgärd
+F-Tasten (esc tippen = zurück)	F-tangenter (tryck esc = tillbaka)
+F-Tasten aus	F-tangenter av
+Fang den Punkt	Fånga pricken
+Farbpipette	Färgväljare
+Farbsättigung ×	Mättnad ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Sammanfatta texten som en kort punktlista (rader som börjar med •).
+Fehler	Fel
+Fehler: 	Fel: 
+Feuerwerk	Fyrverkeri
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Fyrverkeri, husdjur, synt, Ambilight, musik
+Fn halten	Håll in Fn
+Fokus	Fokus
+Fokus starten	Starta fokus
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Fokus, föreläsningsanteckningar, kort, deadlines, citat
+Folie {0} / {1}	Bild {0} / {1}
+Folie – / –	Bild – / –
+Formeller	Formellare
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Skriv om texten vänligare och varmare utan att göra den längre.
+Formuliere den Text professionell und formell (Business-Ton).	Skriv om texten i en professionell, formell affärston.
+Frei – sprich mich an 🙂	Ledig – prata med mig 🙂
+Freundlicher	Vänligare
+Gelöst	Löst
+Gerät	Enhet
+Gerät: 	Enhet: 
+Gespeichert: 	Sparat: 
+Gewitter	Åska
+Gewusst	Kunde det
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Returnera texten oförändrad och lägg till 5 passande hashtaggar på en ny rad.
+Gleiten	Glid
+Glocke	Klocka
+Hausarbeit	Uppsats
+Haustier	Husdjur
+Hell	Ljus
+Heute gesamt	Totalt i dag
+Hihi ♥	Hihi ♥
+Huch?!	Va?!
+Ich melde mich bis morgen bei Ihnen zurück.	Jag återkommer senast i morgon.
+Intern	Internt
+JETZT!	NU!
+JUHU!!	JIPPI!!
+Ja	Ja
+Jetzt neu starten	Starta om nu
+Jetzt: 	Nu: 
+KI-Fehler: 	AI-fel: 
+KI-Text	AI-text
+Karteikarten	Kort
+Kein Ausgabegerät	Ingen utenhet
+Kein gültiger Inhalt.	Inget giltigt innehåll.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Inga deadlines än – tryck för att lägga till dem i inställningarna (\"Deadlines\").
+Keine Antwort erhalten	Inget svar mottogs
+Keine Audioausgabe verfügbar	Ingen ljudutgång tillgänglig
+Keine Kurse erreichbar	Kurser inte tillgängliga
+Keine Sprechernotizen auf dieser Folie.	Inga anteckningar för den här bilden.
+Keine weiteren Termine heute 🎉	Inga fler möten i dag 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopiera något med Ctrl+C – dina senaste texter, länkar och bilder hamnar här. Tryck = klistra in, håll = fäst.
+Kopieren	Kopiera
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Rätta stavning, grammatik och interpunktion. Ändra inget annat.
+Korrigieren	Korrekturläs
+Krypto: 	Krypto: 
+Kunde A	Kund A
+Kunde B	Kund B
+Kurse	Kurser
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Korta texten rejält, behåll kärnbudskapet och tonen.
+Kürzen	Korta
+Lade Kurse …	Läser in kurser …
+Lade Wetter …	Läser in väder …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Lägg ett eller flera fingrar på listen och glid – som ett Moog-ribbon.
+Live tippen	Live-skrivning
+Loopback-Fehler 0x	Loopback-fel 0x
+Los geht's!	Kör!
+Lv 2: Schleife	Niv 2: Rosett
+Lv 3: Sonnenbrille	Niv 3: Solglasögon
+Lv 4: Krone	Niv 4: Krona
+MacBook Pro mit T1 (2016/17)	MacBook Pro med T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro med T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Gör om detta till ett engagerande LinkedIn/Instagram-inlägg med en krok på första raden och passande emojis.
+Marketing & Kreativ	Marknadsföring & kreativt
+Markierung	Markering
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Håll över en färg → tryck på provet = kopiera HEX. Eller dra ett finger här = sampla en skärmrad.
+Max-Level!	Max-nivå!
+Maximal	Maximal
+Meetings, Präsentationen, Zeiterfassung, Kurse	Möten, presentationer, tidrapportering, kurser
+Mehr!	Mer!
+Meta-Desc.	Metabeskr.
+MfG	Hälsningar
+Mikro an	Mikrofon på
+Mikrofon an	Mikrofon på
+Mikrofon stumm	Mikrofon avstängd
+Mit Windows starten	Starta med Windows
+Mit freundlichen Grüßen\n	Vänliga hälsningar\n\n
+Mitschrift	Föreläsningsanteckningar
+Mittag	Lunch
+Mjam!	Mums!
+Modus	Läge
+Nebel	Dimma
+Nein	Nej
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Nya Windows-aviseringar rullar förbi här – även WhatsApp m.fl. från telefonen när \"Phone Link\" är ansluten.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Inte sparat – inställningsfilen är felaktig och skrivs inte över. Rätta den och välj ”Läs in inställningar igen”.
+Niesel	Duggregn
+Nochmal	Igen
+Nochmal?	Igen?
+Notizen	Anteckningar
+Nächstes Accessoire: 	Nästa tillbehör: 
+Ohne Testmodus	Utan testläge
+Ort \"	Plats \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Har du tid för ett kort samtal den här veckan? Jag kan tisdag–torsdag.
+Pause	Paus
+Pause von 	Paus på 
+Pause vorbei – weiter geht's!	Pausen är slut – nu kör vi!
+Pausen-Spiele	Pausspel
+Pausiert	Pausad
+Pomodoro geschafft! 	Pomodoro klar! 
+Pomodoro zurückgesetzt	Pomodoro nollställd
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Presentation
+Quelle	Källa
+Quelle: 	Källa: 
+Reaktionstest	Reaktionstest
+Rechteck	Fyrkant
+Redezeit: 	Taltid: 
+Regen	Regn
+Rekord 	Rekord 
+Ruhe-Ampel	Tystnadsljus
+Runner (Leertaste)	Löpare (mellanslag)
+Rückmeldung	Uppföljning
+SEO-Titel	SEO-titel
+Scharfe Schrift (halbfett)	Skarp text (halvfet)
+Schauer	Skurar
+Schließen	Stäng
+Schnee	Snö
+Schneeschauer	Snöbyar
+Scrollen	Rullning
+Secure Boot aus	Secure Boot av
+Senden fehlgeschlagen (Fehler 	Sändning misslyckades (fel 
+Signatur	Signatur
+Sinus	Sinus
+Skala	Skala
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Så här ser en avisering ut på Touch Bar 👋
+Social Post	Inlägg
+Spiegel	Spegla
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Spelen låses upp i Pomodoro-pausen 🙂 – starta en Pomodoro i Fokusläget, sedan är de fria.
+Spielen	Spela
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Språket används nästa gång BarX startar. Starta om nu?
+Standby – Zeit dazwischen nicht gezählt	Viloläge – tiden däremellan räknas inte
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Starta ett PowerPoint-bildspel (F5) – bilder, anteckningar och kontroller visas här. ◀ ▶ fungerar även i webbläsare och PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Startar automatiskt så fort Teams, Zoom m.fl. använder mikrofonen.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Startmeny, genväg på skrivbordet, startar med Windows
+Stichpunkte	Punktlista
+Studium	Studier
+Säge	Sågtand
+Tag	Dag
+Tagesziel erreicht: 	Dagsmål uppnått: 
+Tagesziel: 	Dagsmål: 
+Team-Call	Teamsamtal
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: dina talaranteckningar visas här under presentationen.
+Termin	Möte
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Ange möten under \"DayEvents\" (Outlook läses automatiskt)
+Textbausteine	Textblock
+Timer starten	Starta timer
+Timer zurückgesetzt	Timer nollställd
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Skriv var som helst – varje tangent skjuter upp en gnista precis ovanför. Mellanslag = våg, Enter = raket, tryck = fyrverkeri.
+Tippen = Antwort zeigen	Tryck = visa svar
+Tippen zum Starten	Tryck för att starta
+Touch Bar als Display aktiv	Touch Bar aktiv som skärm
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar behöver den kostnadsfria drivrutinen (med testläge)
+Touch Bar einrichten	Konfigurera Touch Bar
+Touch Bar einrichten …	Konfigurera Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar hittades men kunde inte öppnas (fel 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar i F-tangentläge (Boot Camp) – touch fungerar efter installation av drivrutinen
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar körs via Windows standarddrivrutin (WinUSB)
+Touch Bar verbunden	Touch Bar ansluten
+Touch aktiv (	Touch aktiv (
+Touch nicht verfügbar (Fehler 	Touch inte tillgänglig (fel 
+Touch spiegeln (falls links/rechts vertauscht)	Spegla touch (om vänster/höger är omkastade)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Bar-skärm (DFRDisplayKm) hittades inte
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Ta bort Touch Bar-konfigurationen? Efter en omstart visar Touch Bar de vanliga Boot Camp-F-tangenterna igen.
+Touch-Bar-Helligkeit	Touch Bar-ljusstyrka
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Installera om och tilldela Touch Bar-drivrutinen igen?\n(Hjälper om listen förblir svart.)
+Touch-Bar-Treiber neu zuweisen …	Tilldela Touch Bar-drivrutin igen …
+Touch-Digitizer nicht gefunden	Touch-digitizer hittades inte
+Touch-Fehler: 	Touch-fel: 
+Treiber	Drivrutin
+Treiber entfernen (zurück zu F-Tasten) …	Ta bort drivrutin (tillbaka till F-tangenter) …
+Treiber installiert und aktiv!	Drivrutin installerad och aktiv!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Drivrutin installerad. Starta om nu – därefter är Touch Bar aktiv (förblir den svart: starta om en gång till).
+Treiber neu zuweisen	Tilldela drivrutin igen
+Treiber neu zuweisen oder neu starten	Tilldela drivrutin igen eller starta om
+Treiber nicht gefunden	Drivrutin hittades inte
+Treiberdatei fehlt im Programm: 	Drivrutinsfil saknas i programmet: 
+Umgestellt. Jetzt neu starten?	Bytt. Starta om nu?
+Ups!	Hoppsan!
+Verwerfen	Kasta
+Vielen Dank für Ihre Nachricht! 	Tack för ditt meddelande! 
+Vielleicht	Kanske
+Vorlesung	Föreläsning
+Vorschau anzeigen	Visa förhandsgranskning
+Vorstellung	Inledning
+Warte auf Grün …	Vänta på grönt …
+Weiterbildung	Fortbildning
+Wetter	Väder
+Wetter nicht erreichbar: 	Väder inte tillgängligt: 
+Wiiie!	Wiii!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Välkommen till BarX 👋\nVälj en profil – den avgör vilka lägen som visas på din Touch Bar.\nDu kan ändra den när som helst med knappen Läge.
+Windows meldet Fehler 0x	Windows rapporterar fel 0x
+Windows-Testmodus	Windows testläge
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Windows testläge kunde inte aktiveras (är Secure Boot av?).
+Wird beim nächsten Start von BarX übernommen.	Gäller nästa gång BarX startar.
+Wofür nutzt du\ndie Touch Bar?	Vad använder du\nTouch Bar till?
+Zeichen	Tecken
+Zeichen & Emojis	Tecken & emojis
+Zeichen · 	tecken · 
+Zeichenzähler	Teckenräknare
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Klockan går – markeringarna innehåller nu inspelningstiden
+Zeiterfassung	Tidrapportering
+Zeiterfassung gestoppt	Tidrapportering stoppad
+Zitat „“	Citat ””
+Zitieren	Citera
+Zu früh! Nochmal tippen	För tidigt! Tryck igen
+Zurück an die Arbeit? :(	Tillbaka till jobbet? :(
+Zwischenablage	Urklipp
+Zwischenablage gerade belegt	Urklipp är upptaget just nu
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Urklipp, textblock, tecken, rullning
+Zählen	Räkna
+\" nicht gefunden – in den Einstellungen (City) ändern	\" hittades inte – ändra det i inställningarna (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nFörnamn Efternamn\nBefattning | Företag\nTel. +46 00 000 00 00
+\nDie bisherige Datei ist unverändert.	\n\nDen tidigare filen är oförändrad.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nOftast är Secure Boot fortfarande på (Startsäkerhetsverktyg → ”Ingen säkerhet”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nStäng av Secure Boot: starta om Macen med Cmd+R nedtryckt → Verktyg → Startsäkerhetsverktyg → ”Ingen säkerhet”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX använder standardvärden tills vidare och skriver INTE över din fil. Rätta den och välj ”Läs in inställningar igen”. Kopia:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nDen senaste fungerande säkerhetskopian lästes in. Din felaktiga fil finns här:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nÖppna inställningsfilen nu?
+\n\nErneut versuchen?	\n\n\n\nFörsöka igen?
+automatisch · Fokus läuft	automatiskt · fokus pågår
+automatisch · im Call	automatiskt · i samtal
+bcdedit meldet Fehler 	bcdedit rapporterar fel 
+darf an bleiben	får vara på
+fertig – BarX zeichnet direkt auf die Leiste	klart – BarX ritar direkt på listen
+folgt nach der Einrichtung	följer efter konfigurationen
+glücklich	glad
+in Ordnung	OK
+kein Call	inget samtal
+keine Touch Bar	ingen Touch Bar
+leicht bewölkt	halvklart
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	måste vara av i Startsäkerhetsverktyget (se nedan)
+nicht ermittelbar – wird nach dem Neustart geprüft	kan inte avgöras – kontrolleras efter omstarten
+noch 	kvar 
+nur nötig, falls die Ausweichlösung greift	behövs bara om reservlösningen träder in
+pnputil meldet Fehler 	pnputil rapporterar fel 
+wird eingeschaltet (nötig für den freien Treiber)	aktiveras (behövs för den kostnadsfria drivrutinen)
+wird nach 	kopieras till 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	aktiveras bara om det inte fungerar utan testläge
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	först utan testläge – testläge bara som reserv
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} ord i dag
+Übersetze den Text ins Deutsche.	Översätt texten till tyska.
+Übersetze den Text ins Englische.	Översätt texten till engelska.
+überzogen 	över med 
+← wischen zum Scrollen →	← svep för att rulla →
+→ Deutsch	→ tyska
+→ Englisch	→ engelska
+● Vorlesung starten	● Starta föreläsning
+⚠ Einstellungen nicht gespeichert	⚠ Inställningar inte sparade
+✅ Erledigt	✅ Klart
+✨ Eingefügt	✨ Inklistrat
+✨ Fertig – „Einfügen“ tippen	✨ Klart – tryck på ”Klistra in”
+❓ Nachfragen	❓ Fråga
+❗ Prüfungsrelevant	❗ Tentaviktigt
+⭐ Wichtig	⭐ Viktigt
+🎺 Tusch	🎺 Fanfar
+👏 Applaus	👏 Applåder
+📌 Merken	📌 Kom ihåg
+🔁 Wiederholen	🔁 Repetera
+🔔 Richtig	🔔 Rätt
+🕒 Zeit	🕒 Tid
+🥁 Trommelwirbel	🥁 Trumvirvel
+KI-Schlüssel (API-Key) eingeben …	Ange AI-nyckel (API-nyckel) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Ange din Anthropic-API-nyckel. Den sparas krypterad för ditt Windows-konto (DPAPI).
+Speichern	Spara
+Abbrechen	Avbryt
+Schlüssel entfernen	Ta bort nyckel
+API-Schlüssel gespeichert (verschlüsselt)	API-nyckel sparad (krypterad)
+API-Schlüssel entfernt	API-nyckel borttagen
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API-nyckeln kunde inte dekrypteras – ange den igen.
+Sprache	Språk

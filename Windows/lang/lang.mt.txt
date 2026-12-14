@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · sa 
+ (automatisch)	 (awtomatiku)
+ Finger)	 swaba)
+ Karten	 kards
+ Marker gesetzt	 marka stabbilita
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min waqfa – logħba?
+ Punkte gefangen!	 punti maqbuda!
+ Punkte – Leertaste/Tippen für Neustart	 punti – Spazju/messa biex terġa' tibda
+ Std	 s
+ Tage 	 jiem 
+ Uhr	
+ Wörter	 kliem
+ Wörter! 🎉	 kliem! 🎉
+ beim Zuweisen (Touch Bar 	 waqt l-assenjazzjoni (Touch Bar 
+ frei	 liberu
+ gefangen – tippen für neue Runde	 maqbuda – messa għal rawnd ġdid
+ gemerkt	 issejvjat
+ kopiert	 ikkupjat
+ läuft	 għaddej
+ min erkannt – nicht gezählt	 min skoperti – mhux magħduda
+ pausiert	 fil-waqfa
+ zurückgesetzt	 irrisettjat
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP għall-kliem, Pomodoros u t-tmellis
+ · tippen zum Wechseln	 · messa biex taqleb
+ – Blitz! ⚡	 – sajjetta! ⚡
+(Autor et al., Jahr)	(Awtur et al., sena)
+(Autor, Jahr)	(Awtur, sena)
+(Autor, Jahr, S. )	(Awtur, sena, p. )
+(ebd., S. )	(ibid., p. )
+(vgl. Autor, Jahr, S. )	(ara Awtur, sena, p. )
+Abgaben	Skadenzi
+Abstimmung	Votazzjoni
+Abstimmung zurückgesetzt	Votazzjoni rrisettjata
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	It-talba tal-amministratur ġiet miċħuda – mingħajr drittijiet ta' amministratur id-driver ma jistax jiġi installat.
+Aktualisiere …	Qed jiġi aġġornat …
+Alle Modi freigeschaltet	Il-modi kollha miftuħa
+Alles	Kollox
+Alles einrichten	Issettja kollox
+Als Nächstes: 	Li jmiss: 
+Ampel: automatisch	Semaforu: awtomatiku
+Angeheftet	Imwaħħal
+Audio nicht verfügbar	L-awdjo mhux disponibbli
+Automatisch: Meeting	Awtomatiku: Laqgħa
+Automatisch: Präsentation	Awtomatiku: Preżentazzjoni
+Autsch! 	Aħħ! 
+Balken	Bars
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX jagħraf l-apparat tiegħek u jissettja biss dak li hemm bżonn (id-driver inkluż).\nTikkonferma t-talba tal-amministratur darba waħda l-iktar.
+BarX installieren	Installa BarX
+BarX installiert	BarX installat
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX huwa installat. Mingħajr Touch Bar, it-tieqa tal-preview turi l-bar fuq l-iskrin.
+BarX läuft	BarX qed jaħdem
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX diġà qed jaħdem (ikona isfel fuq il-lemin tat-taskbar).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX jaħdem f'modalità preview – la driver u lanqas modalità tat-test meħtieġa
+BarX – Einstellungen	BarX – Settings
+BarX – Touch Bar einrichten	BarX – Issettja t-Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar għall-Windows
+BarX – Touch-Bar-Vorschau	BarX – Preview tat-Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Għal xiex tuża t-Touch Bar?
+BarX – nicht gespeichert	BarX – mhux issejvjat
+Baustein gelöscht	Blokk tat-test imħassar
+Beat-Feuerwerk	Logħob tan-nar mar-ritmu
+Beenden	Oħroġ
+Benachrichtigungen	Notifiki
+Bild	Stampa
+Bilder kann man nicht anheften	L-istampi ma jistgħux jitwaħħlu
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Daħħal ċavetta API fis-settings (AnthropicKey)
+Bitte nicht stören	Tiddisturbax
+Bitte nur kurz	Biss jekk hu malajr
+Claude schreibt: 	Claude qed jikteb: 
+Countdown neu berechnet	Il-countdown ġie kkalkulat mill-ġdid
+Danke	Grazzi
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Il-pakkett tad-driver għadu rreġistrat fil-Windows (pnputil /enum-drivers).
+Dein Redeanteil	Is-sehem tiegħek mid-diskors
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Id-driver ma setax jiġi assenjat lit-Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Id-driver ma setax jiżdied mal-Windows.
+Die Datei ist leer.	Il-fajl huwa vojt.
+Die Einstellungsdatei ist fehlerhaft:\n	Il-fajl tas-settings mhux validu:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	It-Touch Bar (T1) ma jirrispondix mingħajr modalità tat-test.\n\nTaqleb għas-soluzzjoni ta' riżerva b'driver + modalità tat-test? (Imbagħad erġa' ixgħel.)
+Die Treiberdateien konnten nicht entpackt werden.	Il-fajls tad-driver ma setgħux jiġu estratti.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Ilek titkellem 3 minuti wara xulxin – x'jmissu tistaqsi mistoqsija lill-grupp?
+Du redest – bist aber stumm!	Qed titkellem – iżda l-mikrofonu huwa mitfi!
+Einfügen	Waħħal
+Einfügen (anderes Fenster!)	Waħħal (tieqa oħra!)
+Einrichtung fehlgeschlagen.	Is-setup falla.
+Einstellungen bearbeiten …	Editja s-settings …
+Einstellungen geladen	Settings mgħobbija
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Is-settings ma setgħux jiġu ssejvjati (fajl imsakkar?): 
+Einstellungen konnten nicht gespeichert werden: 	Is-settings ma setgħux jiġu ssejvjati: 
+Einstellungen neu laden	Erġa' għabbi s-settings
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, għaddej tal-karattri, selettur tal-kuluri, soċjal
+Ende: 	Tmiem: 
+Entfernen fehlgeschlagen.	It-tneħħija falliet.
+Entfernt. Jetzt neu starten?	Imneħħi. Terġa' tixgħel issa?
+Erledigt – die Touch Bar ist aktiv.	Lest – it-Touch Bar huwa attiv.
+Erledigt. Jetzt neu starten?	Lest. Terġa' tixgħel issa?
+Erneut versuchen	Erġa' pprova
+Erst Text markieren	L-ewwel agħżel test
+Erst Text markieren, dann + tippen	L-ewwel agħżel test, imbagħad messa +
+Erst Text markieren, dann Aktion tippen	L-ewwel agħżel test, imbagħad messa azzjoni
+F-Tasten (esc tippen = zurück)	Tasti F (messa esc = lura)
+F-Tasten aus	Tasti F mitfija
+Fang den Punkt	Aqbad it-tikka
+Farbpipette	Selettur tal-kuluri
+Farbsättigung ×	Saturazzjoni ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Agħmel sommarju tat-test bħala lista qasira ta' punti (linji li jibdew b'•).
+Fehler	Żball
+Fehler: 	Żball: 
+Feuerwerk	Logħob tan-nar
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Logħob tan-nar, annimal, synth, Ambilight, mużika
+Fn halten	Żomm Fn
+Fokus	Fokus
+Fokus starten	Ibda l-fokus
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Fokus, noti tal-lettura, kards, skadenzi, ċitazzjonijiet
+Folie {0} / {1}	Slajd {0} / {1}
+Folie – / –	Slajd – / –
+Formeller	Iktar formali
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Erġa' ikteb it-test b'mod iktar ħabib u sħun mingħajr ma ttawlu.
+Formuliere den Text professionell und formell (Business-Ton).	Erġa' ikteb it-test f'ton professjonali u formali tan-negozju.
+Frei – sprich mich an 🙂	Liberu – kellimni 🙂
+Freundlicher	Iktar ħabib
+Gelöst	Solvut
+Gerät	Apparat
+Gerät: 	Apparat: 
+Gespeichert: 	Issejvjat: 
+Gewitter	Maltempata
+Gewusst	Kont naf
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Irritorna t-test mingħajr bidliet u żid 5 hashtags xierqa f'linja ġdida.
+Gleiten	Żlieq
+Glocke	Qanpiena
+Hausarbeit	Xogħol bil-miktub
+Haustier	Annimal
+Hell	Qawwi
+Heute gesamt	Total illum
+Hihi ♥	Hihi ♥
+Huch?!	Ħa?!
+Ich melde mich bis morgen bei Ihnen zurück.	Inwieġbek sa għada l-iktar tard.
+Intern	Intern
+JETZT!	ISSA!
+JUHU!!	IVVA!!
+Ja	Iva
+Jetzt neu starten	Erġa' ixgħel issa
+Jetzt: 	Issa: 
+KI-Fehler: 	Żball tal-IA: 
+KI-Text	Test tal-IA
+Karteikarten	Kards
+Kein Ausgabegerät	L-ebda apparat tal-output
+Kein gültiger Inhalt.	L-ebda kontenut validu.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	L-ebda skadenza – messa biex iddaħħalhom fis-settings (\"Deadlines\").
+Keine Antwort erhalten	Ebda tweġiba ma waslet
+Keine Audioausgabe verfügbar	L-ebda output tal-awdjo disponibbli
+Keine Kurse erreichbar	Il-prezzijiet mhux disponibbli
+Keine Sprechernotizen auf dieser Folie.	M'hemmx noti għal dan is-slajd.
+Keine weiteren Termine heute 🎉	M'hemmx iktar appuntamenti llum 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Ikkopja xi ħaġa b'Ctrl+C – l-aħħar testi, links u stampi tiegħek jaslu hawn. Messa = waħħal, żomm = waħħal fil-post.
+Kopieren	Ikkopja
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Ikkoreġi l-ortografija, il-grammatika u l-punteġġjatura. Tibdel xejn iktar.
+Korrigieren	Irrevedi
+Krypto: 	Kripto: 
+Kunde A	Klijent A
+Kunde B	Klijent B
+Kurse	Prezzijiet
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Qassar it-test b'mod konsiderevoli, billi żżomm il-messaġġ ewlieni u t-ton.
+Kürzen	Qassar
+Lade Kurse …	Qed jitgħabbew il-prezzijiet …
+Lade Wetter …	Qed jitgħabba t-temp …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Poġġi saba' wieħed jew aktar fuq il-bar u żerżaq – bħal ribbon ta' Moog.
+Live tippen	Ittajpjar live
+Loopback-Fehler 0x	Żball tal-loopback 0x
+Los geht's!	Ejja!
+Lv 2: Schleife	Liv 2: Ġmiela
+Lv 3: Sonnenbrille	Liv 3: Nuċċali tax-xemx
+Lv 4: Krone	Liv 4: Kuruna
+MacBook Pro mit T1 (2016/17)	MacBook Pro b'T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro b'T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Ibdel dan f'post attraenti għal LinkedIn/Instagram b'ganċ fl-ewwel linja u emojis xierqa.
+Marketing & Kreativ	Marketing u kreattività
+Markierung	Għażla
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Għaddi l-maws fuq kulur → messa l-kampjun = ikkopja HEX. Jew kaxkar saba' hawn = ħu kampjun ta' linja tal-iskrin.
+Max-Level!	L-ogħla livell!
+Maximal	Massimu
+Meetings, Präsentationen, Zeiterfassung, Kurse	Laqgħat, preżentazzjonijiet, traċċar tal-ħin, prezzijiet
+Mehr!	Iktar!
+Meta-Desc.	Deskr. meta
+MfG	Saħħiet
+Mikro an	Mikrofonu mixgħul
+Mikrofon an	Mikrofonu mixgħul
+Mikrofon stumm	Mikrofonu mitfi
+Mit Windows starten	Ibda mal-Windows
+Mit freundlichen Grüßen\n	Dejjem tiegħek\n\n
+Mitschrift	Noti tal-lettura
+Mittag	Nofsinhar
+Mjam!	Mmm!
+Modus	Modalità
+Nebel	Ċpar
+Nein	Le
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	In-notifiki l-ġodda tal-Windows jgħaddu minn hawn – anke WhatsApp u oħrajn mit-telefon meta \"Phone Link\" ikun imqabbad.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Mhux issejvjat – il-fajl tas-settings mhux validu u mhux se jinkiteb fuqu. Ikkoreġih u agħżel “Erġa' għabbi s-settings”.
+Niesel	Xita fina
+Nochmal	Għal darb'oħra
+Nochmal?	Għal darb'oħra?
+Notizen	Noti
+Nächstes Accessoire: 	L-aċċessorju li jmiss: 
+Ohne Testmodus	Mingħajr modalità tat-test
+Ort \"	Post \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Għandek ħin din il-ġimgħa għal sejħa qasira? Jaqbilli mit-Tlieta sal-Ħamis.
+Pause	Waqfa
+Pause von 	Waqfa ta' 
+Pause vorbei – weiter geht's!	Il-waqfa spiċċat – ejja nkomplu!
+Pausen-Spiele	Logħob tal-waqfa
+Pausiert	Fil-waqfa
+Pomodoro geschafft! 	Pomodoro lest! 
+Pomodoro zurückgesetzt	Pomodoro irrisettjat
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Preżentazzjoni
+Quelle	Sors
+Quelle: 	Sors: 
+Reaktionstest	Test tar-reazzjoni
+Rechteck	Kwadra
+Redezeit: 	Ħin tad-diskors: 
+Regen	Xita
+Rekord 	Rekord 
+Ruhe-Ampel	Dawl tas-skiet
+Runner (Leertaste)	Runner (Spazju)
+Rückmeldung	Segwitu
+SEO-Titel	Titlu SEO
+Scharfe Schrift (halbfett)	Test ċar (semi-grassett)
+Schauer	Ħalbiet
+Schließen	Agħlaq
+Schnee	Silġ
+Schneeschauer	Ħalbiet tas-silġ
+Scrollen	Scrolling
+Secure Boot aus	Secure Boot mitfi
+Senden fehlgeschlagen (Fehler 	Il-bgħit falla (żball 
+Signatur	Firma
+Sinus	Sinus
+Skala	Skala
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Hekk tidher notifika fuq it-Touch Bar 👋
+Social Post	Post soċjali
+Spiegel	Mera
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Il-logħob jinfetaħ waqt il-waqfa tal-Pomodoro 🙂 – ibda Pomodoro fil-modalità Fokus, imbagħad ikun liberu.
+Spielen	Ilgħab
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Il-lingwa tiġi applikata d-darba li jmiss li jibda BarX. Terġa' tixgħel issa?
+Standby – Zeit dazwischen nicht gezählt	Standby – il-ħin bejniethom mhux magħdud
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Ibda slideshow tal-PowerPoint (F5) – slajds, noti u kontrolli jidhru hawn. ◀ ▶ jaħdmu wkoll fil-browsers u l-PDFs.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Jibda awtomatikament hekk kif Teams, Zoom u oħrajn jużaw il-mikrofonu.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Menu Start, shortcut fuq id-desktop, jibda mal-Windows
+Stichpunkte	Punti
+Studium	Studju
+Säge	Snien is-serrieq
+Tag	Jum
+Tagesziel erreicht: 	Għan tal-ġurnata milħuq: 
+Tagesziel: 	Għan tal-ġurnata: 
+Team-Call	Sejħa tat-tim
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: in-noti tal-kelliem jidhru hawn waqt il-preżentazzjoni.
+Termin	Appuntament
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Daħħal appuntamenti taħt \"DayEvents\" (Outlook jinqara awtomatikament)
+Textbausteine	Blokki tat-test
+Timer starten	Ibda t-timer
+Timer zurückgesetzt	Timer irrisettjat
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Ittajpja kullimkien – kull tast jispara xrara eżatt fuqu. Spazju = mewġa, Enter = rokit, mess = logħob tan-nar.
+Tippen = Antwort zeigen	Messa = uri t-tweġiba
+Tippen zum Starten	Messa biex tibda
+Touch Bar als Display aktiv	Touch Bar attiv bħala skrin
+Touch Bar braucht den freien Treiber (mit Testmodus)	It-Touch Bar jeħtieġ id-driver b'xejn (b'modalità tat-test)
+Touch Bar einrichten	Issettja t-Touch Bar
+Touch Bar einrichten …	Issettja t-Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Instab it-Touch Bar, iżda ma setax jinfetaħ (żball 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar f'modalità tasti F (Boot Camp) – il-mess jaħdem wara l-installazzjoni tad-driver
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	It-Touch Bar jaħdem bid-driver standard tal-Windows (WinUSB)
+Touch Bar verbunden	Touch Bar imqabbad
+Touch aktiv (	Mess attiv (
+Touch nicht verfügbar (Fehler 	Mess mhux disponibbli (żball 
+Touch spiegeln (falls links/rechts vertauscht)	Mera tal-mess (jekk ix-xellug/il-lemin huma maqluba)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	L-iskrin tat-Touch Bar (DFRDisplayKm) ma nstabx
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Tneħħi s-setup tat-Touch Bar? Wara li terġa' tixgħel, it-Touch Bar jerġa' juri t-tasti F normali tal-Boot Camp.
+Touch-Bar-Helligkeit	Luminożità tat-Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Terġa' tinstalla u tassenja d-driver tat-Touch Bar?\n(Jgħin jekk il-bar jibqa' iswed.)
+Touch-Bar-Treiber neu zuweisen …	Erġa' assenja d-driver tat-Touch Bar …
+Touch-Digitizer nicht gefunden	Id-diġitizzatur tal-mess ma nstabx
+Touch-Fehler: 	Żball tal-mess: 
+Treiber	Driver
+Treiber entfernen (zurück zu F-Tasten) …	Neħħi d-driver (lura għat-tasti F) …
+Treiber installiert und aktiv!	Driver installat u attiv!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Driver installat. Erġa' ixgħel issa – imbagħad it-Touch Bar ikun attiv (jekk jibqa' iswed: erġa' ixgħel darb'oħra).
+Treiber neu zuweisen	Erġa' assenja d-driver
+Treiber neu zuweisen oder neu starten	Erġa' assenja d-driver jew erġa' ixgħel
+Treiber nicht gefunden	Id-driver ma nstabx
+Treiberdatei fehlt im Programm: 	Fajl tad-driver nieqes mill-programm: 
+Umgestellt. Jetzt neu starten?	Mibdul. Terġa' tixgħel issa?
+Ups!	Ops!
+Verwerfen	Armi
+Vielen Dank für Ihre Nachricht! 	Grazzi tal-messaġġ tiegħek! 
+Vielleicht	Forsi
+Vorlesung	Lettura
+Vorschau anzeigen	Uri l-preview
+Vorstellung	Introduzzjoni
+Warte auf Grün …	Stenna l-aħdar …
+Weiterbildung	Taħriġ ulterjuri
+Wetter	Temp
+Wetter nicht erreichbar: 	It-temp mhux disponibbli: 
+Wiiie!	Wiii!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Merħba f'BarX 👋\nAgħżel profil – jiddeċiedi liema modi jidhru fuq it-Touch Bar.\nTista' tibdlu meta trid bil-buttuna Modalità.
+Windows meldet Fehler 0x	Il-Windows jirrapporta żball 0x
+Windows-Testmodus	Modalità tat-test tal-Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Il-modalità tat-test tal-Windows ma setgħetx tinxtegħel (Secure Boot mitfi?).
+Wird beim nächsten Start von BarX übernommen.	Tidħol fis-seħħ id-darba li jmiss li jibda BarX.
+Wofür nutzt du\ndie Touch Bar?	Għal xiex tuża\nit-Touch Bar?
+Zeichen	Karattri
+Zeichen & Emojis	Karattri u emojis
+Zeichen · 	karattri · 
+Zeichenzähler	Għaddej tal-karattri
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	L-arloġġ għaddej – il-marki issa fihom il-ħin tar-reġistrazzjoni
+Zeiterfassung	Traċċar tal-ħin
+Zeiterfassung gestoppt	Traċċar tal-ħin imwaqqaf
+Zitat „“	Kwotazzjoni “”
+Zitieren	Iċċita
+Zu früh! Nochmal tippen	Kmieni wisq! Messa mill-ġdid
+Zurück an die Arbeit? :(	Lura għax-xogħol? :(
+Zwischenablage	Clipboard
+Zwischenablage gerade belegt	Il-clipboard huwa okkupat bħalissa
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Clipboard, blokki tat-test, karattri, scrolling
+Zählen	Għodd
+\" nicht gefunden – in den Einstellungen (City) ändern	\" ma nstabx – ibdlu fis-settings (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nIsem Kunjom\nPożizzjoni | Kumpanija\nTel. +356 0000 0000
+\nDie bisherige Datei ist unverändert.	\n\nIl-fajl preċedenti mhux mibdul.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nĠeneralment Secure Boot għadu mixgħul (Startup Security Utility → “No Security”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nItfi Secure Boot: erġa' ixgħel il-Mac waqt li żżomm Cmd+R → Utilities → Startup Security Utility → “No Security”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX għalissa juża valuri default u MHUX se jikteb fuq il-fajl tiegħek. Ikkoreġih u agħżel “Erġa' għabbi s-settings”. Kopja:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nĠiet mgħobbija l-aħħar backup li jaħdem. Il-fajl invalidu tiegħek jinsab hawn:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nTiftaħ il-fajl tas-settings issa?
+\n\nErneut versuchen?	\n\n\n\nTerġa' tipprova?
+automatisch · Fokus läuft	awtomatiku · fokus għaddej
+automatisch · im Call	awtomatiku · f'sejħa
+bcdedit meldet Fehler 	bcdedit jirrapporta żball 
+darf an bleiben	jista' jibqa' mixgħul
+fertig – BarX zeichnet direkt auf die Leiste	lest – BarX jpinġi direttament fuq il-bar
+folgt nach der Einrichtung	jiġi wara s-setup
+glücklich	kuntent
+in Ordnung	OK
+kein Call	l-ebda sejħa
+keine Touch Bar	l-ebda Touch Bar
+leicht bewölkt	parzjalment imsaħħab
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	irid ikun mitfi fl-Startup Security Utility (ara hawn taħt)
+nicht ermittelbar – wird nach dem Neustart geprüft	ma jistax jiġi determinat – jiġi ċċekkjat wara li terġa' tixgħel
+noch 	fadal 
+nur nötig, falls die Ausweichlösung greift	meħtieġ biss jekk tidħol is-soluzzjoni ta' riżerva
+pnputil meldet Fehler 	pnputil jirrapporta żball 
+wird eingeschaltet (nötig für den freien Treiber)	se tinxtegħel (meħtieġa għad-driver b'xejn)
+wird nach 	se jiġi kkupjat f' 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	tinxtegħel biss jekk ma jaħdimx mingħajr modalità tat-test
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	l-ewwel mingħajr modalità tat-test – modalità tat-test biss bħala riżerva
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} kliem illum
+Übersetze den Text ins Deutsche.	Ittraduċi t-test għall-Ġermaniż.
+Übersetze den Text ins Englische.	Ittraduċi t-test għall-Ingliż.
+überzogen 	qabeż b' 
+← wischen zum Scrollen →	← żerżaq biex tiskrollja →
+→ Deutsch	→ Ġermaniż
+→ Englisch	→ Ingliż
+● Vorlesung starten	● Ibda l-lettura
+⚠ Einstellungen nicht gespeichert	⚠ Settings mhux issejvjati
+✅ Erledigt	✅ Lest
+✨ Eingefügt	✨ Imwaħħal
+✨ Fertig – „Einfügen“ tippen	✨ Lest – messa “Waħħal”
+❓ Nachfragen	❓ Staqsi
+❗ Prüfungsrelevant	❗ Importanti għall-eżami
+⭐ Wichtig	⭐ Importanti
+🎺 Tusch	🎺 Fanfara
+👏 Applaus	👏 Ċapċip
+📌 Merken	📌 Ftakar
+🔁 Wiederholen	🔁 Irrevedi
+🔔 Richtig	🔔 Korrett
+🕒 Zeit	🕒 Ħin
+🥁 Trommelwirbel	🥁 Daqq tat-tanbur
+KI-Schlüssel (API-Key) eingeben …	Daħħal ċavetta tal-IA (ċavetta API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Daħħal iċ-ċavetta API ta' Anthropic tiegħek. Tiġi ssejvjata kriptata għall-kont tal-Windows tiegħek (DPAPI).
+Speichern	Issejvja
+Abbrechen	Ikkanċella
+Schlüssel entfernen	Neħħi ċ-ċavetta
+API-Schlüssel gespeichert (verschlüsselt)	Ċavetta API issejvjata (kriptata)
+API-Schlüssel entfernt	Ċavetta API mneħħija
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Iċ-ċavetta API ma setgħetx tiġi dekriptata – erġa' daħħalha.
+Sprache	Lingwa

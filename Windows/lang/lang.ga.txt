@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Curiarracht 
+  ·  Profil: 	  ·  Próifíl: 
+  · bis 	  · go dtí 
+ (automatisch)	 (uathoibríoch)
+ Finger)	 méar)
+ Karten	 cártaí
+ Marker gesetzt	 marcóir socraithe
+ Min	 nóim
+ Min Pause – Lust auf ein Spiel?	 nóim sosa – cluiche?
+ Punkte gefangen!	 pointí gafa!
+ Punkte – Leertaste/Tippen für Neustart	 pointí – Spás/tapáil chun atosú
+ Std	 u
+ Tage 	 lá 
+ Uhr	
+ Wörter	 focal
+ Wörter! 🎉	 focal! 🎉
+ beim Zuweisen (Touch Bar 	 le linn sannadh (Touch Bar 
+ frei	 saor
+ gefangen – tippen für neue Runde	 gafa – tapáil le haghaidh babhta nua
+ gemerkt	 sábháilte
+ kopiert	 cóipeáilte
+ läuft	 ar siúl
+ min erkannt – nicht gezählt	 nóim braite – ní áirítear
+ pausiert	 ar sos
+ zurückgesetzt	 athshocraithe
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP as focail, Pomodoros agus muirniú
+ · tippen zum Wechseln	 · tapáil chun athrú
+ – Blitz! ⚡	 – tintreach! ⚡
+(Autor et al., Jahr)	(Údar et al., bliain)
+(Autor, Jahr)	(Údar, bliain)
+(Autor, Jahr, S. )	(Údar, bliain, lch )
+(ebd., S. )	(ibid., lch )
+(vgl. Autor, Jahr, S. )	(cf. Údar, bliain, lch )
+Abgaben	Spriocdhátaí
+Abstimmung	Vótaíocht
+Abstimmung zurückgesetzt	Vótaíocht athshocraithe
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Diúltaíodh d'iarratas an riarthóra – gan chearta riarthóra ní féidir an tiománaí a shuiteáil.
+Aktualisiere …	Á nuashonrú …
+Alle Modi freigeschaltet	Gach mód díghlasáilte
+Alles	Gach rud
+Alles einrichten	Socraigh gach rud
+Als Nächstes: 	Ina dhiaidh sin: 
+Ampel: automatisch	Soilse tráchta: uathoibríoch
+Angeheftet	Pionnáilte
+Audio nicht verfügbar	Níl fuaim ar fáil
+Automatisch: Meeting	Uathoibríoch: Cruinniú
+Automatisch: Präsentation	Uathoibríoch: Cur i láthair
+Autsch! 	Úps! 
+Balken	Barraí
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	Aithníonn BarX do ghléas agus socraíonn sé an méid is gá amháin (tiománaí san áireamh).\nDeimhníonn tú iarratas an riarthóra uair amháin ar a mhéad.
+BarX installieren	Suiteáil BarX
+BarX installiert	BarX suiteáilte
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	Tá BarX suiteáilte. Gan Touch Bar, taispeánann an fhuinneog réamhamhairc an barra ar an scáileán.
+BarX läuft	Tá BarX ag rith
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	Tá BarX ag rith cheana (deilbhín ag bun ar dheis an tascbharra).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	Ritheann BarX i mód réamhamhairc – níl tiománaí ná mód tástála ag teastáil
+BarX – Einstellungen	BarX – Socruithe
+BarX – Touch Bar einrichten	BarX – Socraigh an Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar do Windows
+BarX – Touch-Bar-Vorschau	BarX – Réamhamharc ar an Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Cad chuige a n-úsáideann tú an Touch Bar?
+BarX – nicht gespeichert	BarX – gan sábháil
+Baustein gelöscht	Bloc téacs scriosta
+Beat-Feuerwerk	Tinte ealaíne ar an mbuille
+Beenden	Scoir
+Benachrichtigungen	Fógraí
+Bild	Íomhá
+Bilder kann man nicht anheften	Ní féidir íomhánna a phionnáil
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Cuir eochair API isteach sna socruithe (AnthropicKey)
+Bitte nicht stören	Ná cuir isteach orm
+Bitte nur kurz	Ach amháin más tapa é
+Claude schreibt: 	Tá Claude ag scríobh: 
+Countdown neu berechnet	Comhaireamh síos athríofa
+Danke	Go raibh maith agat
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Tá pacáiste an tiománaí fós cláraithe in Windows (pnputil /enum-drivers).
+Dein Redeanteil	Do chuid cainte
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Níorbh fhéidir an tiománaí a shannadh don Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Níorbh fhéidir an tiománaí a chur le Windows.
+Die Datei ist leer.	Tá an comhad folamh.
+Die Einstellungsdatei ist fehlerhaft:\n	Tá an comhad socruithe neamhbhailí:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Ní fhreagraíonn an Touch Bar (T1) gan mód tástála.\n\nAthrú go dtí an réiteach cúltaca le tiománaí + mód tástála? (Atosaigh ina dhiaidh sin.)
+Die Treiberdateien konnten nicht entpackt werden.	Níorbh fhéidir comhaid an tiománaí a dhíphacáil.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Tá tú ag caint ar feadh 3 nóiméad gan stad – an gcuirfeá ceist ar an ngrúpa?
+Du redest – bist aber stumm!	Tá tú ag caint – ach tá do mhicreafón balbhaithe!
+Einfügen	Greamaigh
+Einfügen (anderes Fenster!)	Greamaigh (fuinneog eile!)
+Einrichtung fehlgeschlagen.	Theip ar an socrú.
+Einstellungen bearbeiten …	Cuir socruithe in eagar …
+Einstellungen geladen	Socruithe lódáilte
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Níorbh fhéidir na socruithe a shábháil (comhad faoi ghlas?): 
+Einstellungen konnten nicht gespeichert werden: 	Níorbh fhéidir na socruithe a shábháil: 
+Einstellungen neu laden	Athlódáil na socruithe
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, áiritheoir carachtar, roghnóir dathanna, na meáin shóisialta
+Ende: 	Deireadh: 
+Entfernen fehlgeschlagen.	Theip ar an mbaint.
+Entfernt. Jetzt neu starten?	Bainte. Atosú anois?
+Erledigt – die Touch Bar ist aktiv.	Déanta – tá an Touch Bar gníomhach.
+Erledigt. Jetzt neu starten?	Déanta. Atosú anois?
+Erneut versuchen	Bain triail eile as
+Erst Text markieren	Roghnaigh téacs ar dtús
+Erst Text markieren, dann + tippen	Roghnaigh téacs ar dtús, ansin tapáil +
+Erst Text markieren, dann Aktion tippen	Roghnaigh téacs ar dtús, ansin tapáil gníomh
+F-Tasten (esc tippen = zurück)	Eochracha F (tapáil esc = siar)
+F-Tasten aus	Eochracha F múchta
+Fang den Punkt	Beir ar an bponc
+Farbpipette	Roghnóir dathanna
+Farbsättigung ×	Sáithiú ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Déan achoimre ar an téacs mar liosta gearr urchar (línte a thosaíonn le •).
+Fehler	Earráid
+Fehler: 	Earráid: 
+Feuerwerk	Tinte ealaíne
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Tinte ealaíne, peata, sintéiseoir, Ambilight, ceol
+Fn halten	Coinnigh Fn síos
+Fokus	Fócas
+Fokus starten	Tosaigh fócas
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Fócas, nótaí léachta, cártaí, spriocdhátaí, tagairtí
+Folie {0} / {1}	Sleamhnán {0} / {1}
+Folie – / –	Sleamhnán – / –
+Formeller	Níos foirmiúla
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Athscríobh an téacs níos cairdiúla agus níos teo gan é a dhéanamh níos faide.
+Formuliere den Text professionell und formell (Business-Ton).	Athscríobh an téacs i dton gairmiúil, foirmiúil gnó.
+Frei – sprich mich an 🙂	Saor – labhair liom 🙂
+Freundlicher	Níos cairdiúla
+Gelöst	Réitithe
+Gerät	Gléas
+Gerät: 	Gléas: 
+Gespeichert: 	Sábháilte: 
+Gewitter	Stoirm thoirní
+Gewusst	Bhí a fhios agam
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Tabhair ar ais an téacs gan athrú agus cuir 5 haischlib oiriúnacha ar líne nua.
+Gleiten	Sleamhnú
+Glocke	Clog
+Hausarbeit	Aiste
+Haustier	Peata
+Hell	Geal
+Heute gesamt	Iomlán inniu
+Hihi ♥	Hí hí ♥
+Huch?!	Huh?!
+Ich melde mich bis morgen bei Ihnen zurück.	Freagróidh mé faoi amárach ar a dhéanaí.
+Intern	Inmheánach
+JETZT!	ANOIS!
+JUHU!!	HÚRÁ!!
+Ja	Tá
+Jetzt neu starten	Atosaigh anois
+Jetzt: 	Anois: 
+KI-Fehler: 	Earráid IS: 
+KI-Text	Téacs IS
+Karteikarten	Cártaí
+Kein Ausgabegerät	Gan gléas aschuir
+Kein gültiger Inhalt.	Gan ábhar bailí.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Gan spriocdhátaí fós – tapáil chun iad a chur isteach sna socruithe (\"Deadlines\").
+Keine Antwort erhalten	Níor fuarthas freagra
+Keine Audioausgabe verfügbar	Níl aschur fuaime ar fáil
+Keine Kurse erreichbar	Níl rátaí ar fáil
+Keine Sprechernotizen auf dieser Folie.	Níl nótaí ar an sleamhnán seo.
+Keine weiteren Termine heute 🎉	Níl coinne eile inniu 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Cóipeáil rud éigin le Ctrl+C – tagann do théacsanna, naisc agus íomhánna is déanaí anseo. Tapáil = greamaigh, brú fada = pionnáil.
+Kopieren	Cóipeáil
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Ceartaigh an litriú, an ghramadach agus an phoncaíocht. Ná hathraigh aon rud eile.
+Korrigieren	Profáil
+Krypto: 	Crypto: 
+Kunde A	Cliant A
+Kunde B	Cliant B
+Kurse	Rátaí
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Giorraigh an téacs go mór, ag coinneáil na príomhtheachtaireachta agus an toin.
+Kürzen	Giorraigh
+Lade Kurse …	Rátaí á lódáil …
+Lade Wetter …	Aimsir á lódáil …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Cuir méar amháin nó níos mó ar an mbarra agus sleamhnaigh – cosúil le ribín Moog.
+Live tippen	Clóscríobh beo
+Loopback-Fehler 0x	Earráid loopback 0x
+Los geht's!	Ar aghaidh linn!
+Lv 2: Schleife	Leibh. 2: Bogha
+Lv 3: Sonnenbrille	Leibh. 3: Spéaclaí gréine
+Lv 4: Krone	Leibh. 4: Coróin
+MacBook Pro mit T1 (2016/17)	MacBook Pro le T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro le T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Déan post tarraingteach LinkedIn/Instagram de seo le duán sa chéad líne agus emojis oiriúnacha.
+Marketing & Kreativ	Margaíocht agus cruthaitheacht
+Markierung	Roghnúchán
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Cuir an luch os cionn datha → tapáil an sampla = cóipeáil HEX. Nó tarraing méar anseo = sampláil líne den scáileán.
+Max-Level!	Uasleibhéal!
+Maximal	Uasta
+Meetings, Präsentationen, Zeiterfassung, Kurse	Cruinnithe, cur i láthair, rianú ama, rátaí
+Mehr!	Tuilleadh!
+Meta-Desc.	Cur síos meta
+MfG	Beannachtaí
+Mikro an	Micreafón ar siúl
+Mikrofon an	Micreafón ar siúl
+Mikrofon stumm	Micreafón balbhaithe
+Mit Windows starten	Tosaigh le Windows
+Mit freundlichen Grüßen\n	Le dea-mhéin\n\n
+Mitschrift	Nótaí léachta
+Mittag	Meán lae
+Mjam!	Mmm!
+Modus	Mód
+Nebel	Ceo
+Nein	Níl
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Scrollann fógraí nua Windows thart anseo – WhatsApp srl. ó do ghuthán freisin nuair atá \"Phone Link\" ceangailte.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Gan sábháil – tá an comhad socruithe neamhbhailí agus ní scríobhfar thairis. Ceartaigh é agus roghnaigh “Athlódáil na socruithe”.
+Niesel	Ceobhrán
+Nochmal	Arís
+Nochmal?	Arís?
+Notizen	Nótaí
+Nächstes Accessoire: 	An chéad oiriúint eile: 
+Ohne Testmodus	Gan mód tástála
+Ort \"	Suíomh \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	An bhfuil am agat don ghlao gearr an tseachtain seo? Oireann Máirt go Déardaoin dom.
+Pause	Sos
+Pause von 	Sos de 
+Pause vorbei – weiter geht's!	Tá an sos thart – ar aghaidh linn!
+Pausen-Spiele	Cluichí sosa
+Pausiert	Ar sos
+Pomodoro geschafft! 	Pomodoro críochnaithe! 
+Pomodoro zurückgesetzt	Pomodoro athshocraithe
+Profil	Próifíl
+Profil: 	Próifíl: 
+Präsentation	Cur i láthair
+Quelle	Foinse
+Quelle: 	Foinse: 
+Reaktionstest	Tástáil imoibrithe
+Rechteck	Cearnach
+Redezeit: 	Am cainte: 
+Regen	Báisteach
+Rekord 	Curiarracht 
+Ruhe-Ampel	Solas ciúnais
+Runner (Leertaste)	Reathaí (Spás)
+Rückmeldung	Leantach
+SEO-Titel	Teideal SEO
+Scharfe Schrift (halbfett)	Téacs géar (leaththrom)
+Schauer	Ceathanna
+Schließen	Dún
+Schnee	Sneachta
+Schneeschauer	Ceathanna sneachta
+Scrollen	Scrollú
+Secure Boot aus	Secure Boot múchta
+Senden fehlgeschlagen (Fehler 	Theip ar sheoladh (earráid 
+Signatur	Síniú
+Sinus	Síneas
+Skala	Scála
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Seo mar a bhreathnaíonn fógra ar an Touch Bar 👋
+Social Post	Post sóisialta
+Spiegel	Scáthánaigh
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Díghlasáiltear na cluichí le linn sos Pomodoro 🙂 – tosaigh Pomodoro sa mhód Fócas, ansin bíonn siad saor.
+Spielen	Imir
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Cuirfear an teanga i bhfeidhm an chéad uair eile a thosóidh BarX. Atosú anois?
+Standby – Zeit dazwischen nicht gezählt	Fuireachas – ní áirítear an t-am eatarthu
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Tosaigh taispeántas sleamhnán PowerPoint (F5) – taispeántar sleamhnáin, nótaí agus rialuithe anseo. ◀ ▶ oibríonn siad i mbrabhsálaithe agus PDFanna freisin.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Tosaíonn sé go huathoibríoch a luaithe a úsáideann Teams, Zoom srl. do mhicreafón.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Roghchlár Tosaigh, aicearra deisce, tosaíonn le Windows
+Stichpunkte	Pointí urchair
+Studium	Staidéar
+Säge	Fiacail sábha
+Tag	Lá
+Tagesziel erreicht: 	Sprioc an lae bainte amach: 
+Tagesziel: 	Sprioc an lae: 
+Team-Call	Glao foirne
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teileapromptóir: taispeántar nótaí an chainteora anseo le linn an chur i láthair.
+Termin	Coinne
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Cuir coinní isteach faoi \"DayEvents\" (léitear Outlook go huathoibríoch)
+Textbausteine	Bloic téacs
+Timer starten	Tosaigh an t-amadóir
+Timer zurückgesetzt	Amadóir athshocraithe
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Clóscríobh áit ar bith – scaoileann gach eochair spréach díreach os a cionn. Spás = tonn, Enter = roicéad, teagmháil = tinte ealaíne.
+Tippen = Antwort zeigen	Tapáil = taispeáin freagra
+Tippen zum Starten	Tapáil chun tosú
+Touch Bar als Display aktiv	Touch Bar gníomhach mar thaispeántas
+Touch Bar braucht den freien Treiber (mit Testmodus)	Teastaíonn an tiománaí saor in aisce ón Touch Bar (le mód tástála)
+Touch Bar einrichten	Socraigh an Touch Bar
+Touch Bar einrichten …	Socraigh an Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Aimsíodh an Touch Bar, ach níorbh fhéidir é a oscailt (earráid 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar i mód eochracha F (Boot Camp) – oibríonn teagmháil tar éis an tiománaí a shuiteáil
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Ritheann an Touch Bar ar thiománaí caighdeánach Windows (WinUSB)
+Touch Bar verbunden	Touch Bar ceangailte
+Touch aktiv (	Teagmháil gníomhach (
+Touch nicht verfügbar (Fehler 	Níl teagmháil ar fáil (earráid 
+Touch spiegeln (falls links/rechts vertauscht)	Scáthánaigh teagmháil (má tá clé/deas malartaithe)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Níor aimsíodh taispeántas an Touch Bar (DFRDisplayKm)
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Bain socrú an Touch Bar? Tar éis atosaithe, taispeánann an Touch Bar na gnátheochracha F Boot Camp arís.
+Touch-Bar-Helligkeit	Gile an Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Athshuiteáil agus athshannadh tiománaí an Touch Bar?\n(Cabhraíonn sé má fhanann an barra dubh.)
+Touch-Bar-Treiber neu zuweisen …	Athshannadh tiománaí an Touch Bar …
+Touch-Digitizer nicht gefunden	Níor aimsíodh digiteoir teagmhála
+Touch-Fehler: 	Earráid teagmhála: 
+Treiber	Tiománaí
+Treiber entfernen (zurück zu F-Tasten) …	Bain an tiománaí (ar ais chuig eochracha F) …
+Treiber installiert und aktiv!	Tiománaí suiteáilte agus gníomhach!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Tiománaí suiteáilte. Atosaigh anois – ansin beidh an Touch Bar gníomhach (má fhanann sé dubh: atosaigh uair eile).
+Treiber neu zuweisen	Athshannadh an tiománaí
+Treiber neu zuweisen oder neu starten	Athshannadh an tiománaí nó atosaigh
+Treiber nicht gefunden	Níor aimsíodh an tiománaí
+Treiberdatei fehlt im Programm: 	Comhad tiománaí ar iarraidh ón ríomhchlár: 
+Umgestellt. Jetzt neu starten?	Athraithe. Atosú anois?
+Ups!	Úps!
+Verwerfen	Caith uait
+Vielen Dank für Ihre Nachricht! 	Go raibh maith agat as do theachtaireacht! 
+Vielleicht	B'fhéidir
+Vorlesung	Léacht
+Vorschau anzeigen	Taispeáin réamhamharc
+Vorstellung	Réamhrá
+Warte auf Grün …	Fan leis an nglas …
+Weiterbildung	Breisoiliúint
+Wetter	Aimsir
+Wetter nicht erreichbar: 	Níl an aimsir ar fáil: 
+Wiiie!	Íííí!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Fáilte go BarX 👋\nRoghnaigh próifíl – socraíonn sí cé na móid a thaispeántar ar do Touch Bar.\nIs féidir leat í a athrú am ar bith leis an gcnaipe Mód.
+Windows meldet Fehler 0x	Tuairiscíonn Windows earráid 0x
+Windows-Testmodus	Mód tástála Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Níorbh fhéidir mód tástála Windows a chur ar siúl (an bhfuil Secure Boot múchta?).
+Wird beim nächsten Start von BarX übernommen.	I bhfeidhm an chéad uair eile a thosóidh BarX.
+Wofür nutzt du\ndie Touch Bar?	Cad chuige a n-úsáideann tú\nan Touch Bar?
+Zeichen	Carachtair
+Zeichen & Emojis	Carachtair agus emojis
+Zeichen · 	carachtar · 
+Zeichenzähler	Áiritheoir carachtar
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Tá an clog ag rith – tá am an taifeadta sna marcóirí anois
+Zeiterfassung	Rianú ama
+Zeiterfassung gestoppt	Rianú ama stoptha
+Zitat „“	Athfhriotal “”
+Zitieren	Luaigh
+Zu früh! Nochmal tippen	Ró-luath! Tapáil arís
+Zurück an die Arbeit? :(	Ar ais ag obair? :(
+Zwischenablage	Gearrthaisce
+Zwischenablage gerade belegt	Tá an ghearrthaisce gnóthach
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Gearrthaisce, bloic téacs, carachtair, scrollú
+Zählen	Comhair
+\" nicht gefunden – in den Einstellungen (City) ändern	\" gan aimsiú – athraigh sna socruithe é (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nCéadainm Sloinne\nPost | Comhlacht\nFón +353 00 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nTá an comhad roimhe seo gan athrú.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nDe ghnáth bíonn Secure Boot fós ar siúl (Fóntas Slándála Tosaithe → “Gan Slándáil”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nMúch Secure Boot: atosaigh an Mac agus Cmd+R á choinneáil síos → Fóntais → Fóntas Slándála Tosaithe → “Gan Slándáil”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nÚsáideann BarX luachanna réamhshocraithe faoi láthair agus NÍ scríobhfaidh sé thar do chomhad. Ceartaigh é agus roghnaigh “Athlódáil na socruithe”. Cóip:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nLódáladh an cúltaca oibre is déanaí. Tá do chomhad neamhbhailí anseo:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nOscail an comhad socruithe anois?
+\n\nErneut versuchen?	\n\n\n\nTriail eile?
+automatisch · Fokus läuft	uathoibríoch · fócas ar siúl
+automatisch · im Call	uathoibríoch · i nglao
+bcdedit meldet Fehler 	tuairiscíonn bcdedit earráid 
+darf an bleiben	féadann sé fanacht ar siúl
+fertig – BarX zeichnet direkt auf die Leiste	déanta – tarraingíonn BarX go díreach ar an mbarra
+folgt nach der Einrichtung	tar éis an tsocraithe
+glücklich	sásta
+in Ordnung	OK
+kein Call	gan ghlao
+keine Touch Bar	gan Touch Bar
+leicht bewölkt	scamallach go páirteach
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	caithfear é a mhúchadh san Fhóntas Slándála Tosaithe (féach thíos)
+nicht ermittelbar – wird nach dem Neustart geprüft	ní féidir a chinneadh – seiceáiltear é tar éis atosaithe
+noch 	fágtha 
+nur nötig, falls die Ausweichlösung greift	ag teastáil ach amháin má úsáidtear an réiteach cúltaca
+pnputil meldet Fehler 	tuairiscíonn pnputil earráid 
+wird eingeschaltet (nötig für den freien Treiber)	cuirfear ar siúl é (ag teastáil don tiománaí saor in aisce)
+wird nach 	cóipeálfar é go 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	ní chuirtear ar siúl é ach mura n-oibríonn sé gan mód tástála
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	gan mód tástála ar dtús – mód tástála mar chúltaca amháin
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} focal inniu
+Übersetze den Text ins Deutsche.	Aistrigh an téacs go Gearmáinis.
+Übersetze den Text ins Englische.	Aistrigh an téacs go Béarla.
+überzogen 	thar am le 
+← wischen zum Scrollen →	← svaidhpeáil chun scrollú →
+→ Deutsch	→ Gearmáinis
+→ Englisch	→ Béarla
+● Vorlesung starten	● Tosaigh léacht
+⚠ Einstellungen nicht gespeichert	⚠ Socruithe gan sábháil
+✅ Erledigt	✅ Déanta
+✨ Eingefügt	✨ Greamaithe
+✨ Fertig – „Einfügen“ tippen	✨ Déanta – tapáil “Greamaigh”
+❓ Nachfragen	❓ Le fiafraí
+❗ Prüfungsrelevant	❗ Tábhachtach don scrúdú
+⭐ Wichtig	⭐ Tábhachtach
+🎺 Tusch	🎺 Fanfár
+👏 Applaus	👏 Bualadh bos
+📌 Merken	📌 Le cuimhneamh
+🔁 Wiederholen	🔁 Le hathbhreithniú
+🔔 Richtig	🔔 Ceart
+🕒 Zeit	🕒 Am
+🥁 Trommelwirbel	🥁 Rolladh drumaí
+KI-Schlüssel (API-Key) eingeben …	Cuir isteach eochair IS (eochair API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Cuir isteach d'eochair API Anthropic. Sábháiltear í criptithe do do chuntas Windows (DPAPI).
+Speichern	Sábháil
+Abbrechen	Cealaigh
+Schlüssel entfernen	Bain an eochair
+API-Schlüssel gespeichert (verschlüsselt)	Eochair API sábháilte (criptithe)
+API-Schlüssel entfernt	Eochair API bainte
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Níorbh fhéidir an eochair API a dhíchriptiú – cuir isteach arís í.
+Sprache	Teanga

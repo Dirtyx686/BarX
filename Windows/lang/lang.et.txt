@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profiil: 
+  · bis 	  · kuni 
+ (automatisch)	 (automaatne)
+ Finger)	 sõrme)
+ Karten	 kaarti
+ Marker gesetzt	 märge lisatud
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min paus – mängiks?
+ Punkte gefangen!	 punkti püütud!
+ Punkte – Leertaste/Tippen für Neustart	 punkti – tühik/puuduta uuesti alustamiseks
+ Std	 h
+ Tage 	 päeva 
+ Uhr	
+ Wörter	 sõna
+ Wörter! 🎉	 sõna! 🎉
+ beim Zuweisen (Touch Bar 	 määramisel (Touch Bar 
+ frei	 vaba
+ gefangen – tippen für neue Runde	 püütud – puuduta uue vooru jaoks
+ gemerkt	 salvestatud
+ kopiert	 kopeeritud
+ läuft	 käib
+ min erkannt – nicht gezählt	 min tuvastatud – ei arvestata
+ pausiert	 peatatud
+ zurückgesetzt	 lähtestatud
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP sõnade, Pomodorode ja silitamise eest
+ · tippen zum Wechseln	 · puuduta vahetamiseks
+ – Blitz! ⚡	 – välk! ⚡
+(Autor et al., Jahr)	(Autor jt, aasta)
+(Autor, Jahr)	(Autor, aasta)
+(Autor, Jahr, S. )	(Autor, aasta, lk )
+(ebd., S. )	(samas, lk )
+(vgl. Autor, Jahr, S. )	(vt Autor, aasta, lk )
+Abgaben	Tähtajad
+Abstimmung	Hääletus
+Abstimmung zurückgesetzt	Hääletus lähtestatud
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Administraatori päring keelduti – ilma administraatoriõigusteta ei saa draiverit installida.
+Aktualisiere …	Värskendamine …
+Alle Modi freigeschaltet	Kõik režiimid avatud
+Alles	Kõik
+Alles einrichten	Seadista kõik
+Als Nächstes: 	Järgmisena: 
+Ampel: automatisch	Foor: automaatne
+Angeheftet	Kinnitatud
+Audio nicht verfügbar	Heli pole saadaval
+Automatisch: Meeting	Automaatne: Koosolek
+Automatisch: Präsentation	Automaatne: Esitlus
+Autsch! 	Ai! 
+Balken	Tulbad
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX tuvastab sinu seadme ja seadistab ainult vajaliku (draiver kaasas).\nKinnitad administraatori päringu kõige rohkem ühe korra.
+BarX installieren	Installi BarX
+BarX installiert	BarX installitud
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX on installitud. Ilma Touch Barita näitab eelvaate aken riba ekraanil.
+BarX läuft	BarX töötab
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX juba töötab (ikoon tegumiriba paremas alanurgas).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX töötab eelvaaterežiimis – draiverit ega testrežiimi pole vaja
+BarX – Einstellungen	BarX – Seaded
+BarX – Touch Bar einrichten	BarX – Touch Bari seadistamine
+BarX – Touch Bar für Windows	BarX – Touch Bar Windowsile
+BarX – Touch-Bar-Vorschau	BarX – Touch Bari eelvaade
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Milleks sa Touch Bari kasutad?
+BarX – nicht gespeichert	BarX – salvestamata
+Baustein gelöscht	Tekstiplokk kustutatud
+Beat-Feuerwerk	Ilutulestik rütmis
+Beenden	Välju
+Benachrichtigungen	Teavitused
+Bild	Pilt
+Bilder kann man nicht anheften	Pilte ei saa kinnitada
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Sisesta seadetes API-võti (AnthropicKey)
+Bitte nicht stören	Mitte segada
+Bitte nur kurz	Ainult kui see on kiire
+Claude schreibt: 	Claude kirjutab: 
+Countdown neu berechnet	Loendur ümber arvutatud
+Danke	Aitäh
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Draiveripakett on Windowsis endiselt registreeritud (pnputil /enum-drivers).
+Dein Redeanteil	Sinu kõneosa
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Draiverit ei õnnestunud Touch Barile määrata.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Draiverit ei õnnestunud Windowsi lisada.
+Die Datei ist leer.	Fail on tühi.
+Die Einstellungsdatei ist fehlerhaft:\n	Seadete fail on vigane:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) ei reageeri ilma testrežiimita.\n\nKas lülituda varulahendusele draiveri + testrežiimiga? (Seejärel taaskäivita.)
+Die Treiberdateien konnten nicht entpackt werden.	Draiverifaile ei õnnestunud lahti pakkida.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Oled 3 minutit järjest rääkinud – äkki küsid grupilt midagi?
+Du redest – bist aber stumm!	Sa räägid – aga mikrofon on vaigistatud!
+Einfügen	Kleebi
+Einfügen (anderes Fenster!)	Kleebi (teine aken!)
+Einrichtung fehlgeschlagen.	Seadistamine ebaõnnestus.
+Einstellungen bearbeiten …	Muuda seadeid …
+Einstellungen geladen	Seaded laaditud
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Seadeid ei õnnestunud salvestada (fail lukus?): 
+Einstellungen konnten nicht gespeichert werden: 	Seadeid ei õnnestunud salvestada: 
+Einstellungen neu laden	Laadi seaded uuesti
+Emojis, Zeichenzähler, Farbpipette, Social	Emojid, märgiloendur, värvivalija, sotsiaalmeedia
+Ende: 	Lõpp: 
+Entfernen fehlgeschlagen.	Eemaldamine ebaõnnestus.
+Entfernt. Jetzt neu starten?	Eemaldatud. Kas taaskäivitada kohe?
+Erledigt – die Touch Bar ist aktiv.	Valmis – Touch Bar on aktiivne.
+Erledigt. Jetzt neu starten?	Valmis. Kas taaskäivitada kohe?
+Erneut versuchen	Proovi uuesti
+Erst Text markieren	Vali esmalt tekst
+Erst Text markieren, dann + tippen	Vali esmalt tekst ja puuduta siis +
+Erst Text markieren, dann Aktion tippen	Vali esmalt tekst ja puuduta siis toimingut
+F-Tasten (esc tippen = zurück)	F-klahvid (puuduta esc = tagasi)
+F-Tasten aus	F-klahvid väljas
+Fang den Punkt	Püüa täpp
+Farbpipette	Värvivalija
+Farbsättigung ×	Küllastus ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Võta tekst kokku lühikese täpploendina (read algavad •).
+Fehler	Viga
+Fehler: 	Viga: 
+Feuerwerk	Ilutulestik
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Ilutulestik, lemmikloom, süntesaator, Ambilight, muusika
+Fn halten	Hoia Fn all
+Fokus	Keskendumine
+Fokus starten	Alusta keskendumist
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Keskendumine, loengumärkmed, kaardid, tähtajad, viited
+Folie {0} / {1}	Slaid {0} / {1}
+Folie – / –	Slaid – / –
+Formeller	Ametlikum
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Kirjuta tekst sõbralikumaks ja soojemaks, ilma seda pikendamata.
+Formuliere den Text professionell und formell (Business-Ton).	Kirjuta tekst professionaalses ja ametlikus ärilises toonis.
+Frei – sprich mich an 🙂	Vaba – räägi minuga 🙂
+Freundlicher	Sõbralikum
+Gelöst	Lahendatud
+Gerät	Seade
+Gerät: 	Seade: 
+Gespeichert: 	Salvestatud: 
+Gewitter	Äike
+Gewusst	Teadsin
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Tagasta tekst muutmata ja lisa uuele reale 5 sobivat teemaviidet.
+Gleiten	Libisemine
+Glocke	Kell
+Hausarbeit	Kodutöö
+Haustier	Lemmikloom
+Hell	Hele
+Heute gesamt	Täna kokku
+Hihi ♥	Hihi ♥
+Huch?!	Ah?!
+Ich melde mich bis morgen bei Ihnen zurück.	Annan hiljemalt homme teada.
+Intern	Sisemine
+JETZT!	KOHE!
+JUHU!!	JEE!!
+Ja	Jah
+Jetzt neu starten	Taaskäivita kohe
+Jetzt: 	Praegu: 
+KI-Fehler: 	AI viga: 
+KI-Text	AI-tekst
+Karteikarten	Kaardid
+Kein Ausgabegerät	Väljundseade puudub
+Kein gültiger Inhalt.	Kehtiv sisu puudub.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Tähtaegu pole – puuduta, et lisada need seadetes (\"Deadlines\").
+Keine Antwort erhalten	Vastust ei saadud
+Keine Audioausgabe verfügbar	Heliväljund pole saadaval
+Keine Kurse erreichbar	Kursid pole saadaval
+Keine Sprechernotizen auf dieser Folie.	Selle slaidi juures pole märkmeid.
+Keine weiteren Termine heute 🎉	Täna rohkem kohtumisi pole 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopeeri midagi Ctrl+C abil – sinu viimased tekstid, lingid ja pildid jõuavad siia. Puuduta = kleebi, pikk vajutus = kinnita.
+Kopieren	Kopeeri
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Paranda õigekiri, grammatika ja kirjavahemärgid. Muud ära muuda.
+Korrigieren	Korrigeeri
+Krypto: 	Krüpto: 
+Kunde A	Klient A
+Kunde B	Klient B
+Kurse	Kursid
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Lühenda teksti tunduvalt, säilitades põhisõnumi ja tooni.
+Kürzen	Lühenda
+Lade Kurse …	Kursside laadimine …
+Lade Wetter …	Ilma laadimine …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Pane üks või mitu sõrme ribale ja libista – nagu Moogi ribbon.
+Live tippen	Reaalajas kirjutamine
+Loopback-Fehler 0x	Loopbacki viga 0x
+Los geht's!	Lähme!
+Lv 2: Schleife	Tase 2: Lips
+Lv 3: Sonnenbrille	Tase 3: Päikeseprillid
+Lv 4: Krone	Tase 4: Kroon
+MacBook Pro mit T1 (2016/17)	MacBook Pro T1-ga (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro T2-ga (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Tee sellest kaasahaarav LinkedIni/Instagrami postitus, mille esimesel real on konks ja sobivad emojid.
+Marketing & Kreativ	Turundus ja loovus
+Markierung	Valik
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Liigu hiirega värvile → puuduta näidist = kopeeri HEX. Või libista siin sõrme = võta ekraanirealt proov.
+Max-Level!	Maksimaalne tase!
+Maximal	Maksimaalne
+Meetings, Präsentationen, Zeiterfassung, Kurse	Koosolekud, esitlused, ajaarvestus, kursid
+Mehr!	Veel!
+Meta-Desc.	Metakirjeldus
+MfG	Tervitades
+Mikro an	Mikrofon sees
+Mikrofon an	Mikrofon sees
+Mikrofon stumm	Mikrofon vaigistatud
+Mit Windows starten	Käivita koos Windowsiga
+Mit freundlichen Grüßen\n	Lugupidamisega\n\n
+Mitschrift	Loengumärkmed
+Mittag	Keskpäev
+Mjam!	Nämm!
+Modus	Režiim
+Nebel	Udu
+Nein	Ei
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Uued Windowsi teavitused jooksevad siit läbi – ka WhatsApp jm telefonist, kui \"Phone Link\" on ühendatud.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Salvestamata – seadete fail on vigane ja seda üle ei kirjutata. Paranda see ja vali „Laadi seaded uuesti”.
+Niesel	Uduvihm
+Nochmal	Uuesti
+Nochmal?	Uuesti?
+Notizen	Märkmed
+Nächstes Accessoire: 	Järgmine aksessuaar: 
+Ohne Testmodus	Ilma testrežiimita
+Ort \"	Asukoht \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Kas sul on sel nädalal aega lühikeseks kõneks? Mulle sobib teisipäevast neljapäevani.
+Pause	Paus
+Pause von 	Paus 
+Pause vorbei – weiter geht's!	Paus läbi – jätkame!
+Pausen-Spiele	Pausimängud
+Pausiert	Peatatud
+Pomodoro geschafft! 	Pomodoro valmis! 
+Pomodoro zurückgesetzt	Pomodoro lähtestatud
+Profil	Profiil
+Profil: 	Profiil: 
+Präsentation	Esitlus
+Quelle	Allikas
+Quelle: 	Allikas: 
+Reaktionstest	Reaktsioonitest
+Rechteck	Ruut
+Redezeit: 	Kõneaeg: 
+Regen	Vihm
+Rekord 	Rekord 
+Ruhe-Ampel	Vaikusetuli
+Runner (Leertaste)	Jooksja (tühik)
+Rückmeldung	Järelkontakt
+SEO-Titel	SEO pealkiri
+Scharfe Schrift (halbfett)	Terav tekst (poolpaks)
+Schauer	Hoovihmad
+Schließen	Sulge
+Schnee	Lumi
+Schneeschauer	Lumehood
+Scrollen	Kerimine
+Secure Boot aus	Secure Boot väljas
+Senden fehlgeschlagen (Fehler 	Saatmine ebaõnnestus (viga 
+Signatur	Allkiri
+Sinus	Siinus
+Skala	Helirida
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Nii näeb teavitus Touch Baril välja 👋
+Social Post	Postitus
+Spiegel	Peegelda
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Mängud avanevad Pomodoro pausi ajal 🙂 – alusta Keskendumise režiimis Pomodorot, siis on need vabad.
+Spielen	Mängi
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Keel rakendub BarXi järgmisel käivitamisel. Kas taaskäivitada kohe?
+Standby – Zeit dazwischen nicht gezählt	Ooterežiim – vahepealset aega ei arvestata
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Käivita PowerPointi slaidiesitlus (F5) – slaidid, märkmed ja juhtnupud ilmuvad siia. ◀ ▶ töötavad ka brauserites ja PDF-ides.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Käivitub automaatselt kohe, kui Teams, Zoom jt kasutavad mikrofoni.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Start-menüü, töölaua otsetee, käivitub koos Windowsiga
+Stichpunkte	Täpploend
+Studium	Õpingud
+Säge	Saehammas
+Tag	Päev
+Tagesziel erreicht: 	Päeva eesmärk saavutatud: 
+Tagesziel: 	Päeva eesmärk: 
+Team-Call	Meeskonnakõne
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: esineja märkmed ilmuvad siia esitluse ajal.
+Termin	Kohtumine
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Lisa kohtumised jaotisse \"DayEvents\" (Outlooki loetakse automaatselt)
+Textbausteine	Tekstiplokid
+Timer starten	Käivita taimer
+Timer zurückgesetzt	Taimer lähtestatud
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Kirjuta kus tahes – iga klahv lennutab sädeme otse enda kohale. Tühik = laine, Enter = rakett, puudutus = ilutulestik.
+Tippen = Antwort zeigen	Puuduta = näita vastust
+Tippen zum Starten	Puuduta alustamiseks
+Touch Bar als Display aktiv	Touch Bar aktiivne ekraanina
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar vajab tasuta draiverit (testrežiimiga)
+Touch Bar einrichten	Touch Bari seadistamine
+Touch Bar einrichten …	Seadista Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar leiti, kuid avamine ebaõnnestus (viga 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar F-klahvide režiimis (Boot Camp) – puude töötab pärast draiveri installimist
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar töötab Windowsi standarddraiveriga (WinUSB)
+Touch Bar verbunden	Touch Bar ühendatud
+Touch aktiv (	Puude aktiivne (
+Touch nicht verfügbar (Fehler 	Puude pole saadaval (viga 
+Touch spiegeln (falls links/rechts vertauscht)	Peegelda puudet (kui vasak/parem on vahetuses)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Bari ekraani (DFRDisplayKm) ei leitud
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Kas eemaldada Touch Bari seadistus? Pärast taaskäivitust näitab Touch Bar jälle tavalisi Boot Campi F-klahve.
+Touch-Bar-Helligkeit	Touch Bari heledus
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Kas installida Touch Bari draiver uuesti ja määrata see uuesti?\n(Aitab, kui riba jääb mustaks.)
+Touch-Bar-Treiber neu zuweisen …	Määra Touch Bari draiver uuesti …
+Touch-Digitizer nicht gefunden	Puutedigitaatorit ei leitud
+Touch-Fehler: 	Puute viga: 
+Treiber	Draiver
+Treiber entfernen (zurück zu F-Tasten) …	Eemalda draiver (tagasi F-klahvidele) …
+Treiber installiert und aktiv!	Draiver installitud ja aktiivne!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Draiver installitud. Taaskäivita kohe – seejärel on Touch Bar aktiivne (kui see jääb mustaks: taaskäivita teist korda).
+Treiber neu zuweisen	Määra draiver uuesti
+Treiber neu zuweisen oder neu starten	Määra draiver uuesti või taaskäivita
+Treiber nicht gefunden	Draiverit ei leitud
+Treiberdatei fehlt im Programm: 	Programmist puudub draiverifail: 
+Umgestellt. Jetzt neu starten?	Vahetatud. Kas taaskäivitada kohe?
+Ups!	Oih!
+Verwerfen	Loobu
+Vielen Dank für Ihre Nachricht! 	Aitäh sõnumi eest! 
+Vielleicht	Võib-olla
+Vorlesung	Loeng
+Vorschau anzeigen	Näita eelvaadet
+Vorstellung	Sissejuhatus
+Warte auf Grün …	Oota rohelist …
+Weiterbildung	Täiendkoolitus
+Wetter	Ilm
+Wetter nicht erreichbar: 	Ilm pole saadaval: 
+Wiiie!	Vuhh!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Tere tulemast BarXi 👋\nVali profiil – see määrab, millised režiimid Touch Baril ilmuvad.\nSaad seda igal ajal muuta nupuga Režiim.
+Windows meldet Fehler 0x	Windows teatab veast 0x
+Windows-Testmodus	Windowsi testrežiim
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Windowsi testrežiimi ei õnnestunud sisse lülitada (kas Secure Boot on väljas?).
+Wird beim nächsten Start von BarX übernommen.	Rakendub BarXi järgmisel käivitamisel.
+Wofür nutzt du\ndie Touch Bar?	Milleks sa kasutad\nTouch Bari?
+Zeichen	Märgid
+Zeichen & Emojis	Märgid ja emojid
+Zeichen · 	märki · 
+Zeichenzähler	Märgiloendur
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Kell käib – märked sisaldavad nüüd salvestusaega
+Zeiterfassung	Ajaarvestus
+Zeiterfassung gestoppt	Ajaarvestus peatatud
+Zitat „“	Tsitaat „”
+Zitieren	Viita
+Zu früh! Nochmal tippen	Liiga vara! Puuduta uuesti
+Zurück an die Arbeit? :(	Tagasi tööle? :(
+Zwischenablage	Lõikelaud
+Zwischenablage gerade belegt	Lõikelaud on hõivatud
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Lõikelaud, tekstiplokid, märgid, kerimine
+Zählen	Loenda
+\" nicht gefunden – in den Einstellungen (City) ändern	\" ei leitud – muuda seadetes (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nEesnimi Perekonnanimi\nAmet | Ettevõte\nTel +372 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nEelmine fail on muutmata.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nEnamasti on Secure Boot veel sees (Käivitusturbe utiliit → „Turve puudub”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nLülita Secure Boot välja: taaskäivita Mac, hoides all Cmd+R → Utiliidid → Käivitusturbe utiliit → „Turve puudub”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX kasutab praegu vaikeväärtusi ega kirjuta sinu faili ÜLE. Paranda see ja vali „Laadi seaded uuesti”. Koopia:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nLaaditi viimane töötav varukoopia. Sinu vigane fail on siin:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nKas avada seadete fail kohe?
+\n\nErneut versuchen?	\n\n\n\nKas proovida uuesti?
+automatisch · Fokus läuft	automaatne · keskendumine käib
+automatisch · im Call	automaatne · kõnes
+bcdedit meldet Fehler 	bcdedit teatab veast 
+darf an bleiben	võib jääda sisse
+fertig – BarX zeichnet direkt auf die Leiste	valmis – BarX joonistab otse ribale
+folgt nach der Einrichtung	järgneb pärast seadistamist
+glücklich	rõõmus
+in Ordnung	OK
+kein Call	kõnet pole
+keine Touch Bar	Touch Bari pole
+leicht bewölkt	vahelduv pilvisus
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	peab olema Käivitusturbe utiliidis välja lülitatud (vt allpool)
+nicht ermittelbar – wird nach dem Neustart geprüft	ei saa määrata – kontrollitakse pärast taaskäivitust
+noch 	jäänud 
+nur nötig, falls die Ausweichlösung greift	vajalik ainult varulahenduse korral
+pnputil meldet Fehler 	pnputil teatab veast 
+wird eingeschaltet (nötig für den freien Treiber)	lülitatakse sisse (vajalik tasuta draiveri jaoks)
+wird nach 	kopeeritakse asukohta 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	lülitatakse sisse ainult siis, kui ilma testrežiimita ei tööta
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	esmalt ilma testrežiimita – testrežiim ainult varuks
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} sõna täna
+Übersetze den Text ins Deutsche.	Tõlgi tekst saksa keelde.
+Übersetze den Text ins Englische.	Tõlgi tekst inglise keelde.
+überzogen 	üle 
+← wischen zum Scrollen →	← libista kerimiseks →
+→ Deutsch	→ saksa
+→ Englisch	→ inglise
+● Vorlesung starten	● Alusta loengut
+⚠ Einstellungen nicht gespeichert	⚠ Seaded salvestamata
+✅ Erledigt	✅ Valmis
+✨ Eingefügt	✨ Kleebitud
+✨ Fertig – „Einfügen“ tippen	✨ Valmis – puuduta „Kleebi”
+❓ Nachfragen	❓ Küsida
+❗ Prüfungsrelevant	❗ Eksamiks oluline
+⭐ Wichtig	⭐ Oluline
+🎺 Tusch	🎺 Fanfaar
+👏 Applaus	👏 Aplaus
+📌 Merken	📌 Meelde jätta
+🔁 Wiederholen	🔁 Korrata
+🔔 Richtig	🔔 Õige
+🕒 Zeit	🕒 Aeg
+🥁 Trommelwirbel	🥁 Trummipõrin
+KI-Schlüssel (API-Key) eingeben …	Sisesta AI-võti (API-võti) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Sisesta oma Anthropicu API-võti. See salvestatakse krüptituna sinu Windowsi kontole (DPAPI).
+Speichern	Salvesta
+Abbrechen	Tühista
+Schlüssel entfernen	Eemalda võti
+API-Schlüssel gespeichert (verschlüsselt)	API-võti salvestatud (krüptitud)
+API-Schlüssel entfernt	API-võti eemaldatud
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API-võtit ei õnnestunud dekrüptida – sisesta see uuesti.
+Sprache	Keel

@@ -1,0 +1,386 @@
+0|·   Record
+1|·  Profiel:
+2|· tot
+3|(automatisch)
+4|vingers)
+5|kaarten
+6|markering gezet
+7|min
+8|min pauze – zin in een spelletje?
+9|punten gevangen!
+10|punten – spatie/tik om opnieuw te beginnen
+11|u
+12|dagen
+13|
+14|woorden
+15|woorden! 🎉
+16|bij het toewijzen (Touch Bar
+17|vrij
+18|gevangen – tik voor een nieuwe ronde
+19|opgeslagen
+20|gekopieerd
+21|loopt
+22|min gedetecteerd – niet geteld
+23|gepauzeerd
+24|gereset
+25|· XP voor woorden, Pomodoro's en aaien
+26|· tik om te wisselen
+27|– bliksem! ⚡
+28|(Auteur et al., jaar)
+29|(Auteur, jaar)
+30|(Auteur, jaar, p. )
+31|(ibid., p. )
+32|(vgl. Auteur, jaar, p. )
+33|Deadlines
+34|Peiling
+35|Peiling gereset
+36|Beheerdersvraag geweigerd – zonder beheerdersrechten kan het stuurprogramma niet worden geïnstalleerd.
+37|Bijwerken …
+38|Alle modi ontgrendeld
+39|Alles
+40|Alles instellen
+41|Hierna:
+42|Stoplicht: automatisch
+43|Vastgezet
+44|Audio niet beschikbaar
+45|Automatisch: Vergadering
+46|Automatisch: Presentatie
+47|Au!
+48|Balken
+49|BarX herkent je apparaat en installeert alleen wat nodig is (stuurprogramma inbegrepen).\nJe bevestigt de beheerdersvraag hooguit één keer.
+50|BarX installeren
+51|BarX geïnstalleerd
+52|BarX is geïnstalleerd. Zonder Touch Bar toont het voorbeeldvenster de balk op het scherm.
+53|BarX is actief
+54|BarX draait al (pictogram rechtsonder in de taakbalk).
+55|BarX draait in voorbeeldmodus – geen stuurprogramma of testmodus nodig
+56|BarX – Instellingen
+57|BarX – Touch Bar instellen
+58|BarX – Touch Bar voor Windows
+59|BarX – Touch Bar-voorbeeld
+60|BarX – Waarvoor gebruik je je Touch Bar?
+61|BarX – niet opgeslagen
+62|Tekstblok verwijderd
+63|Vuurwerk op de beat
+64|Afsluiten
+65|Meldingen
+66|Afbeelding
+67|Afbeeldingen kunnen niet worden vastgezet
+68|Voer een API-sleutel in bij de instellingen (AnthropicKey)
+69|Niet storen
+70|Alleen als het kort is
+71|Claude schrijft:
+72|Aftelling opnieuw berekend
+73|Bedankt
+74|Het stuurprogrammapakket is nog geregistreerd in Windows (pnputil /enum-drivers).
+75|Jouw spreekaandeel
+76|Het stuurprogramma kon niet aan de Touch Bar worden toegewezen.
+77|Het stuurprogramma kon niet aan Windows worden toegevoegd.
+78|Het bestand is leeg.
+79|Het instellingenbestand is ongeldig:\n
+80|De Touch Bar (T1) reageert niet zonder testmodus.\n\nOverschakelen op de terugvaloptie met stuurprogramma + testmodus? (Daarna opnieuw opstarten.)
+81|De stuurprogrammabestanden konden niet worden uitgepakt.
+82|Je praat al 3 minuten aan één stuk – tijd om de groep iets te vragen?
+83|Je praat – maar je microfoon staat uit!
+84|Plakken
+85|Plakken (ander venster!)
+86|Instellen mislukt.
+87|Instellingen bewerken …
+88|Instellingen geladen
+89|Instellingen konden niet worden opgeslagen (bestand vergrendeld?):
+90|Instellingen konden niet worden opgeslagen:
+91|Instellingen opnieuw laden
+92|Emoji's, tekenteller, kleurkiezer, social
+93|Einde:
+94|Verwijderen mislukt.
+95|Verwijderd. Nu opnieuw opstarten?
+96|Klaar – de Touch Bar is actief.
+97|Klaar. Nu opnieuw opstarten?
+98|Opnieuw proberen
+99|Selecteer eerst tekst
+100|Selecteer eerst tekst en tik dan op +
+101|Selecteer eerst tekst en tik dan op een actie
+102|F-toetsen (esc tikken = terug)
+103|F-toetsen uit
+104|Vang de stip
+105|Kleurkiezer
+106|Verzadiging ×
+107|Vat de tekst samen als korte opsommingslijst (regels die met • beginnen).
+108|Fout
+109|Fout:
+110|Vuurwerk
+111|Vuurwerk, huisdier, synth, Ambilight, muziek
+112|Fn ingedrukt houden
+113|Focus
+114|Focus starten
+115|Focus, collegenotities, flashcards, deadlines, citaten
+116|Dia {0} / {1}
+117|Dia – / –
+118|Formeler
+119|Herschrijf de tekst vriendelijker en warmer zonder hem langer te maken.
+120|Herschrijf de tekst in een professionele, formele zakelijke toon.
+121|Vrij – spreek me aan 🙂
+122|Vriendelijker
+123|Opgelost
+124|Apparaat
+125|Apparaat:
+126|Opgeslagen:
+127|Onweer
+128|Wist ik
+129|Geef de tekst ongewijzigd terug en voeg op een nieuwe regel 5 passende hashtags toe.
+130|Glijden
+131|Bel
+132|Werkstuk
+133|Huisdier
+134|Helder
+135|Totaal vandaag
+136|Hihi ♥
+137|Hè?!
+138|Ik kom er morgen bij je op terug.
+139|Intern
+140|NU!
+141|JIPPIE!!
+142|Ja
+143|Nu opnieuw opstarten
+144|Nu:
+145|AI-fout:
+146|AI-tekst
+147|Flashcards
+148|Geen uitvoerapparaat
+149|Geen geldige inhoud.
+150|Nog geen deadlines – tik om ze in te voeren bij de instellingen (\"Deadlines\").
+151|Geen antwoord ontvangen
+152|Geen audio-uitvoer beschikbaar
+153|Koersen niet beschikbaar
+154|Geen notities bij deze dia.
+155|Vandaag geen afspraken meer 🎉
+156|Kopieer iets met Ctrl+C – je laatste teksten, links en afbeeldingen komen hier. Tikken = plakken, lang drukken = vastzetten.
+157|Kopiëren
+158|Corrigeer spelling, grammatica en interpunctie. Verander verder niets.
+159|Corrigeren
+160|Crypto:
+161|Klant A
+162|Klant B
+163|Koersen
+164|Kort de tekst flink in en behoud de kernboodschap en de toon.
+165|Inkorten
+166|Koersen laden …
+167|Weer laden …
+168|Leg een of meer vingers op de balk en glijd – als een Moog-ribbon.
+169|Live typen
+170|Loopback-fout 0x
+171|Daar gaan we!
+172|Lv 2: Strik
+173|Lv 3: Zonnebril
+174|Lv 4: Kroon
+175|MacBook Pro met T1 (2016/17)
+176|MacBook Pro met T2 (2018–2020)
+177|Maak hier een pakkende LinkedIn/Instagram-post van met een haakje in de eerste regel en passende emoji's.
+178|Marketing & creatief
+179|Selectie
+180|Beweeg over een kleur → tik op het staal = HEX kopiëren. Of sleep hier een vinger = schermregel bemonsteren.
+181|Max. niveau!
+182|Maximaal
+183|Vergaderingen, presentaties, tijdregistratie, koersen
+184|Meer!
+185|Meta-omschr.
+186|Groeten
+187|Microfoon aan
+188|Microfoon aan
+189|Microfoon gedempt
+190|Starten met Windows
+191|Met vriendelijke groet\n
+192|Collegenotities
+193|Middag
+194|Mmm!
+195|Modus
+196|Mist
+197|Nee
+198|Nieuwe Windows-meldingen lopen hier voorbij – ook WhatsApp & co. van je telefoon als \"Phone Link\" is verbonden.
+199|Niet opgeslagen – het instellingenbestand is ongeldig en wordt niet overschreven. Corrigeer het en kies „Instellingen opnieuw laden”.
+200|Motregen
+201|Nog eens
+202|Nog eens?
+203|Notities
+204|Volgend accessoire:
+205|Zonder testmodus
+206|Locatie \"
+207|Heb je deze week tijd voor een kort gesprek? Ik kan dinsdag t/m donderdag.
+208|Pauze
+209|Pauze van
+210|Pauze voorbij – verder gaat het!
+211|Pauzespellen
+212|Gepauzeerd
+213|Pomodoro voltooid!
+214|Pomodoro gereset
+215|Profiel
+216|Profiel:
+217|Presentatie
+218|Bron
+219|Bron:
+220|Reactietest
+221|Blok
+222|Spreektijd:
+223|Regen
+224|Record
+225|Stiltelicht
+226|Renner (spatie)
+227|Opvolging
+228|SEO-titel
+229|Scherpe tekst (halfvet)
+230|Buien
+231|Sluiten
+232|Sneeuw
+233|Sneeuwbuien
+234|Scrollen
+235|Secure Boot uit
+236|Verzenden mislukt (fout
+237|Handtekening
+238|Sinus
+239|Toonladder
+240|Zo ziet een melding eruit op de Touch Bar 👋
+241|Social post
+242|Spiegelen
+243|Spelletjes worden vrijgegeven in de Pomodoro-pauze 🙂 – start een Pomodoro in de Focus-modus, daarna zijn ze vrij.
+244|Spelen
+245|De taal wordt bij de volgende start van BarX toegepast. Nu opnieuw opstarten?
+246|Stand-by – tijd daartussen niet geteld
+247|Start een PowerPoint-diavoorstelling (F5) – dia's, notities en bediening verschijnen hier. ◀ ▶ werken ook in browsers en pdf's.
+248|Start automatisch zodra Teams, Zoom & co. je microfoon gebruiken.
+249|Startmenu, snelkoppeling op het bureaublad, start met Windows
+250|Opsomming
+251|Studie
+252|Zaagtand
+253|Dag
+254|Dagdoel bereikt:
+255|Dagdoel:
+256|Teamgesprek
+257|Teleprompter: je sprekersnotities verschijnen hier tijdens de presentatie.
+258|Afspraak
+259|Voer afspraken in onder \"DayEvents\" (Outlook wordt automatisch gelezen)
+260|Tekstblokken
+261|Timer starten
+262|Timer gereset
+263|Typ waar je wilt – elke toets laat er precies boven een vonk ontstaan. Spatie = golf, Enter = raket, aanraken = vuurwerk.
+264|Tikken = antwoord tonen
+265|Tik om te starten
+266|Touch Bar actief als scherm
+267|De Touch Bar heeft het gratis stuurprogramma nodig (met testmodus)
+268|Touch Bar instellen
+269|Touch Bar instellen …
+270|Touch Bar gevonden, maar openen mislukt (fout
+271|Touch Bar in F-toetsmodus (Boot Camp) – aanraken werkt na installatie van het stuurprogramma
+272|De Touch Bar werkt via het standaardstuurprogramma van Windows (WinUSB)
+273|Touch Bar verbonden
+274|Aanraken actief (
+275|Aanraken niet beschikbaar (fout
+276|Aanraken spiegelen (als links/rechts verwisseld zijn)
+277|Touch Bar-scherm (DFRDisplayKm) niet gevonden
+278|Touch Bar-instelling verwijderen? Na opnieuw opstarten toont de Touch Bar weer de normale Boot Camp-F-toetsen.
+279|Helderheid Touch Bar
+280|Touch Bar-stuurprogramma opnieuw installeren en toewijzen?\n(Helpt als de balk zwart blijft.)
+281|Touch Bar-stuurprogramma opnieuw toewijzen …
+282|Aanraakdigitizer niet gevonden
+283|Aanraakfout:
+284|Stuurprogramma
+285|Stuurprogramma verwijderen (terug naar F-toetsen) …
+286|Stuurprogramma geïnstalleerd en actief!
+287|Stuurprogramma geïnstalleerd. Start nu opnieuw op – daarna is de Touch Bar actief (blijft hij zwart: nog een keer opnieuw opstarten).
+288|Stuurprogramma opnieuw toewijzen
+289|Stuurprogramma opnieuw toewijzen of opnieuw opstarten
+290|Stuurprogramma niet gevonden
+291|Stuurprogrammabestand ontbreekt in het programma:
+292|Omgeschakeld. Nu opnieuw opstarten?
+293|Oeps!
+294|Verwerpen
+295|Bedankt voor je bericht!
+296|Misschien
+297|College
+298|Voorbeeld tonen
+299|Inleiding
+300|Wacht op groen …
+301|Bijscholing
+302|Weer
+303|Weer niet beschikbaar:
+304|Joepie!
+305|Welkom bij BarX 👋\nKies een profiel – dat bepaalt welke modi op je Touch Bar verschijnen.\nJe kunt het altijd wijzigen met de knop Modus.
+306|Windows meldt fout 0x
+307|Windows-testmodus
+308|De Windows-testmodus kon niet worden ingeschakeld (Secure Boot uit?).
+309|Wordt bij de volgende start van BarX toegepast.
+310|Waarvoor gebruik je\nde Touch Bar?
+311|Tekens
+312|Tekens & emoji's
+313|tekens ·
+314|Tekenteller
+315|Klok loopt – markeringen bevatten nu de opnametijd
+316|Tijdregistratie
+317|Tijdregistratie gestopt
+318|Citaat „”
+319|Citeren
+320|Te vroeg! Tik nog eens
+321|Weer aan het werk? :(
+322|Klembord
+323|Het klembord is bezet
+324|Klembord, tekstblokken, tekens, scrollen
+325|Tellen
+326|\" niet gevonden – wijzig het in de instellingen (City)
+327|\n--\nVoornaam Achternaam\nFunctie | Bedrijf\nTel. +31 00 000 0000
+328|\nHet vorige bestand is ongewijzigd.
+329|\nMeestal staat Secure Boot nog aan (Opstartbeveiligingshulpprogramma → „Geen beveiliging”).
+330|\nSecure Boot uitzetten: start de Mac opnieuw met Cmd+R ingedrukt → Hulpprogramma's → Opstartbeveiligingshulpprogramma → „Geen beveiliging”.
+331|\n\nBarX gebruikt voorlopig standaardwaarden en overschrijft je bestand NIET. Corrigeer het en kies „Instellingen opnieuw laden”. Kopie:\n
+332|\n\nDe laatste werkende back-up is geladen. Je ongeldige bestand staat hier:\n
+333|\n\nInstellingenbestand nu openen?
+334|\n\nOpnieuw proberen?
+335|automatisch · focus loopt
+336|automatisch · in gesprek
+337|bcdedit meldt fout
+338|mag aan blijven
+339|klaar – BarX tekent direct op de balk
+340|volgt na het instellen
+341|blij
+342|OK
+343|geen gesprek
+344|geen Touch Bar
+345|half bewolkt
+346|moet uit staan in het Opstartbeveiligingshulpprogramma (zie hieronder)
+347|niet te bepalen – wordt na het opnieuw opstarten gecontroleerd
+348|nog
+349|alleen nodig als de terugvaloptie ingrijpt
+350|pnputil meldt fout
+351|wordt ingeschakeld (nodig voor het gratis stuurprogramma)
+352|wordt gekopieerd naar
+353|alleen ingeschakeld als het zonder testmodus niet werkt
+354|eerst zonder testmodus – testmodus alleen als terugvaloptie
+355|{0:N0} / {1:N0} woorden vandaag
+356|Vertaal de tekst naar het Duits.
+357|Vertaal de tekst naar het Engels.
+358|over met
+359|← veeg om te scrollen →
+360|→ Duits
+361|→ Engels
+362|● College starten
+363|⚠ Instellingen niet opgeslagen
+364|✅ Klaar
+365|✨ Geplakt
+366|✨ Klaar – tik op „Plakken”
+367|❓ Navragen
+368|❗ Examenrelevant
+369|⭐ Belangrijk
+370|🎺 Fanfare
+371|👏 Applaus
+372|📌 Onthouden
+373|🔁 Herhalen
+374|🔔 Juist
+375|🕒 Tijd
+376|🥁 Tromgeroffel
+377|AI-sleutel (API-sleutel) invoeren …
+378|Voer je Anthropic-API-sleutel in. Hij wordt versleuteld opgeslagen voor je Windows-account (DPAPI).
+379|Opslaan
+380|Annuleren
+381|Sleutel verwijderen
+382|API-sleutel opgeslagen (versleuteld)
+383|API-sleutel verwijderd
+384|De API-sleutel kon niet worden ontsleuteld – voer hem opnieuw in.
+385|Taal

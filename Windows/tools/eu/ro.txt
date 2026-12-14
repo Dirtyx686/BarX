@@ -1,0 +1,386 @@
+0|·   Record
+1|·  Profil:
+2|· până la
+3|(automat)
+4|degete)
+5|cartonașe
+6|marcaj setat
+7|min
+8|min pauză – un joc?
+9|puncte prinse!
+10|puncte – Spațiu/atinge pentru a reîncepe
+11|h
+12|zile
+13|
+14|cuvinte
+15|cuvinte! 🎉
+16|la atribuire (Touch Bar
+17|liber
+18|prinse – atinge pentru o rundă nouă
+19|salvat
+20|copiat
+21|rulează
+22|min detectată – nu se numără
+23|în pauză
+24|resetat
+25|· XP pentru cuvinte, Pomodoro și mângâieri
+26|· atinge pentru a schimba
+27|– fulger! ⚡
+28|(Autor et al., an)
+29|(Autor, an)
+30|(Autor, an, p. )
+31|(ibidem, p. )
+32|(cf. Autor, an, p. )
+33|Termene
+34|Sondaj
+35|Sondaj resetat
+36|Solicitarea de administrator a fost refuzată – fără drepturi de administrator driverul nu poate fi instalat.
+37|Se actualizează …
+38|Toate modurile deblocate
+39|Tot
+40|Configurează tot
+41|Urmează:
+42|Semafor: automat
+43|Fixat
+44|Audio indisponibil
+45|Automat: Ședință
+46|Automat: Prezentare
+47|Au!
+48|Bare
+49|BarX recunoaște dispozitivul tău și configurează doar ce e necesar (driver inclus).\nConfirmi solicitarea de administrator cel mult o dată.
+50|Instalează BarX
+51|BarX instalat
+52|BarX este instalat. Fără Touch Bar, fereastra de previzualizare afișează bara pe ecran.
+53|BarX rulează
+54|BarX rulează deja (pictograma din dreapta jos a barei de activități).
+55|BarX rulează în modul previzualizare – nu e nevoie de driver sau mod de testare
+56|BarX – Setări
+57|BarX – Configurare Touch Bar
+58|BarX – Touch Bar pentru Windows
+59|BarX – Previzualizare Touch Bar
+60|BarX – La ce folosești Touch Bar?
+61|BarX – nesalvat
+62|Bloc de text șters
+63|Artificii pe ritm
+64|Ieșire
+65|Notificări
+66|Imagine
+67|Imaginile nu pot fi fixate
+68|Introdu o cheie API în setări (AnthropicKey)
+69|Nu deranjați
+70|Doar dacă e rapid
+71|Claude scrie:
+72|Numărătoare inversă recalculată
+73|Mulțumesc
+74|Pachetul driverului este încă înregistrat în Windows (pnputil /enum-drivers).
+75|Partea ta de vorbire
+76|Driverul nu a putut fi atribuit la Touch Bar.
+77|Driverul nu a putut fi adăugat în Windows.
+78|Fișierul este gol.
+79|Fișierul de setări este invalid:\n
+80|Touch Bar (T1) nu răspunde fără modul de testare.\n\nTreci la soluția de rezervă cu driver + mod de testare? (Repornește apoi.)
+81|Fișierele driverului nu au putut fi extrase.
+82|Vorbești de 3 minute fără pauză – ce-ar fi să pui o întrebare grupului?
+83|Vorbești – dar microfonul e dezactivat!
+84|Lipește
+85|Lipește (altă fereastră!)
+86|Configurarea a eșuat.
+87|Editează setările …
+88|Setări încărcate
+89|Setările nu au putut fi salvate (fișier blocat?):
+90|Setările nu au putut fi salvate:
+91|Reîncarcă setările
+92|Emoji, contor de caractere, selector de culori, social media
+93|Sfârșit:
+94|Eliminarea a eșuat.
+95|Eliminat. Repornești acum?
+96|Gata – Touch Bar este activ.
+97|Gata. Repornești acum?
+98|Încearcă din nou
+99|Selectează mai întâi un text
+100|Selectează mai întâi un text, apoi atinge +
+101|Selectează mai întâi un text, apoi atinge o acțiune
+102|Taste F (atinge esc = înapoi)
+103|Taste F dezactivate
+104|Prinde punctul
+105|Selector de culori
+106|Saturație ×
+107|Rezumă textul ca listă scurtă cu buline (rânduri care încep cu •).
+108|Eroare
+109|Eroare:
+110|Artificii
+111|Artificii, animăluț, sintetizator, Ambilight, muzică
+112|Ține apăsat Fn
+113|Concentrare
+114|Pornește concentrarea
+115|Concentrare, notițe de curs, cartonașe, termene, citări
+116|Diapozitiv {0} / {1}
+117|Diapozitiv – / –
+118|Mai formal
+119|Rescrie textul mai prietenos și mai cald, fără să-l lungești.
+120|Rescrie textul într-un ton profesional și formal.
+121|Liber – vorbește-mi 🙂
+122|Mai prietenos
+123|Rezolvat
+124|Dispozitiv
+125|Dispozitiv:
+126|Salvat:
+127|Furtună
+128|Am știut
+129|Returnează textul neschimbat și adaugă pe un rând nou 5 hashtaguri potrivite.
+130|Alunecare
+131|Clopoțel
+132|Referat
+133|Animăluț
+134|Luminos
+135|Total azi
+136|Hihi ♥
+137|Ce?!
+138|Revin cel târziu mâine.
+139|Intern
+140|ACUM!
+141|URA!!
+142|Da
+143|Repornește acum
+144|Acum:
+145|Eroare IA:
+146|Text IA
+147|Cartonașe
+148|Niciun dispozitiv de ieșire
+149|Niciun conținut valid.
+150|Niciun termen – atinge pentru a le adăuga în setări (\"Deadlines\").
+151|Nu s-a primit niciun răspuns
+152|Nicio ieșire audio disponibilă
+153|Cotații indisponibile
+154|Nu există notițe pentru acest diapozitiv.
+155|Nicio altă întâlnire azi 🎉
+156|Copiază ceva cu Ctrl+C – ultimele tale texte, linkuri și imagini ajung aici. Atingere = lipește, apăsare lungă = fixează.
+157|Copiază
+158|Corectează ortografia, gramatica și punctuația. Nu schimba nimic altceva.
+159|Corectează
+160|Cripto:
+161|Client A
+162|Client B
+163|Cotații
+164|Scurtează considerabil textul, păstrând mesajul principal și tonul.
+165|Scurtează
+166|Se încarcă cotațiile …
+167|Se încarcă vremea …
+168|Pune unul sau mai multe degete pe bară și glisează – ca o panglică Moog.
+169|Tastare live
+170|Eroare loopback 0x
+171|Să mergem!
+172|Niv. 2: Fundă
+173|Niv. 3: Ochelari de soare
+174|Niv. 4: Coroană
+175|MacBook Pro cu T1 (2016/17)
+176|MacBook Pro cu T2 (2018–2020)
+177|Transformă asta într-o postare captivantă pentru LinkedIn/Instagram, cu un cârlig în primul rând și emoji potrivite.
+178|Marketing și creație
+179|Selecție
+180|Treci cu mouse-ul peste o culoare → atinge mostra = copiază HEX. Sau trage un deget aici = eșantionează un rând de ecran.
+181|Nivel maxim!
+182|Maxim
+183|Ședințe, prezentări, pontaj, cotații
+184|Mai mult!
+185|Meta desc.
+186|Salutări
+187|Microfon pornit
+188|Microfon pornit
+189|Microfon dezactivat
+190|Pornește cu Windows
+191|Cu stimă\n
+192|Notițe de curs
+193|Prânz
+194|Mmm!
+195|Mod
+196|Ceață
+197|Nu
+198|Aici trec noile notificări Windows – inclusiv WhatsApp și altele de pe telefon când \"Phone Link\" este conectat.
+199|Nesalvat – fișierul de setări este invalid și nu va fi suprascris. Corectează-l și alege „Reîncarcă setările”.
+200|Burniță
+201|Din nou
+202|Din nou?
+203|Notițe
+204|Următorul accesoriu:
+205|Fără mod de testare
+206|Locație \"
+207|Ai timp săptămâna aceasta pentru un apel scurt? Îmi convine de marți până joi.
+208|Pauză
+209|Pauză de
+210|Pauza s-a terminat – continuăm!
+211|Jocuri de pauză
+212|În pauză
+213|Pomodoro terminat!
+214|Pomodoro resetat
+215|Profil
+216|Profil:
+217|Prezentare
+218|Sursă
+219|Sursă:
+220|Test de reacție
+221|Pătrat
+222|Timp de vorbire:
+223|Ploaie
+224|Record
+225|Lumina liniștii
+226|Alergător (Spațiu)
+227|Urmărire
+228|Titlu SEO
+229|Text clar (semibold)
+230|Averse
+231|Închide
+232|Ninsoare
+233|Averse de ninsoare
+234|Derulare
+235|Secure Boot dezactivat
+236|Trimiterea a eșuat (eroare
+237|Semnătură
+238|Sinus
+239|Gamă
+240|Așa arată o notificare pe Touch Bar 👋
+241|Postare
+242|Oglindă
+243|Jocurile se deblochează în pauza Pomodoro 🙂 – pornește un Pomodoro în modul Concentrare, apoi sunt libere.
+244|Joacă
+245|Limba se aplică la următoarea pornire a BarX. Repornești acum?
+246|Repaus – timpul intermediar nu se numără
+247|Pornește o prezentare PowerPoint (F5) – diapozitivele, notițele și comenzile apar aici. ◀ ▶ funcționează și în browsere și PDF-uri.
+248|Pornește automat imediat ce Teams, Zoom & co. folosesc microfonul.
+249|Meniul Start, comandă rapidă pe desktop, pornește cu Windows
+250|Buline
+251|Studiu
+252|Dinți de fierăstrău
+253|Zi
+254|Obiectiv zilnic atins:
+255|Obiectiv zilnic:
+256|Apel de echipă
+257|Teleprompter: notițele vorbitorului apar aici în timpul prezentării.
+258|Programare
+259|Introdu programările la \"DayEvents\" (Outlook este citit automat)
+260|Blocuri de text
+261|Pornește cronometrul
+262|Cronometru resetat
+263|Tastează oriunde – fiecare tastă aruncă o scânteie chiar deasupra ei. Spațiu = val, Enter = rachetă, atingere = artificii.
+264|Atingere = arată răspunsul
+265|Atinge pentru a începe
+266|Touch Bar activ ca ecran
+267|Touch Bar are nevoie de driverul gratuit (cu mod de testare)
+268|Configurare Touch Bar
+269|Configurează Touch Bar …
+270|Touch Bar găsit, dar nu s-a putut deschide (eroare
+271|Touch Bar în modul taste F (Boot Camp) – atingerea funcționează după instalarea driverului
+272|Touch Bar funcționează prin driverul standard Windows (WinUSB)
+273|Touch Bar conectat
+274|Atingere activă (
+275|Atingere indisponibilă (eroare
+276|Oglindește atingerea (dacă stânga/dreapta sunt inversate)
+277|Ecranul Touch Bar (DFRDisplayKm) nu a fost găsit
+278|Elimini configurarea Touch Bar? După repornire, Touch Bar afișează din nou tastele F obișnuite din Boot Camp.
+279|Luminozitate Touch Bar
+280|Reinstalezi și reatribui driverul Touch Bar?\n(Ajută dacă bara rămâne neagră.)
+281|Reatribuie driverul Touch Bar …
+282|Digitizorul tactil nu a fost găsit
+283|Eroare de atingere:
+284|Driver
+285|Elimină driverul (înapoi la tastele F) …
+286|Driver instalat și activ!
+287|Driver instalat. Repornește acum – apoi Touch Bar este activ (dacă rămâne negru: repornește încă o dată).
+288|Reatribuie driverul
+289|Reatribuie driverul sau repornește
+290|Driverul nu a fost găsit
+291|Lipsește un fișier de driver din program:
+292|Comutat. Repornești acum?
+293|Hopa!
+294|Renunță
+295|Mulțumesc pentru mesaj!
+296|Poate
+297|Curs
+298|Arată previzualizarea
+299|Introducere
+300|Așteaptă verde …
+301|Formare continuă
+302|Vreme
+303|Vreme indisponibilă:
+304|Iuhuu!
+305|Bun venit în BarX 👋\nAlege un profil – el decide ce moduri apar pe Touch Bar.\nÎl poți schimba oricând cu butonul Mod.
+306|Windows raportează eroarea 0x
+307|Mod de testare Windows
+308|Modul de testare Windows nu a putut fi activat (Secure Boot dezactivat?).
+309|Se aplică la următoarea pornire a BarX.
+310|La ce folosești\nTouch Bar?
+311|Caractere
+312|Caractere și emoji
+313|caractere ·
+314|Contor de caractere
+315|Ceasul merge – marcajele includ acum timpul înregistrării
+316|Pontaj
+317|Pontaj oprit
+318|Citat „”
+319|Citează
+320|Prea devreme! Atinge din nou
+321|Înapoi la muncă? :(
+322|Clipboard
+323|Clipboardul este ocupat
+324|Clipboard, blocuri de text, caractere, derulare
+325|Numără
+326|\" nu a fost găsit – schimbă în setări (City)
+327|\n--\nPrenume Nume\nFuncție | Companie\nTel. +40 000 000 000
+328|\nFișierul anterior este neschimbat.
+329|\nDe obicei Secure Boot este încă activ (Utilitarul de securitate la pornire → „Fără securitate”).
+330|\nDezactivează Secure Boot: repornește Mac-ul ținând Cmd+R → Utilitare → Utilitarul de securitate la pornire → „Fără securitate”.
+331|\n\nBarX folosește deocamdată valori implicite și NU va suprascrie fișierul tău. Corectează-l și alege „Reîncarcă setările”. Copie:\n
+332|\n\nS-a încărcat ultima copie de rezervă funcțională. Fișierul tău invalid se află aici:\n
+333|\n\nDeschizi acum fișierul de setări?
+334|\n\nÎncerci din nou?
+335|automat · concentrare în curs
+336|automat · în apel
+337|bcdedit raportează eroarea
+338|poate rămâne activ
+339|gata – BarX desenează direct pe bară
+340|urmează după configurare
+341|fericit
+342|OK
+343|niciun apel
+344|fără Touch Bar
+345|parțial noros
+346|trebuie dezactivat în Utilitarul de securitate la pornire (vezi mai jos)
+347|nu se poate determina – se verifică după repornire
+348|mai sunt
+349|necesar doar dacă intervine soluția de rezervă
+350|pnputil raportează eroarea
+351|va fi activat (necesar pentru driverul gratuit)
+352|va fi copiat în
+353|activat doar dacă nu funcționează fără mod de testare
+354|întâi fără mod de testare – mod de testare doar ca rezervă
+355|{0:N0} / {1:N0} cuvinte azi
+356|Tradu textul în germană.
+357|Tradu textul în engleză.
+358|depășit cu
+359|← glisează pentru derulare →
+360|→ germană
+361|→ engleză
+362|● Pornește cursul
+363|⚠ Setări nesalvate
+364|✅ Gata
+365|✨ Lipit
+366|✨ Gata – atinge „Lipește”
+367|❓ De întrebat
+368|❗ Important la examen
+369|⭐ Important
+370|🎺 Fanfară
+371|👏 Aplauze
+372|📌 De reținut
+373|🔁 De repetat
+374|🔔 Corect
+375|🕒 Ora
+376|🥁 Rafală de tobe
+377|Introdu cheia IA (cheie API) …
+378|Introdu cheia ta API Anthropic. Este salvată criptat pentru contul tău Windows (DPAPI).
+379|Salvează
+380|Anulează
+381|Elimină cheia
+382|Cheie API salvată (criptată)
+383|Cheie API eliminată
+384|Cheia API nu a putut fi decriptată – introdu-o din nou.
+385|Limbă

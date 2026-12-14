@@ -1,0 +1,386 @@
+0|·   Rekord
+1|·  Profiil:
+2|· kuni
+3|(automaatne)
+4|sõrme)
+5|kaarti
+6|märge lisatud
+7|min
+8|min paus – mängiks?
+9|punkti püütud!
+10|punkti – tühik/puuduta uuesti alustamiseks
+11|h
+12|päeva
+13|
+14|sõna
+15|sõna! 🎉
+16|määramisel (Touch Bar
+17|vaba
+18|püütud – puuduta uue vooru jaoks
+19|salvestatud
+20|kopeeritud
+21|käib
+22|min tuvastatud – ei arvestata
+23|peatatud
+24|lähtestatud
+25|· XP sõnade, Pomodorode ja silitamise eest
+26|· puuduta vahetamiseks
+27|– välk! ⚡
+28|(Autor jt, aasta)
+29|(Autor, aasta)
+30|(Autor, aasta, lk )
+31|(samas, lk )
+32|(vt Autor, aasta, lk )
+33|Tähtajad
+34|Hääletus
+35|Hääletus lähtestatud
+36|Administraatori päring keelduti – ilma administraatoriõigusteta ei saa draiverit installida.
+37|Värskendamine …
+38|Kõik režiimid avatud
+39|Kõik
+40|Seadista kõik
+41|Järgmisena:
+42|Foor: automaatne
+43|Kinnitatud
+44|Heli pole saadaval
+45|Automaatne: Koosolek
+46|Automaatne: Esitlus
+47|Ai!
+48|Tulbad
+49|BarX tuvastab sinu seadme ja seadistab ainult vajaliku (draiver kaasas).\nKinnitad administraatori päringu kõige rohkem ühe korra.
+50|Installi BarX
+51|BarX installitud
+52|BarX on installitud. Ilma Touch Barita näitab eelvaate aken riba ekraanil.
+53|BarX töötab
+54|BarX juba töötab (ikoon tegumiriba paremas alanurgas).
+55|BarX töötab eelvaaterežiimis – draiverit ega testrežiimi pole vaja
+56|BarX – Seaded
+57|BarX – Touch Bari seadistamine
+58|BarX – Touch Bar Windowsile
+59|BarX – Touch Bari eelvaade
+60|BarX – Milleks sa Touch Bari kasutad?
+61|BarX – salvestamata
+62|Tekstiplokk kustutatud
+63|Ilutulestik rütmis
+64|Välju
+65|Teavitused
+66|Pilt
+67|Pilte ei saa kinnitada
+68|Sisesta seadetes API-võti (AnthropicKey)
+69|Mitte segada
+70|Ainult kui see on kiire
+71|Claude kirjutab:
+72|Loendur ümber arvutatud
+73|Aitäh
+74|Draiveripakett on Windowsis endiselt registreeritud (pnputil /enum-drivers).
+75|Sinu kõneosa
+76|Draiverit ei õnnestunud Touch Barile määrata.
+77|Draiverit ei õnnestunud Windowsi lisada.
+78|Fail on tühi.
+79|Seadete fail on vigane:\n
+80|Touch Bar (T1) ei reageeri ilma testrežiimita.\n\nKas lülituda varulahendusele draiveri + testrežiimiga? (Seejärel taaskäivita.)
+81|Draiverifaile ei õnnestunud lahti pakkida.
+82|Oled 3 minutit järjest rääkinud – äkki küsid grupilt midagi?
+83|Sa räägid – aga mikrofon on vaigistatud!
+84|Kleebi
+85|Kleebi (teine aken!)
+86|Seadistamine ebaõnnestus.
+87|Muuda seadeid …
+88|Seaded laaditud
+89|Seadeid ei õnnestunud salvestada (fail lukus?):
+90|Seadeid ei õnnestunud salvestada:
+91|Laadi seaded uuesti
+92|Emojid, märgiloendur, värvivalija, sotsiaalmeedia
+93|Lõpp:
+94|Eemaldamine ebaõnnestus.
+95|Eemaldatud. Kas taaskäivitada kohe?
+96|Valmis – Touch Bar on aktiivne.
+97|Valmis. Kas taaskäivitada kohe?
+98|Proovi uuesti
+99|Vali esmalt tekst
+100|Vali esmalt tekst ja puuduta siis +
+101|Vali esmalt tekst ja puuduta siis toimingut
+102|F-klahvid (puuduta esc = tagasi)
+103|F-klahvid väljas
+104|Püüa täpp
+105|Värvivalija
+106|Küllastus ×
+107|Võta tekst kokku lühikese täpploendina (read algavad •).
+108|Viga
+109|Viga:
+110|Ilutulestik
+111|Ilutulestik, lemmikloom, süntesaator, Ambilight, muusika
+112|Hoia Fn all
+113|Keskendumine
+114|Alusta keskendumist
+115|Keskendumine, loengumärkmed, kaardid, tähtajad, viited
+116|Slaid {0} / {1}
+117|Slaid – / –
+118|Ametlikum
+119|Kirjuta tekst sõbralikumaks ja soojemaks, ilma seda pikendamata.
+120|Kirjuta tekst professionaalses ja ametlikus ärilises toonis.
+121|Vaba – räägi minuga 🙂
+122|Sõbralikum
+123|Lahendatud
+124|Seade
+125|Seade:
+126|Salvestatud:
+127|Äike
+128|Teadsin
+129|Tagasta tekst muutmata ja lisa uuele reale 5 sobivat teemaviidet.
+130|Libisemine
+131|Kell
+132|Kodutöö
+133|Lemmikloom
+134|Hele
+135|Täna kokku
+136|Hihi ♥
+137|Ah?!
+138|Annan hiljemalt homme teada.
+139|Sisemine
+140|KOHE!
+141|JEE!!
+142|Jah
+143|Taaskäivita kohe
+144|Praegu:
+145|AI viga:
+146|AI-tekst
+147|Kaardid
+148|Väljundseade puudub
+149|Kehtiv sisu puudub.
+150|Tähtaegu pole – puuduta, et lisada need seadetes (\"Deadlines\").
+151|Vastust ei saadud
+152|Heliväljund pole saadaval
+153|Kursid pole saadaval
+154|Selle slaidi juures pole märkmeid.
+155|Täna rohkem kohtumisi pole 🎉
+156|Kopeeri midagi Ctrl+C abil – sinu viimased tekstid, lingid ja pildid jõuavad siia. Puuduta = kleebi, pikk vajutus = kinnita.
+157|Kopeeri
+158|Paranda õigekiri, grammatika ja kirjavahemärgid. Muud ära muuda.
+159|Korrigeeri
+160|Krüpto:
+161|Klient A
+162|Klient B
+163|Kursid
+164|Lühenda teksti tunduvalt, säilitades põhisõnumi ja tooni.
+165|Lühenda
+166|Kursside laadimine …
+167|Ilma laadimine …
+168|Pane üks või mitu sõrme ribale ja libista – nagu Moogi ribbon.
+169|Reaalajas kirjutamine
+170|Loopbacki viga 0x
+171|Lähme!
+172|Tase 2: Lips
+173|Tase 3: Päikeseprillid
+174|Tase 4: Kroon
+175|MacBook Pro T1-ga (2016/17)
+176|MacBook Pro T2-ga (2018–2020)
+177|Tee sellest kaasahaarav LinkedIni/Instagrami postitus, mille esimesel real on konks ja sobivad emojid.
+178|Turundus ja loovus
+179|Valik
+180|Liigu hiirega värvile → puuduta näidist = kopeeri HEX. Või libista siin sõrme = võta ekraanirealt proov.
+181|Maksimaalne tase!
+182|Maksimaalne
+183|Koosolekud, esitlused, ajaarvestus, kursid
+184|Veel!
+185|Metakirjeldus
+186|Tervitades
+187|Mikrofon sees
+188|Mikrofon sees
+189|Mikrofon vaigistatud
+190|Käivita koos Windowsiga
+191|Lugupidamisega\n
+192|Loengumärkmed
+193|Keskpäev
+194|Nämm!
+195|Režiim
+196|Udu
+197|Ei
+198|Uued Windowsi teavitused jooksevad siit läbi – ka WhatsApp jm telefonist, kui \"Phone Link\" on ühendatud.
+199|Salvestamata – seadete fail on vigane ja seda üle ei kirjutata. Paranda see ja vali „Laadi seaded uuesti”.
+200|Uduvihm
+201|Uuesti
+202|Uuesti?
+203|Märkmed
+204|Järgmine aksessuaar:
+205|Ilma testrežiimita
+206|Asukoht \"
+207|Kas sul on sel nädalal aega lühikeseks kõneks? Mulle sobib teisipäevast neljapäevani.
+208|Paus
+209|Paus
+210|Paus läbi – jätkame!
+211|Pausimängud
+212|Peatatud
+213|Pomodoro valmis!
+214|Pomodoro lähtestatud
+215|Profiil
+216|Profiil:
+217|Esitlus
+218|Allikas
+219|Allikas:
+220|Reaktsioonitest
+221|Ruut
+222|Kõneaeg:
+223|Vihm
+224|Rekord
+225|Vaikusetuli
+226|Jooksja (tühik)
+227|Järelkontakt
+228|SEO pealkiri
+229|Terav tekst (poolpaks)
+230|Hoovihmad
+231|Sulge
+232|Lumi
+233|Lumehood
+234|Kerimine
+235|Secure Boot väljas
+236|Saatmine ebaõnnestus (viga
+237|Allkiri
+238|Siinus
+239|Helirida
+240|Nii näeb teavitus Touch Baril välja 👋
+241|Postitus
+242|Peegelda
+243|Mängud avanevad Pomodoro pausi ajal 🙂 – alusta Keskendumise režiimis Pomodorot, siis on need vabad.
+244|Mängi
+245|Keel rakendub BarXi järgmisel käivitamisel. Kas taaskäivitada kohe?
+246|Ooterežiim – vahepealset aega ei arvestata
+247|Käivita PowerPointi slaidiesitlus (F5) – slaidid, märkmed ja juhtnupud ilmuvad siia. ◀ ▶ töötavad ka brauserites ja PDF-ides.
+248|Käivitub automaatselt kohe, kui Teams, Zoom jt kasutavad mikrofoni.
+249|Start-menüü, töölaua otsetee, käivitub koos Windowsiga
+250|Täpploend
+251|Õpingud
+252|Saehammas
+253|Päev
+254|Päeva eesmärk saavutatud:
+255|Päeva eesmärk:
+256|Meeskonnakõne
+257|Teleprompter: esineja märkmed ilmuvad siia esitluse ajal.
+258|Kohtumine
+259|Lisa kohtumised jaotisse \"DayEvents\" (Outlooki loetakse automaatselt)
+260|Tekstiplokid
+261|Käivita taimer
+262|Taimer lähtestatud
+263|Kirjuta kus tahes – iga klahv lennutab sädeme otse enda kohale. Tühik = laine, Enter = rakett, puudutus = ilutulestik.
+264|Puuduta = näita vastust
+265|Puuduta alustamiseks
+266|Touch Bar aktiivne ekraanina
+267|Touch Bar vajab tasuta draiverit (testrežiimiga)
+268|Touch Bari seadistamine
+269|Seadista Touch Bar …
+270|Touch Bar leiti, kuid avamine ebaõnnestus (viga
+271|Touch Bar F-klahvide režiimis (Boot Camp) – puude töötab pärast draiveri installimist
+272|Touch Bar töötab Windowsi standarddraiveriga (WinUSB)
+273|Touch Bar ühendatud
+274|Puude aktiivne (
+275|Puude pole saadaval (viga
+276|Peegelda puudet (kui vasak/parem on vahetuses)
+277|Touch Bari ekraani (DFRDisplayKm) ei leitud
+278|Kas eemaldada Touch Bari seadistus? Pärast taaskäivitust näitab Touch Bar jälle tavalisi Boot Campi F-klahve.
+279|Touch Bari heledus
+280|Kas installida Touch Bari draiver uuesti ja määrata see uuesti?\n(Aitab, kui riba jääb mustaks.)
+281|Määra Touch Bari draiver uuesti …
+282|Puutedigitaatorit ei leitud
+283|Puute viga:
+284|Draiver
+285|Eemalda draiver (tagasi F-klahvidele) …
+286|Draiver installitud ja aktiivne!
+287|Draiver installitud. Taaskäivita kohe – seejärel on Touch Bar aktiivne (kui see jääb mustaks: taaskäivita teist korda).
+288|Määra draiver uuesti
+289|Määra draiver uuesti või taaskäivita
+290|Draiverit ei leitud
+291|Programmist puudub draiverifail:
+292|Vahetatud. Kas taaskäivitada kohe?
+293|Oih!
+294|Loobu
+295|Aitäh sõnumi eest!
+296|Võib-olla
+297|Loeng
+298|Näita eelvaadet
+299|Sissejuhatus
+300|Oota rohelist …
+301|Täiendkoolitus
+302|Ilm
+303|Ilm pole saadaval:
+304|Vuhh!
+305|Tere tulemast BarXi 👋\nVali profiil – see määrab, millised režiimid Touch Baril ilmuvad.\nSaad seda igal ajal muuta nupuga Režiim.
+306|Windows teatab veast 0x
+307|Windowsi testrežiim
+308|Windowsi testrežiimi ei õnnestunud sisse lülitada (kas Secure Boot on väljas?).
+309|Rakendub BarXi järgmisel käivitamisel.
+310|Milleks sa kasutad\nTouch Bari?
+311|Märgid
+312|Märgid ja emojid
+313|märki ·
+314|Märgiloendur
+315|Kell käib – märked sisaldavad nüüd salvestusaega
+316|Ajaarvestus
+317|Ajaarvestus peatatud
+318|Tsitaat „”
+319|Viita
+320|Liiga vara! Puuduta uuesti
+321|Tagasi tööle? :(
+322|Lõikelaud
+323|Lõikelaud on hõivatud
+324|Lõikelaud, tekstiplokid, märgid, kerimine
+325|Loenda
+326|\" ei leitud – muuda seadetes (City)
+327|\n--\nEesnimi Perekonnanimi\nAmet | Ettevõte\nTel +372 000 0000
+328|\nEelmine fail on muutmata.
+329|\nEnamasti on Secure Boot veel sees (Käivitusturbe utiliit → „Turve puudub”).
+330|\nLülita Secure Boot välja: taaskäivita Mac, hoides all Cmd+R → Utiliidid → Käivitusturbe utiliit → „Turve puudub”.
+331|\n\nBarX kasutab praegu vaikeväärtusi ega kirjuta sinu faili ÜLE. Paranda see ja vali „Laadi seaded uuesti”. Koopia:\n
+332|\n\nLaaditi viimane töötav varukoopia. Sinu vigane fail on siin:\n
+333|\n\nKas avada seadete fail kohe?
+334|\n\nKas proovida uuesti?
+335|automaatne · keskendumine käib
+336|automaatne · kõnes
+337|bcdedit teatab veast
+338|võib jääda sisse
+339|valmis – BarX joonistab otse ribale
+340|järgneb pärast seadistamist
+341|rõõmus
+342|OK
+343|kõnet pole
+344|Touch Bari pole
+345|vahelduv pilvisus
+346|peab olema Käivitusturbe utiliidis välja lülitatud (vt allpool)
+347|ei saa määrata – kontrollitakse pärast taaskäivitust
+348|jäänud
+349|vajalik ainult varulahenduse korral
+350|pnputil teatab veast
+351|lülitatakse sisse (vajalik tasuta draiveri jaoks)
+352|kopeeritakse asukohta
+353|lülitatakse sisse ainult siis, kui ilma testrežiimita ei tööta
+354|esmalt ilma testrežiimita – testrežiim ainult varuks
+355|{0:N0} / {1:N0} sõna täna
+356|Tõlgi tekst saksa keelde.
+357|Tõlgi tekst inglise keelde.
+358|üle
+359|← libista kerimiseks →
+360|→ saksa
+361|→ inglise
+362|● Alusta loengut
+363|⚠ Seaded salvestamata
+364|✅ Valmis
+365|✨ Kleebitud
+366|✨ Valmis – puuduta „Kleebi”
+367|❓ Küsida
+368|❗ Eksamiks oluline
+369|⭐ Oluline
+370|🎺 Fanfaar
+371|👏 Aplaus
+372|📌 Meelde jätta
+373|🔁 Korrata
+374|🔔 Õige
+375|🕒 Aeg
+376|🥁 Trummipõrin
+377|Sisesta AI-võti (API-võti) …
+378|Sisesta oma Anthropicu API-võti. See salvestatakse krüptituna sinu Windowsi kontole (DPAPI).
+379|Salvesta
+380|Tühista
+381|Eemalda võti
+382|API-võti salvestatud (krüptitud)
+383|API-võti eemaldatud
+384|API-võtit ei õnnestunud dekrüptida – sisesta see uuesti.
+385|Keel

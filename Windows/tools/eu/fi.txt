@@ -1,0 +1,386 @@
+0|·   Ennätys
+1|·  Profiili:
+2|· asti
+3|(automaattinen)
+4|sormea)
+5|korttia
+6|merkintä asetettu
+7|min
+8|min tauko – pelataanko?
+9|pistettä napattu!
+10|pistettä – välilyönti/napauta aloittaaksesi alusta
+11|h
+12|päivää
+13|
+14|sanaa
+15|sanaa! 🎉
+16|määritettäessä (Touch Bar
+17|vapaa
+18|napattu – napauta uutta kierrosta varten
+19|tallennettu
+20|kopioitu
+21|käynnissä
+22|min havaittu – ei laskettu
+23|keskeytetty
+24|nollattu
+25|· XP sanoista, Pomodoroista ja silittelystä
+26|· napauta vaihtaaksesi
+27|– salama! ⚡
+28|(Kirjoittaja ym., vuosi)
+29|(Kirjoittaja, vuosi)
+30|(Kirjoittaja, vuosi, s. )
+31|(mt., s. )
+32|(vrt. Kirjoittaja, vuosi, s. )
+33|Määräajat
+34|Äänestys
+35|Äänestys nollattu
+36|Järjestelmänvalvojan pyyntö hylättiin – ilman järjestelmänvalvojan oikeuksia ohjainta ei voi asentaa.
+37|Päivitetään …
+38|Kaikki tilat avattu
+39|Kaikki
+40|Määritä kaikki
+41|Seuraavaksi:
+42|Liikennevalo: automaattinen
+43|Kiinnitetty
+44|Ääni ei käytettävissä
+45|Automaattinen: Kokous
+46|Automaattinen: Esitys
+47|Auts!
+48|Palkit
+49|BarX tunnistaa laitteesi ja asentaa vain tarvittavan (ohjain mukana).\nVahvistat järjestelmänvalvojan pyynnön enintään kerran.
+50|Asenna BarX
+51|BarX asennettu
+52|BarX on asennettu. Ilman Touch Baria esikatseluikkuna näyttää palkin näytöllä.
+53|BarX on käynnissä
+54|BarX on jo käynnissä (kuvake tehtäväpalkin oikeassa alakulmassa).
+55|BarX toimii esikatselutilassa – ohjainta tai testitilaa ei tarvita
+56|BarX – Asetukset
+57|BarX – Määritä Touch Bar
+58|BarX – Touch Bar Windowsille
+59|BarX – Touch Barin esikatselu
+60|BarX – Mihin käytät Touch Bariasi?
+61|BarX – ei tallennettu
+62|Tekstilohko poistettu
+63|Ilotulitus tahdissa
+64|Lopeta
+65|Ilmoitukset
+66|Kuva
+67|Kuvia ei voi kiinnittää
+68|Anna API-avain asetuksissa (AnthropicKey)
+69|Älä häiritse
+70|Vain jos se on nopeaa
+71|Claude kirjoittaa:
+72|Lähtölaskenta laskettu uudelleen
+73|Kiitos
+74|Ohjainpaketti on yhä rekisteröity Windowsiin (pnputil /enum-drivers).
+75|Puheosuutesi
+76|Ohjainta ei voitu määrittää Touch Barille.
+77|Ohjainta ei voitu lisätä Windowsiin.
+78|Tiedosto on tyhjä.
+79|Asetustiedosto on virheellinen:\n
+80|Touch Bar (T1) ei vastaa ilman testitilaa.\n\nVaihdetaanko vararatkaisuun ohjaimella + testitilalla? (Käynnistä sen jälkeen uudelleen.)
+81|Ohjaintiedostoja ei voitu purkaa.
+82|Olet puhunut 3 minuuttia putkeen – aika kysyä ryhmältä jotain?
+83|Puhut – mutta mikrofonisi on mykistetty!
+84|Liitä
+85|Liitä (eri ikkuna!)
+86|Määritys epäonnistui.
+87|Muokkaa asetuksia …
+88|Asetukset ladattu
+89|Asetuksia ei voitu tallentaa (tiedosto lukittu?):
+90|Asetuksia ei voitu tallentaa:
+91|Lataa asetukset uudelleen
+92|Emojit, merkkilaskuri, värivalitsin, some
+93|Loppu:
+94|Poisto epäonnistui.
+95|Poistettu. Käynnistetäänkö uudelleen nyt?
+96|Valmis – Touch Bar on käytössä.
+97|Valmis. Käynnistetäänkö uudelleen nyt?
+98|Yritä uudelleen
+99|Valitse ensin tekstiä
+100|Valitse ensin tekstiä ja napauta sitten +
+101|Valitse ensin tekstiä ja napauta sitten toimintoa
+102|F-näppäimet (napauta esc = takaisin)
+103|F-näppäimet pois
+104|Nappaa piste
+105|Värivalitsin
+106|Kylläisyys ×
+107|Tiivistä teksti lyhyeksi luetteloksi (rivit alkavat merkillä •).
+108|Virhe
+109|Virhe:
+110|Ilotulitus
+111|Ilotulitus, lemmikki, syntikka, Ambilight, musiikki
+112|Pidä Fn painettuna
+113|Keskittyminen
+114|Aloita keskittyminen
+115|Keskittyminen, luentomuistiinpanot, kortit, määräajat, lähteet
+116|Dia {0} / {1}
+117|Dia – / –
+118|Muodollisempi
+119|Kirjoita teksti ystävällisemmäksi ja lämpimämmäksi pidentämättä sitä.
+120|Kirjoita teksti ammattimaiseen, muodolliseen liikekieleen.
+121|Vapaa – puhu minulle 🙂
+122|Ystävällisempi
+123|Ratkaistu
+124|Laite
+125|Laite:
+126|Tallennettu:
+127|Ukkonen
+128|Osasin
+129|Palauta teksti muuttamattomana ja lisää uudelle riville 5 sopivaa aihetunnistetta.
+130|Liuku
+131|Kello
+132|Harjoitustyö
+133|Lemmikki
+134|Kirkas
+135|Tänään yhteensä
+136|Hihi ♥
+137|Häh?!
+138|Palaan asiaan viimeistään huomenna.
+139|Sisäinen
+140|NYT!
+141|JEE!!
+142|Kyllä
+143|Käynnistä uudelleen nyt
+144|Nyt:
+145|Tekoälyvirhe:
+146|Tekoälyteksti
+147|Kortit
+148|Ei toistolaitetta
+149|Ei kelvollista sisältöä.
+150|Ei määräaikoja – napauta lisätäksesi ne asetuksissa (\"Deadlines\").
+151|Vastausta ei saatu
+152|Äänilähtöä ei ole käytettävissä
+153|Kurssit eivät saatavilla
+154|Tällä dialla ei ole muistiinpanoja.
+155|Ei enää tapaamisia tänään 🎉
+156|Kopioi jotain Ctrl+C:llä – viimeisimmät tekstisi, linkkisi ja kuvasi tulevat tänne. Napauta = liitä, pitkä painallus = kiinnitä.
+157|Kopioi
+158|Korjaa oikeinkirjoitus, kielioppi ja välimerkit. Älä muuta mitään muuta.
+159|Oikolue
+160|Krypto:
+161|Asiakas A
+162|Asiakas B
+163|Kurssit
+164|Lyhennä tekstiä selvästi ja säilytä ydinviesti ja sävy.
+165|Lyhennä
+166|Ladataan kursseja …
+167|Ladataan säätä …
+168|Aseta yksi tai useampi sormi palkille ja liu'uta – kuin Moog-ribbon.
+169|Live-kirjoitus
+170|Loopback-virhe 0x
+171|Mennään!
+172|Taso 2: Rusetti
+173|Taso 3: Aurinkolasit
+174|Taso 4: Kruunu
+175|MacBook Pro ja T1 (2016/17)
+176|MacBook Pro ja T2 (2018–2020)
+177|Tee tästä mukaansatempaava LinkedIn/Instagram-julkaisu, jossa on koukku ensimmäisellä rivillä ja sopivat emojit.
+178|Markkinointi & luovuus
+179|Valinta
+180|Vie hiiri värin päälle → napauta näytettä = kopioi HEX. Tai vedä sormella tässä = näytteistä näyttörivi.
+181|Maksimitaso!
+182|Maksimi
+183|Kokoukset, esitykset, ajanseuranta, kurssit
+184|Lisää!
+185|Metakuvaus
+186|Terveisin
+187|Mikki päällä
+188|Mikrofoni päällä
+189|Mikrofoni mykistetty
+190|Käynnistä Windowsin kanssa
+191|Ystävällisin terveisin\n
+192|Luentomuistiinpanot
+193|Keskipäivä
+194|Nam!
+195|Tila
+196|Sumu
+197|Ei
+198|Uudet Windows-ilmoitukset vierivät tässä – myös WhatsApp ym. puhelimesta, kun \"Phone Link\" on yhdistetty.
+199|Ei tallennettu – asetustiedosto on virheellinen eikä sitä korvata. Korjaa se ja valitse ”Lataa asetukset uudelleen”.
+200|Tihkusade
+201|Uudelleen
+202|Uudelleen?
+203|Muistiinpanot
+204|Seuraava asuste:
+205|Ilman testitilaa
+206|Sijainti \"
+207|Onko sinulla tällä viikolla aikaa lyhyelle puhelulle? Minulle sopii tiistaista torstaihin.
+208|Tauko
+209|Tauko
+210|Tauko ohi – jatketaan!
+211|Taukopelit
+212|Keskeytetty
+213|Pomodoro valmis!
+214|Pomodoro nollattu
+215|Profiili
+216|Profiili:
+217|Esitys
+218|Lähde
+219|Lähde:
+220|Reaktiotesti
+221|Kanttiaalto
+222|Puheaika:
+223|Sade
+224|Ennätys
+225|Hiljaisuusvalo
+226|Juoksija (välilyönti)
+227|Seuranta
+228|SEO-otsikko
+229|Terävä teksti (puolilihava)
+230|Sadekuuroja
+231|Sulje
+232|Lumi
+233|Lumikuuroja
+234|Vieritys
+235|Secure Boot pois
+236|Lähetys epäonnistui (virhe
+237|Allekirjoitus
+238|Sini
+239|Asteikko
+240|Tältä ilmoitus näyttää Touch Barilla 👋
+241|Somejulkaisu
+242|Peilaa
+243|Pelit avautuvat Pomodoro-tauolla 🙂 – aloita Pomodoro keskittymistilassa, sitten ne ovat vapaina.
+244|Pelaa
+245|Kieli otetaan käyttöön, kun BarX käynnistyy seuraavan kerran. Käynnistetäänkö uudelleen nyt?
+246|Lepotila – väliaikaa ei laskettu
+247|Käynnistä PowerPoint-diaesitys (F5) – diat, muistiinpanot ja ohjaimet näkyvät tässä. ◀ ▶ toimivat myös selaimissa ja PDF-tiedostoissa.
+248|Käynnistyy automaattisesti heti, kun Teams, Zoom ym. käyttävät mikrofonia.
+249|Käynnistä-valikko, työpöydän pikakuvake, käynnistyy Windowsin kanssa
+250|Luettelo
+251|Opiskelu
+252|Saha
+253|Päivä
+254|Päivän tavoite saavutettu:
+255|Päivän tavoite:
+256|Tiimipuhelu
+257|Teleprompteri: puhujan muistiinpanot näkyvät tässä esityksen aikana.
+258|Tapaaminen
+259|Lisää tapaamiset kohtaan \"DayEvents\" (Outlook luetaan automaattisesti)
+260|Tekstilohkot
+261|Käynnistä ajastin
+262|Ajastin nollattu
+263|Kirjoita missä vain – jokainen näppäin lennättää kipinän suoraan yläpuolelleen. Välilyönti = aalto, Enter = raketti, kosketus = ilotulitus.
+264|Napauta = näytä vastaus
+265|Napauta aloittaaksesi
+266|Touch Bar käytössä näyttönä
+267|Touch Bar tarvitsee ilmaisen ohjaimen (testitilalla)
+268|Määritä Touch Bar
+269|Määritä Touch Bar …
+270|Touch Bar löytyi, mutta avaaminen epäonnistui (virhe
+271|Touch Bar F-näppäintilassa (Boot Camp) – kosketus toimii ohjaimen asennuksen jälkeen
+272|Touch Bar toimii Windowsin vakio-ohjaimella (WinUSB)
+273|Touch Bar yhdistetty
+274|Kosketus käytössä (
+275|Kosketus ei käytettävissä (virhe
+276|Peilaa kosketus (jos vasen/oikea ovat vaihtuneet)
+277|Touch Barin näyttöä (DFRDisplayKm) ei löytynyt
+278|Poistetaanko Touch Barin määritys? Uudelleenkäynnistyksen jälkeen Touch Bar näyttää taas tavalliset Boot Camp -F-näppäimet.
+279|Touch Barin kirkkaus
+280|Asennetaanko Touch Barin ohjain uudelleen ja määritetäänkö se uudelleen?\n(Auttaa, jos palkki pysyy mustana.)
+281|Määritä Touch Barin ohjain uudelleen …
+282|Kosketusdigitoijaa ei löytynyt
+283|Kosketusvirhe:
+284|Ohjain
+285|Poista ohjain (takaisin F-näppäimiin) …
+286|Ohjain asennettu ja käytössä!
+287|Ohjain asennettu. Käynnistä nyt uudelleen – sen jälkeen Touch Bar on käytössä (jos se pysyy mustana: käynnistä toisen kerran).
+288|Määritä ohjain uudelleen
+289|Määritä ohjain uudelleen tai käynnistä uudelleen
+290|Ohjainta ei löytynyt
+291|Ohjelmasta puuttuu ohjaintiedosto:
+292|Vaihdettu. Käynnistetäänkö uudelleen nyt?
+293|Hups!
+294|Hylkää
+295|Kiitos viestistäsi!
+296|Ehkä
+297|Luento
+298|Näytä esikatselu
+299|Johdanto
+300|Odota vihreää …
+301|Täydennyskoulutus
+302|Sää
+303|Sää ei saatavilla:
+304|Jee!
+305|Tervetuloa BarXiin 👋\nValitse profiili – se määrää, mitkä tilat näkyvät Touch Barissa.\nVoit vaihtaa sen milloin tahansa Tila-painikkeella.
+306|Windows ilmoittaa virheen 0x
+307|Windowsin testitila
+308|Windowsin testitilaa ei voitu ottaa käyttöön (onko Secure Boot pois?).
+309|Tulee voimaan, kun BarX käynnistyy seuraavan kerran.
+310|Mihin käytät\nTouch Baria?
+311|Merkit
+312|Merkit & emojit
+313|merkkiä ·
+314|Merkkilaskuri
+315|Kello käy – merkinnät sisältävät nyt tallennusajan
+316|Ajanseuranta
+317|Ajanseuranta pysäytetty
+318|Lainaus ””
+319|Lainaa
+320|Liian aikaisin! Napauta uudelleen
+321|Takaisin töihin? :(
+322|Leikepöytä
+323|Leikepöytä on varattu
+324|Leikepöytä, tekstilohkot, merkit, vieritys
+325|Laske
+326|\" ei löytynyt – muuta asetuksissa (City)
+327|\n--\nEtunimi Sukunimi\nTehtävä | Yritys\nPuh. +358 00 000 0000
+328|\nAiempi tiedosto on ennallaan.
+329|\nUseimmiten Secure Boot on vielä päällä (Käynnistyksen suojausapuohjelma → ”Ei suojausta”).
+330|\nPoista Secure Boot käytöstä: käynnistä Mac uudelleen pitäen Cmd+R painettuna → Lisäohjelmat → Käynnistyksen suojausapuohjelma → ”Ei suojausta”.
+331|\n\nBarX käyttää toistaiseksi oletusarvoja EIKÄ korvaa tiedostoasi. Korjaa se ja valitse ”Lataa asetukset uudelleen”. Kopio:\n
+332|\n\nViimeisin toimiva varmuuskopio ladattiin. Virheellinen tiedostosi on täällä:\n
+333|\n\nAvataanko asetustiedosto nyt?
+334|\n\nYritetäänkö uudelleen?
+335|automaattinen · keskittyminen käynnissä
+336|automaattinen · puhelussa
+337|bcdedit ilmoittaa virheen
+338|saa olla päällä
+339|valmis – BarX piirtää suoraan palkkiin
+340|tulee määrityksen jälkeen
+341|iloinen
+342|OK
+343|ei puhelua
+344|ei Touch Baria
+345|puolipilvistä
+346|on oltava pois päältä Käynnistyksen suojausapuohjelmassa (katso alla)
+347|ei voida määrittää – tarkistetaan uudelleenkäynnistyksen jälkeen
+348|jäljellä
+349|tarvitaan vain, jos vararatkaisu otetaan käyttöön
+350|pnputil ilmoittaa virheen
+351|otetaan käyttöön (tarvitaan ilmaiselle ohjaimelle)
+352|kopioidaan kohteeseen
+353|otetaan käyttöön vain, jos ilman testitilaa ei toimi
+354|ensin ilman testitilaa – testitila vain varalla
+355|{0:N0} / {1:N0} sanaa tänään
+356|Käännä teksti saksaksi.
+357|Käännä teksti englanniksi.
+358|yli
+359|← pyyhkäise vierittääksesi →
+360|→ saksa
+361|→ englanti
+362|● Aloita luento
+363|⚠ Asetuksia ei tallennettu
+364|✅ Valmis
+365|✨ Liitetty
+366|✨ Valmis – napauta ”Liitä”
+367|❓ Kysy
+368|❗ Tenttiin tärkeä
+369|⭐ Tärkeä
+370|🎺 Fanfaari
+371|👏 Aplodit
+372|📌 Muista
+373|🔁 Kertaa
+374|🔔 Oikein
+375|🕒 Aika
+376|🥁 Rumpujen pärinä
+377|Anna tekoälyavain (API-avain) …
+378|Anna Anthropic-API-avaimesi. Se tallennetaan salattuna Windows-tilillesi (DPAPI).
+379|Tallenna
+380|Peruuta
+381|Poista avain
+382|API-avain tallennettu (salattu)
+383|API-avain poistettu
+384|API-avaimen salausta ei voitu purkaa – anna se uudelleen.
+385|Kieli

@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Rekord 
+  ·  Profil: 	  ·  Profil: 
+  · bis 	  · do 
+ (automatisch)	 (automaticky)
+ Finger)	 prstů)
+ Karten	 kartiček
+ Marker gesetzt	 značka nastavena
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min přestávka – dáš si hru?
+ Punkte gefangen!	 bodů chyceno!
+ Punkte – Leertaste/Tippen für Neustart	 bodů – mezerník/klepnutí pro restart
+ Std	 h
+ Tage 	 dní 
+ Uhr	
+ Wörter	 slov
+ Wörter! 🎉	 slov! 🎉
+ beim Zuweisen (Touch Bar 	 při přiřazování (Touch Bar 
+ frei	 volno
+ gefangen – tippen für neue Runde	 chyceno – klepni pro nové kolo
+ gemerkt	 uloženo
+ kopiert	 zkopírováno
+ läuft	 běží
+ min erkannt – nicht gezählt	 min zjištěno – nezapočítáno
+ pausiert	 pozastaveno
+ zurückgesetzt	 vynulováno
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP za slova, Pomodora a hlazení
+ · tippen zum Wechseln	 · klepni pro přepnutí
+ – Blitz! ⚡	 – blesk! ⚡
+(Autor et al., Jahr)	(Autor et al., rok)
+(Autor, Jahr)	(Autor, rok)
+(Autor, Jahr, S. )	(Autor, rok, s. )
+(ebd., S. )	(tamtéž, s. )
+(vgl. Autor, Jahr, S. )	(srov. Autor, rok, s. )
+Abgaben	Termíny
+Abstimmung	Hlasování
+Abstimmung zurückgesetzt	Hlasování vynulováno
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Žádost správce odmítnuta – bez práv správce nelze ovladač nainstalovat.
+Aktualisiere …	Aktualizuji …
+Alle Modi freigeschaltet	Všechny režimy odemčeny
+Alles	Vše
+Alles einrichten	Nastavit vše
+Als Nächstes: 	Dále: 
+Ampel: automatisch	Semafor: automaticky
+Angeheftet	Připnuto
+Audio nicht verfügbar	Zvuk není k dispozici
+Automatisch: Meeting	Automaticky: Schůzka
+Automatisch: Präsentation	Automaticky: Prezentace
+Autsch! 	Au! 
+Balken	Sloupce
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX rozpozná tvé zařízení a nastaví jen to, co je potřeba (ovladač je součástí).\nŽádost správce potvrdíš nejvýš jednou.
+BarX installieren	Nainstalovat BarX
+BarX installiert	BarX nainstalován
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX je nainstalován. Bez Touch Bar ukazuje okno náhledu lištu na obrazovce.
+BarX läuft	BarX běží
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX už běží (ikona vpravo dole na hlavním panelu).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX běží v režimu náhledu – bez ovladače a testovacího režimu
+BarX – Einstellungen	BarX – Nastavení
+BarX – Touch Bar einrichten	BarX – Nastavit Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar pro Windows
+BarX – Touch-Bar-Vorschau	BarX – Náhled Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – K čemu používáš Touch Bar?
+BarX – nicht gespeichert	BarX – neuloženo
+Baustein gelöscht	Textový blok smazán
+Beat-Feuerwerk	Ohňostroj do rytmu
+Beenden	Ukončit
+Benachrichtigungen	Oznámení
+Bild	Obrázek
+Bilder kann man nicht anheften	Obrázky nelze připnout
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Zadej klíč API v nastavení (AnthropicKey)
+Bitte nicht stören	Nerušit
+Bitte nur kurz	Jen když je to rychlé
+Claude schreibt: 	Claude píše: 
+Countdown neu berechnet	Odpočet přepočítán
+Danke	Děkuji
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Balíček ovladače je stále registrován ve Windows (pnputil /enum-drivers).
+Dein Redeanteil	Tvůj podíl řeči
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Ovladač se nepodařilo přiřadit k Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Ovladač se nepodařilo přidat do Windows.
+Die Datei ist leer.	Soubor je prázdný.
+Die Einstellungsdatei ist fehlerhaft:\n	Soubor nastavení je chybný:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) bez testovacího režimu nereaguje.\n\nPřepnout na záložní řešení s ovladačem + testovacím režimem? (Pak restartovat.)
+Die Treiberdateien konnten nicht entpackt werden.	Soubory ovladače se nepodařilo rozbalit.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Mluvíš už 3 minuty v kuse – co položit skupině otázku?
+Du redest – bist aber stumm!	Mluvíš – ale máš ztlumený mikrofon!
+Einfügen	Vložit
+Einfügen (anderes Fenster!)	Vložit (jiné okno!)
+Einrichtung fehlgeschlagen.	Nastavení se nezdařilo.
+Einstellungen bearbeiten …	Upravit nastavení …
+Einstellungen geladen	Nastavení načteno
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Nastavení se nepodařilo uložit (soubor uzamčen?): 
+Einstellungen konnten nicht gespeichert werden: 	Nastavení se nepodařilo uložit: 
+Einstellungen neu laden	Znovu načíst nastavení
+Emojis, Zeichenzähler, Farbpipette, Social	Emoji, počítadlo znaků, kapátko, sociální sítě
+Ende: 	Konec: 
+Entfernen fehlgeschlagen.	Odebrání se nezdařilo.
+Entfernt. Jetzt neu starten?	Odebráno. Restartovat teď?
+Erledigt – die Touch Bar ist aktiv.	Hotovo – Touch Bar je aktivní.
+Erledigt. Jetzt neu starten?	Hotovo. Restartovat teď?
+Erneut versuchen	Zkusit znovu
+Erst Text markieren	Nejprve označ text
+Erst Text markieren, dann + tippen	Nejprve označ text, pak klepni na +
+Erst Text markieren, dann Aktion tippen	Nejprve označ text, pak klepni na akci
+F-Tasten (esc tippen = zurück)	Klávesy F (klepnutí na esc = zpět)
+F-Tasten aus	Klávesy F vypnuty
+Fang den Punkt	Chyť tečku
+Farbpipette	Kapátko
+Farbsättigung ×	Sytost ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Shrň text jako krátký seznam odrážek (řádky začínající •).
+Fehler	Chyba
+Fehler: 	Chyba: 
+Feuerwerk	Ohňostroj
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Ohňostroj, mazlíček, syntezátor, Ambilight, hudba
+Fn halten	Podržet Fn
+Fokus	Soustředění
+Fokus starten	Spustit soustředění
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Soustředění, poznámky z přednášky, kartičky, termíny, citace
+Folie {0} / {1}	Snímek {0} / {1}
+Folie – / –	Snímek – / –
+Formeller	Formálněji
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Přepiš text vlídněji a vřeleji, aniž by byl delší.
+Formuliere den Text professionell und formell (Business-Ton).	Přepiš text profesionálním, formálním obchodním tónem.
+Frei – sprich mich an 🙂	Volno – oslov mě 🙂
+Freundlicher	Vlídněji
+Gelöst	Vyřešeno
+Gerät	Zařízení
+Gerät: 	Zařízení: 
+Gespeichert: 	Uloženo: 
+Gewitter	Bouřka
+Gewusst	Věděl jsem
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Vrať text beze změny a na nový řádek přidej 5 vhodných hashtagů.
+Gleiten	Klouzání
+Glocke	Zvonek
+Hausarbeit	Seminárka
+Haustier	Mazlíček
+Hell	Jasné
+Heute gesamt	Dnes celkem
+Hihi ♥	Hihi ♥
+Huch?!	Cože?!
+Ich melde mich bis morgen bei Ihnen zurück.	Ozvu se nejpozději zítra.
+Intern	Interní
+JETZT!	TEĎ!
+JUHU!!	JUPÍ!!
+Ja	Ano
+Jetzt neu starten	Restartovat teď
+Jetzt: 	Teď: 
+KI-Fehler: 	Chyba AI: 
+KI-Text	Text AI
+Karteikarten	Kartičky
+Kein Ausgabegerät	Žádné výstupní zařízení
+Kein gültiger Inhalt.	Žádný platný obsah.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Žádné termíny – klepni a zadej je v nastavení (\"Deadlines\").
+Keine Antwort erhalten	Žádná odpověď
+Keine Audioausgabe verfügbar	Žádný zvukový výstup
+Keine Kurse erreichbar	Kurzy nedostupné
+Keine Sprechernotizen auf dieser Folie.	K tomuto snímku nejsou poznámky.
+Keine weiteren Termine heute 🎉	Dnes už žádné schůzky 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Zkopíruj něco pomocí Ctrl+C – tvé poslední texty, odkazy a obrázky se objeví tady. Klepnutí = vložit, podržení = připnout.
+Kopieren	Kopírovat
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Oprav pravopis, gramatiku a interpunkci. Nic dalšího neměň.
+Korrigieren	Opravit
+Krypto: 	Krypto: 
+Kunde A	Zákazník A
+Kunde B	Zákazník B
+Kurse	Kurzy
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Text výrazně zkrať, zachovej hlavní sdělení i tón.
+Kürzen	Zkrátit
+Lade Kurse …	Načítám kurzy …
+Lade Wetter …	Načítám počasí …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Polož na lištu jeden nebo více prstů a klouzej – jako Moog ribbon.
+Live tippen	Živé psaní
+Loopback-Fehler 0x	Chyba loopbacku 0x
+Los geht's!	Jdeme na to!
+Lv 2: Schleife	Úr. 2: Mašle
+Lv 3: Sonnenbrille	Úr. 3: Sluneční brýle
+Lv 4: Krone	Úr. 4: Koruna
+MacBook Pro mit T1 (2016/17)	MacBook Pro s T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro s T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Udělej z toho poutavý příspěvek na LinkedIn/Instagram s háčkem v prvním řádku a vhodnými emoji.
+Marketing & Kreativ	Marketing a kreativa
+Markierung	Výběr
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Najeď na barvu → klepni na vzorek = kopírovat HEX. Nebo tu táhni prstem = snímat řádek obrazovky.
+Max-Level!	Max. úroveň!
+Maximal	Maximální
+Meetings, Präsentationen, Zeiterfassung, Kurse	Schůzky, prezentace, evidence času, kurzy
+Mehr!	Ještě!
+Meta-Desc.	Meta popis
+MfG	Zdravím
+Mikro an	Mikrofon zap.
+Mikrofon an	Mikrofon zapnut
+Mikrofon stumm	Mikrofon ztlumen
+Mit Windows starten	Spouštět s Windows
+Mit freundlichen Grüßen\n	S pozdravem\n\n
+Mitschrift	Poznámky z přednášky
+Mittag	Poledne
+Mjam!	Mňam!
+Modus	Režim
+Nebel	Mlha
+Nein	Ne
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Tady běží nová oznámení Windows – i WhatsApp a další z telefonu, když je připojen \"Propojení s telefonem\".
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Neuloženo – soubor nastavení je chybný a nebude přepsán. Oprav ho a zvol „Znovu načíst nastavení“.
+Niesel	Mrholení
+Nochmal	Znovu
+Nochmal?	Znovu?
+Notizen	Poznámky
+Nächstes Accessoire: 	Další doplněk: 
+Ohne Testmodus	Bez testovacího režimu
+Ort \"	Místo \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Máš tento týden čas na krátký hovor? Hodí se mi úterý až čtvrtek.
+Pause	Přestávka
+Pause von 	Přestávka 
+Pause vorbei – weiter geht's!	Přestávka skončila – jedeme dál!
+Pausen-Spiele	Hry na přestávku
+Pausiert	Pozastaveno
+Pomodoro geschafft! 	Pomodoro dokončeno! 
+Pomodoro zurückgesetzt	Pomodoro vynulováno
+Profil	Profil
+Profil: 	Profil: 
+Präsentation	Prezentace
+Quelle	Zdroj
+Quelle: 	Zdroj: 
+Reaktionstest	Test reakce
+Rechteck	Obdélník
+Redezeit: 	Doba řeči: 
+Regen	Déšť
+Rekord 	Rekord 
+Ruhe-Ampel	Světlo klidu
+Runner (Leertaste)	Běžec (mezerník)
+Rückmeldung	Follow-up
+SEO-Titel	Titulek SEO
+Scharfe Schrift (halbfett)	Ostrý text (polotučně)
+Schauer	Přeháňky
+Schließen	Zavřít
+Schnee	Sníh
+Schneeschauer	Sněhové přeháňky
+Scrollen	Posouvání
+Secure Boot aus	Secure Boot vypnut
+Senden fehlgeschlagen (Fehler 	Odeslání selhalo (chyba 
+Signatur	Podpis
+Sinus	Sinus
+Skala	Stupnice
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Takhle vypadá oznámení na Touch Bar 👋
+Social Post	Příspěvek
+Spiegel	Zrcadlo
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Hry se odemknou o přestávce Pomodora 🙂 – spusť Pomodoro v režimu Soustředění, pak jsou volné.
+Spielen	Hrát
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Jazyk se použije při příštím spuštění BarX. Restartovat teď?
+Standby – Zeit dazwischen nicht gezählt	Režim spánku – čas mezitím nezapočítán
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Spusť prezentaci PowerPoint (F5) – snímky, poznámky a ovládání se objeví tady. ◀ ▶ fungují i v prohlížečích a PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Spustí se automaticky, jakmile Teams, Zoom a spol. použijí mikrofon.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Nabídka Start, zástupce na ploše, spouští se s Windows
+Stichpunkte	Odrážky
+Studium	Studium
+Säge	Pila
+Tag	Den
+Tagesziel erreicht: 	Denní cíl splněn: 
+Tagesziel: 	Denní cíl: 
+Team-Call	Týmový hovor
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompter: poznámky řečníka se zde zobrazují během prezentace.
+Termin	Schůzka
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Schůzky zadej do \"DayEvents\" (Outlook se čte automaticky)
+Textbausteine	Textové bloky
+Timer starten	Spustit časovač
+Timer zurückgesetzt	Časovač vynulován
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Piš kdekoli – každá klávesa vykřeše jiskru přímo nad sebou. Mezerník = vlna, Enter = raketa, dotyk = ohňostroj.
+Tippen = Antwort zeigen	Klepnutí = ukázat odpověď
+Tippen zum Starten	Klepni pro start
+Touch Bar als Display aktiv	Touch Bar aktivní jako displej
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar potřebuje bezplatný ovladač (s testovacím režimem)
+Touch Bar einrichten	Nastavit Touch Bar
+Touch Bar einrichten …	Nastavit Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar nalezen, ale nelze ho otevřít (chyba 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar v režimu kláves F (Boot Camp) – dotyk funguje po instalaci ovladače
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar běží přes standardní ovladač Windows (WinUSB)
+Touch Bar verbunden	Touch Bar připojen
+Touch aktiv (	Dotyk aktivní (
+Touch nicht verfügbar (Fehler 	Dotyk není k dispozici (chyba 
+Touch spiegeln (falls links/rechts vertauscht)	Zrcadlit dotyk (pokud jsou levá/pravá prohozené)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Displej Touch Bar (DFRDisplayKm) nenalezen
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Odebrat nastavení Touch Bar? Po restartu Touch Bar opět ukáže běžné klávesy F z Boot Campu.
+Touch-Bar-Helligkeit	Jas Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Přeinstalovat a znovu přiřadit ovladač Touch Bar?\n(Pomůže, když lišta zůstane černá.)
+Touch-Bar-Treiber neu zuweisen …	Znovu přiřadit ovladač Touch Bar …
+Touch-Digitizer nicht gefunden	Dotykový digitizér nenalezen
+Touch-Fehler: 	Chyba dotyku: 
+Treiber	Ovladač
+Treiber entfernen (zurück zu F-Tasten) …	Odebrat ovladač (zpět na klávesy F) …
+Treiber installiert und aktiv!	Ovladač nainstalován a aktivní!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Ovladač nainstalován. Teď restartuj – pak bude Touch Bar aktivní (zůstane-li černý: restartuj podruhé).
+Treiber neu zuweisen	Znovu přiřadit ovladač
+Treiber neu zuweisen oder neu starten	Znovu přiřadit ovladač nebo restartovat
+Treiber nicht gefunden	Ovladač nenalezen
+Treiberdatei fehlt im Programm: 	V programu chybí soubor ovladače: 
+Umgestellt. Jetzt neu starten?	Přepnuto. Restartovat teď?
+Ups!	Jejda!
+Verwerfen	Zahodit
+Vielen Dank für Ihre Nachricht! 	Děkuji za zprávu! 
+Vielleicht	Možná
+Vorlesung	Přednáška
+Vorschau anzeigen	Zobrazit náhled
+Vorstellung	Úvod
+Warte auf Grün …	Počkej na zelenou …
+Weiterbildung	Další vzdělávání
+Wetter	Počasí
+Wetter nicht erreichbar: 	Počasí nedostupné: 
+Wiiie!	Juchů!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Vítej v BarX 👋\nVyber profil – určuje, které režimy se objeví na Touch Bar.\nZměnit ho můžeš kdykoli tlačítkem Režim.
+Windows meldet Fehler 0x	Windows hlásí chybu 0x
+Windows-Testmodus	Testovací režim Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Testovací režim Windows se nepodařilo zapnout (je Secure Boot vypnutý?).
+Wird beim nächsten Start von BarX übernommen.	Projeví se při příštím spuštění BarX.
+Wofür nutzt du\ndie Touch Bar?	K čemu používáš\nTouch Bar?
+Zeichen	Znaky
+Zeichen & Emojis	Znaky a emoji
+Zeichen · 	znaků · 
+Zeichenzähler	Počítadlo znaků
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Hodiny běží – značky teď obsahují čas nahrávky
+Zeiterfassung	Evidence času
+Zeiterfassung gestoppt	Evidence času zastavena
+Zitat „“	Citace „“
+Zitieren	Citovat
+Zu früh! Nochmal tippen	Moc brzy! Klepni znovu
+Zurück an die Arbeit? :(	Zpátky do práce? :(
+Zwischenablage	Schránka
+Zwischenablage gerade belegt	Schránka je zrovna obsazená
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Schránka, textové bloky, znaky, posouvání
+Zählen	Počítat
+\" nicht gefunden – in den Einstellungen (City) ändern	\" nenalezeno – změň v nastavení (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nJméno Příjmení\nPozice | Firma\nTel. +420 000 000 000
+\nDie bisherige Datei ist unverändert.	\n\nPředchozí soubor zůstal beze změny.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nVětšinou je Secure Boot ještě zapnutý (Utilita Zabezpečení spouštění → „Bez zabezpečení“).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nVypnutí Secure Boot: restartuj Mac s podrženým Cmd+R → Utility → Utilita Zabezpečení spouštění → „Bez zabezpečení“.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX zatím používá výchozí hodnoty a tvůj soubor NEPŘEPÍŠE. Oprav ho a zvol „Znovu načíst nastavení“. Kopie:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nByla načtena poslední funkční záloha. Tvůj chybný soubor je zde:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nOtevřít teď soubor nastavení?
+\n\nErneut versuchen?	\n\n\n\nZkusit znovu?
+automatisch · Fokus läuft	automaticky · soustředění běží
+automatisch · im Call	automaticky · v hovoru
+bcdedit meldet Fehler 	bcdedit hlásí chybu 
+darf an bleiben	může zůstat zapnutý
+fertig – BarX zeichnet direkt auf die Leiste	hotovo – BarX kreslí přímo na lištu
+folgt nach der Einrichtung	následuje po nastavení
+glücklich	spokojený
+in Ordnung	OK
+kein Call	žádný hovor
+keine Touch Bar	žádný Touch Bar
+leicht bewölkt	polojasno
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	musí být vypnutý v Utilitě Zabezpečení spouštění (viz níže)
+nicht ermittelbar – wird nach dem Neustart geprüft	nelze zjistit – ověří se po restartu
+noch 	zbývá 
+nur nötig, falls die Ausweichlösung greift	potřeba jen při záložním řešení
+pnputil meldet Fehler 	pnputil hlásí chybu 
+wird eingeschaltet (nötig für den freien Treiber)	bude zapnut (potřebný pro bezplatný ovladač)
+wird nach 	bude zkopírován do 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	zapne se jen, když to bez testovacího režimu nejde
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	nejprve bez testovacího režimu – testovací režim jen jako záloha
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} slov dnes
+Übersetze den Text ins Deutsche.	Přelož text do němčiny.
+Übersetze den Text ins Englische.	Přelož text do angličtiny.
+überzogen 	přetaženo o 
+← wischen zum Scrollen →	← posuň pro posouvání →
+→ Deutsch	→ němčina
+→ Englisch	→ angličtina
+● Vorlesung starten	● Spustit přednášku
+⚠ Einstellungen nicht gespeichert	⚠ Nastavení neuloženo
+✅ Erledigt	✅ Hotovo
+✨ Eingefügt	✨ Vloženo
+✨ Fertig – „Einfügen“ tippen	✨ Hotovo – klepni na „Vložit“
+❓ Nachfragen	❓ Zeptat se
+❗ Prüfungsrelevant	❗ Ke zkoušce
+⭐ Wichtig	⭐ Důležité
+🎺 Tusch	🎺 Fanfára
+👏 Applaus	👏 Potlesk
+📌 Merken	📌 Zapamatovat
+🔁 Wiederholen	🔁 Zopakovat
+🔔 Richtig	🔔 Správně
+🕒 Zeit	🕒 Čas
+🥁 Trommelwirbel	🥁 Vířivý buben
+KI-Schlüssel (API-Key) eingeben …	Zadat klíč AI (klíč API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Zadej svůj klíč API Anthropic. Uloží se šifrovaně pro tvůj účet Windows (DPAPI).
+Speichern	Uložit
+Abbrechen	Zrušit
+Schlüssel entfernen	Odebrat klíč
+API-Schlüssel gespeichert (verschlüsselt)	Klíč API uložen (šifrovaně)
+API-Schlüssel entfernt	Klíč API odebrán
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	Klíč API se nepodařilo dešifrovat – zadej ho znovu.
+Sprache	Jazyk

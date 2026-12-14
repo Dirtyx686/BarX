@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Record 
+  ·  Profil: 	  ·  Profil : 
+  · bis 	  · jusqu'à 
+ (automatisch)	 (automatique)
+ Finger)	 doigts)
+ Karten	 cartes
+ Marker gesetzt	 repère posé
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min de pause – envie d'un jeu ?
+ Punkte gefangen!	 points attrapés !
+ Punkte – Leertaste/Tippen für Neustart	 points – Espace/toucher pour recommencer
+ Std	 h
+ Tage 	 jours 
+ Uhr	
+ Wörter	 mots
+ Wörter! 🎉	 mots ! 🎉
+ beim Zuweisen (Touch Bar 	 lors de l'attribution (Touch Bar 
+ frei	 libre
+ gefangen – tippen für neue Runde	 attrapés – touchez pour une nouvelle partie
+ gemerkt	 enregistré
+ kopiert	 copié
+ läuft	 en cours
+ min erkannt – nicht gezählt	 min détectée – non comptée
+ pausiert	 en pause
+ zurückgesetzt	 réinitialisé
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP pour les mots, Pomodoros et caresses
+ · tippen zum Wechseln	 · touchez pour changer
+ – Blitz! ⚡	 – éclair ! ⚡
+(Autor et al., Jahr)	(Auteur et al., année)
+(Autor, Jahr)	(Auteur, année)
+(Autor, Jahr, S. )	(Auteur, année, p. )
+(ebd., S. )	(ibid., p. )
+(vgl. Autor, Jahr, S. )	(cf. Auteur, année, p. )
+Abgaben	Échéances
+Abstimmung	Sondage
+Abstimmung zurückgesetzt	Sondage réinitialisé
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Demande d'administrateur refusée – sans droits d'administrateur, le pilote ne peut pas être installé.
+Aktualisiere …	Mise à jour …
+Alle Modi freigeschaltet	Tous les modes débloqués
+Alles	Tout
+Alles einrichten	Tout configurer
+Als Nächstes: 	Ensuite : 
+Ampel: automatisch	Feu : automatique
+Angeheftet	Épinglé
+Audio nicht verfügbar	Audio indisponible
+Automatisch: Meeting	Automatique : Réunion
+Automatisch: Präsentation	Automatique : Présentation
+Autsch! 	Aïe ! 
+Balken	Barres
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX détecte votre appareil et n'installe que le nécessaire (pilote inclus).\nVous confirmez la demande d'administrateur une seule fois au maximum.
+BarX installieren	Installer BarX
+BarX installiert	BarX installé
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX est installé. Sans Touch Bar, la fenêtre d'aperçu affiche la barre à l'écran.
+BarX läuft	BarX est actif
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX est déjà lancé (icône en bas à droite de la barre des tâches).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX fonctionne en mode aperçu – ni pilote ni mode test nécessaires
+BarX – Einstellungen	BarX – Paramètres
+BarX – Touch Bar einrichten	BarX – Configurer la Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar pour Windows
+BarX – Touch-Bar-Vorschau	BarX – Aperçu de la Touch Bar
+BarX – Wofür nutzt du deine Touch Bar?	BarX – À quoi vous sert votre Touch Bar ?
+BarX – nicht gespeichert	BarX – non enregistré
+Baustein gelöscht	Bloc de texte supprimé
+Beat-Feuerwerk	Feu d'artifice rythmé
+Beenden	Quitter
+Benachrichtigungen	Notifications
+Bild	Image
+Bilder kann man nicht anheften	Les images ne peuvent pas être épinglées
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Veuillez saisir une clé API dans les paramètres (AnthropicKey)
+Bitte nicht stören	Ne pas déranger
+Bitte nur kurz	Seulement si c'est rapide
+Claude schreibt: 	Claude écrit : 
+Countdown neu berechnet	Compte à rebours recalculé
+Danke	Merci
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Le paquet du pilote est encore enregistré dans Windows (pnputil /enum-drivers).
+Dein Redeanteil	Votre temps de parole
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Le pilote n'a pas pu être attribué à la Touch Bar.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Le pilote n'a pas pu être ajouté à Windows.
+Die Datei ist leer.	Le fichier est vide.
+Die Einstellungsdatei ist fehlerhaft:\n	Le fichier de paramètres est invalide :\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	La Touch Bar (T1) ne répond pas sans mode test.\n\nPasser à la solution de repli avec pilote + mode test ? (Redémarrer ensuite.)
+Die Treiberdateien konnten nicht entpackt werden.	Les fichiers du pilote n'ont pas pu être extraits.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Vous parlez depuis 3 minutes sans pause – et si vous posiez une question au groupe ?
+Du redest – bist aber stumm!	Vous parlez – mais votre micro est coupé !
+Einfügen	Coller
+Einfügen (anderes Fenster!)	Coller (autre fenêtre !)
+Einrichtung fehlgeschlagen.	La configuration a échoué.
+Einstellungen bearbeiten …	Modifier les paramètres …
+Einstellungen geladen	Paramètres chargés
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Impossible d'enregistrer les paramètres (fichier verrouillé ?) : 
+Einstellungen konnten nicht gespeichert werden: 	Impossible d'enregistrer les paramètres : 
+Einstellungen neu laden	Recharger les paramètres
+Emojis, Zeichenzähler, Farbpipette, Social	Emojis, compteur de caractères, pipette, réseaux sociaux
+Ende: 	Fin : 
+Entfernen fehlgeschlagen.	La suppression a échoué.
+Entfernt. Jetzt neu starten?	Supprimé. Redémarrer maintenant ?
+Erledigt – die Touch Bar ist aktiv.	Terminé – la Touch Bar est active.
+Erledigt. Jetzt neu starten?	Terminé. Redémarrer maintenant ?
+Erneut versuchen	Réessayer
+Erst Text markieren	Sélectionnez d'abord du texte
+Erst Text markieren, dann + tippen	Sélectionnez d'abord du texte, puis touchez +
+Erst Text markieren, dann Aktion tippen	Sélectionnez d'abord du texte, puis touchez une action
+F-Tasten (esc tippen = zurück)	Touches F (toucher esc = retour)
+F-Tasten aus	Touches F désactivées
+Fang den Punkt	Attrape le point
+Farbpipette	Pipette
+Farbsättigung ×	Saturation ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Résume le texte sous forme de courte liste à puces (lignes commençant par •).
+Fehler	Erreur
+Fehler: 	Erreur : 
+Feuerwerk	Feu d'artifice
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Feu d'artifice, animal, synthé, Ambilight, musique
+Fn halten	Maintenir Fn
+Fokus	Concentration
+Fokus starten	Démarrer la concentration
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Concentration, notes de cours, fiches, échéances, citations
+Folie {0} / {1}	Diapositive {0} / {1}
+Folie – / –	Diapositive – / –
+Formeller	Plus formel
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Réécris le texte de façon plus aimable et chaleureuse, sans l'allonger.
+Formuliere den Text professionell und formell (Business-Ton).	Réécris le texte dans un ton professionnel et formel.
+Frei – sprich mich an 🙂	Libre – parlez-moi 🙂
+Freundlicher	Plus aimable
+Gelöst	Résolu
+Gerät	Appareil
+Gerät: 	Appareil : 
+Gespeichert: 	Enregistré : 
+Gewitter	Orage
+Gewusst	Je savais
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Rends le texte inchangé et ajoute 5 hashtags adaptés sur une nouvelle ligne.
+Gleiten	Glissando
+Glocke	Cloche
+Hausarbeit	Mémoire
+Haustier	Animal
+Hell	Clair
+Heute gesamt	Total du jour
+Hihi ♥	Hihi ♥
+Huch?!	Hein ?!
+Ich melde mich bis morgen bei Ihnen zurück.	Je reviens vers vous d'ici demain.
+Intern	Interne
+JETZT!	MAINTENANT !
+JUHU!!	YOUPI !!
+Ja	Oui
+Jetzt neu starten	Redémarrer maintenant
+Jetzt: 	Maintenant : 
+KI-Fehler: 	Erreur IA : 
+KI-Text	Texte IA
+Karteikarten	Fiches
+Kein Ausgabegerät	Aucun périphérique de sortie
+Kein gültiger Inhalt.	Aucun contenu valide.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Aucune échéance – touchez pour les saisir dans les paramètres (\"Deadlines\").
+Keine Antwort erhalten	Aucune réponse reçue
+Keine Audioausgabe verfügbar	Aucune sortie audio disponible
+Keine Kurse erreichbar	Cours indisponibles
+Keine Sprechernotizen auf dieser Folie.	Pas de notes sur cette diapositive.
+Keine weiteren Termine heute 🎉	Plus de rendez-vous aujourd'hui 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Copiez quelque chose avec Ctrl+C – vos derniers textes, liens et images arrivent ici. Toucher = coller, appui long = épingler.
+Kopieren	Copier
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Corrige l'orthographe, la grammaire et la ponctuation. Ne change rien d'autre.
+Korrigieren	Corriger
+Krypto: 	Crypto : 
+Kunde A	Client A
+Kunde B	Client B
+Kurse	Cours
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Raccourcis nettement le texte en gardant le message principal et le ton.
+Kürzen	Raccourcir
+Lade Kurse …	Chargement des cours …
+Lade Wetter …	Chargement de la météo …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Posez un ou plusieurs doigts sur la barre et glissez – comme un ruban Moog.
+Live tippen	Frappe en direct
+Loopback-Fehler 0x	Erreur loopback 0x
+Los geht's!	C'est parti !
+Lv 2: Schleife	Niv. 2 : nœud
+Lv 3: Sonnenbrille	Niv. 3 : lunettes de soleil
+Lv 4: Krone	Niv. 4 : couronne
+MacBook Pro mit T1 (2016/17)	MacBook Pro avec T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro avec T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Transforme ceci en post LinkedIn/Instagram accrocheur, avec une accroche en première ligne et des emojis adaptés.
+Marketing & Kreativ	Marketing & création
+Markierung	Sélection
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Survolez une couleur → touchez l'échantillon = copier le code HEX. Ou glissez un doigt ici = échantillonner une ligne de l'écran.
+Max-Level!	Niveau max !
+Maximal	Maximum
+Meetings, Präsentationen, Zeiterfassung, Kurse	Réunions, présentations, suivi du temps, cours
+Mehr!	Encore !
+Meta-Desc.	Méta-desc.
+MfG	Cordialement
+Mikro an	Micro ouvert
+Mikrofon an	Microphone ouvert
+Mikrofon stumm	Microphone coupé
+Mit Windows starten	Démarrer avec Windows
+Mit freundlichen Grüßen\n	Cordialement\n\n
+Mitschrift	Notes de cours
+Mittag	Midi
+Mjam!	Miam !
+Modus	Mode
+Nebel	Brouillard
+Nein	Non
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Les nouvelles notifications Windows défilent ici – y compris WhatsApp & co. de votre téléphone si \"Mobile connecté\" est relié.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Non enregistré – le fichier de paramètres est invalide et ne sera pas écrasé. Corrigez-le puis choisissez « Recharger les paramètres ».
+Niesel	Bruine
+Nochmal	Encore
+Nochmal?	Encore ?
+Notizen	Notes
+Nächstes Accessoire: 	Accessoire suivant : 
+Ohne Testmodus	Sans mode test
+Ort \"	Lieu \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Avez-vous le temps pour un court appel cette semaine ? Je suis disponible du mardi au jeudi.
+Pause	Pause
+Pause von 	Pause de 
+Pause vorbei – weiter geht's!	Fin de la pause – on continue !
+Pausen-Spiele	Jeux de pause
+Pausiert	En pause
+Pomodoro geschafft! 	Pomodoro terminé ! 
+Pomodoro zurückgesetzt	Pomodoro réinitialisé
+Profil	Profil
+Profil: 	Profil : 
+Präsentation	Présentation
+Quelle	Source
+Quelle: 	Source : 
+Reaktionstest	Test de réaction
+Rechteck	Carré
+Redezeit: 	Temps de parole : 
+Regen	Pluie
+Rekord 	Record 
+Ruhe-Ampel	Feu de calme
+Runner (Leertaste)	Coureur (Espace)
+Rückmeldung	Relance
+SEO-Titel	Titre SEO
+Scharfe Schrift (halbfett)	Texte net (semi-gras)
+Schauer	Averses
+Schließen	Fermer
+Schnee	Neige
+Schneeschauer	Averses de neige
+Scrollen	Défilement
+Secure Boot aus	Secure Boot désactivé
+Senden fehlgeschlagen (Fehler 	Échec de l'envoi (erreur 
+Signatur	Signature
+Sinus	Sinus
+Skala	Gamme
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Voici à quoi ressemble une notification sur la Touch Bar 👋
+Social Post	Post social
+Spiegel	Miroir
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Les jeux se débloquent pendant la pause Pomodoro 🙂 – lancez un Pomodoro en mode Concentration, puis c'est libre.
+Spielen	Jouer
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	La langue sera appliquée au prochain démarrage de BarX. Redémarrer maintenant ?
+Standby – Zeit dazwischen nicht gezählt	Veille – temps intermédiaire non compté
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Lancez un diaporama PowerPoint (F5) – diapositives, notes et commandes apparaissent ici. ◀ ▶ fonctionnent aussi dans les navigateurs et les PDF.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Démarre automatiquement dès que Teams, Zoom & co. utilisent votre micro.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Menu Démarrer, raccourci sur le bureau, démarre avec Windows
+Stichpunkte	Liste à puces
+Studium	Études
+Säge	Dents de scie
+Tag	Jour
+Tagesziel erreicht: 	Objectif du jour atteint : 
+Tagesziel: 	Objectif du jour : 
+Team-Call	Appel d'équipe
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Téléprompteur : vos notes d'orateur apparaissent ici pendant la présentation.
+Termin	Rendez-vous
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Saisissez les rendez-vous sous \"DayEvents\" (Outlook est lu automatiquement)
+Textbausteine	Blocs de texte
+Timer starten	Démarrer le minuteur
+Timer zurückgesetzt	Minuteur réinitialisé
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Tapez n'importe où – chaque touche fait jaillir une étincelle juste au-dessus. Espace = vague, Entrée = fusée, toucher = feu d'artifice.
+Tippen = Antwort zeigen	Toucher = afficher la réponse
+Tippen zum Starten	Touchez pour démarrer
+Touch Bar als Display aktiv	Touch Bar active comme écran
+Touch Bar braucht den freien Treiber (mit Testmodus)	La Touch Bar a besoin du pilote gratuit (avec mode test)
+Touch Bar einrichten	Configurer la Touch Bar
+Touch Bar einrichten …	Configurer la Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar trouvée, mais ouverture impossible (erreur 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar en mode touches F (Boot Camp) – le tactile fonctionne après l'installation du pilote
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	La Touch Bar fonctionne avec le pilote Windows standard (WinUSB)
+Touch Bar verbunden	Touch Bar connectée
+Touch aktiv (	Tactile actif (
+Touch nicht verfügbar (Fehler 	Tactile indisponible (erreur 
+Touch spiegeln (falls links/rechts vertauscht)	Inverser le tactile (si gauche/droite sont inversés)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Écran de la Touch Bar (DFRDisplayKm) introuvable
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Supprimer la configuration de la Touch Bar ? Après un redémarrage, la Touch Bar affiche à nouveau les touches F normales de Boot Camp.
+Touch-Bar-Helligkeit	Luminosité de la Touch Bar
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Réinstaller et réattribuer le pilote de la Touch Bar ?\n(Utile si la barre reste noire.)
+Touch-Bar-Treiber neu zuweisen …	Réattribuer le pilote de la Touch Bar …
+Touch-Digitizer nicht gefunden	Numériseur tactile introuvable
+Touch-Fehler: 	Erreur tactile : 
+Treiber	Pilote
+Treiber entfernen (zurück zu F-Tasten) …	Supprimer le pilote (retour aux touches F) …
+Treiber installiert und aktiv!	Pilote installé et actif !
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Pilote installé. Redémarrez maintenant – ensuite la Touch Bar est active (si elle reste noire : redémarrez une seconde fois).
+Treiber neu zuweisen	Réattribuer le pilote
+Treiber neu zuweisen oder neu starten	Réattribuer le pilote ou redémarrer
+Treiber nicht gefunden	Pilote introuvable
+Treiberdatei fehlt im Programm: 	Fichier du pilote absent du programme : 
+Umgestellt. Jetzt neu starten?	Changé. Redémarrer maintenant ?
+Ups!	Oups !
+Verwerfen	Rejeter
+Vielen Dank für Ihre Nachricht! 	Merci pour votre message ! 
+Vielleicht	Peut-être
+Vorlesung	Cours
+Vorschau anzeigen	Afficher l'aperçu
+Vorstellung	Introduction
+Warte auf Grün …	Attendez le vert …
+Weiterbildung	Formation continue
+Wetter	Météo
+Wetter nicht erreichbar: 	Météo indisponible : 
+Wiiie!	Youhou !
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Bienvenue dans BarX 👋\nChoisissez un profil – il détermine quels modes apparaissent sur votre Touch Bar.\nVous pouvez le changer à tout moment avec le bouton Mode.
+Windows meldet Fehler 0x	Windows signale l'erreur 0x
+Windows-Testmodus	Mode test de Windows
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Le mode test de Windows n'a pas pu être activé (Secure Boot désactivé ?).
+Wird beim nächsten Start von BarX übernommen.	Pris en compte au prochain démarrage de BarX.
+Wofür nutzt du\ndie Touch Bar?	À quoi vous sert\nla Touch Bar ?
+Zeichen	Caractères
+Zeichen & Emojis	Caractères & emojis
+Zeichen · 	caractères · 
+Zeichenzähler	Compteur de caractères
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Horloge lancée – les repères incluent maintenant le temps d'enregistrement
+Zeiterfassung	Suivi du temps
+Zeiterfassung gestoppt	Suivi du temps arrêté
+Zitat „“	Citation « »
+Zitieren	Citer
+Zu früh! Nochmal tippen	Trop tôt ! Touchez à nouveau
+Zurück an die Arbeit? :(	Retour au travail ? :(
+Zwischenablage	Presse-papiers
+Zwischenablage gerade belegt	Le presse-papiers est occupé
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Presse-papiers, blocs de texte, caractères, défilement
+Zählen	Compter
+\" nicht gefunden – in den Einstellungen (City) ändern	\" introuvable – modifiez-le dans les paramètres (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nPrénom Nom\nPoste | Entreprise\nTél. +33 0 00 00 00 00
+\nDie bisherige Datei ist unverändert.	\n\nLe fichier précédent est inchangé.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nLe plus souvent, Secure Boot est encore activé (Utilitaire Sécurité au démarrage → « Aucune sécurité »).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nDésactiver Secure Boot : redémarrez le Mac en maintenant Cmd+R → Utilitaires → Utilitaire Sécurité au démarrage → « Aucune sécurité ».
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX utilise pour l'instant les valeurs par défaut et n'écrasera PAS votre fichier. Corrigez-le puis choisissez « Recharger les paramètres ». Copie :\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nLa dernière sauvegarde valide a été chargée. Votre fichier invalide se trouve ici :\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nOuvrir le fichier de paramètres maintenant ?
+\n\nErneut versuchen?	\n\n\n\nRéessayer ?
+automatisch · Fokus läuft	automatique · concentration en cours
+automatisch · im Call	automatique · en appel
+bcdedit meldet Fehler 	bcdedit signale l'erreur 
+darf an bleiben	peut rester activé
+fertig – BarX zeichnet direkt auf die Leiste	terminé – BarX dessine directement sur la barre
+folgt nach der Einrichtung	suit après la configuration
+glücklich	content
+in Ordnung	OK
+kein Call	pas d'appel
+keine Touch Bar	pas de Touch Bar
+leicht bewölkt	partiellement nuageux
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	doit être désactivé dans l'Utilitaire Sécurité au démarrage (voir ci-dessous)
+nicht ermittelbar – wird nach dem Neustart geprüft	impossible à déterminer – vérifié après le redémarrage
+noch 	reste 
+nur nötig, falls die Ausweichlösung greift	nécessaire seulement si la solution de repli s'active
+pnputil meldet Fehler 	pnputil signale l'erreur 
+wird eingeschaltet (nötig für den freien Treiber)	sera activé (nécessaire pour le pilote gratuit)
+wird nach 	sera copié vers 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	activé seulement si cela ne fonctionne pas sans mode test
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	d'abord sans mode test – mode test seulement en repli
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} mots aujourd'hui
+Übersetze den Text ins Deutsche.	Traduis le texte en allemand.
+Übersetze den Text ins Englische.	Traduis le texte en anglais.
+überzogen 	dépassé de 
+← wischen zum Scrollen →	← glisser pour défiler →
+→ Deutsch	→ allemand
+→ Englisch	→ anglais
+● Vorlesung starten	● Démarrer le cours
+⚠ Einstellungen nicht gespeichert	⚠ Paramètres non enregistrés
+✅ Erledigt	✅ Terminé
+✨ Eingefügt	✨ Collé
+✨ Fertig – „Einfügen“ tippen	✨ Terminé – touchez « Coller »
+❓ Nachfragen	❓ À demander
+❗ Prüfungsrelevant	❗ Important pour l'examen
+⭐ Wichtig	⭐ Important
+🎺 Tusch	🎺 Fanfare
+👏 Applaus	👏 Applaudissements
+📌 Merken	📌 À retenir
+🔁 Wiederholen	🔁 À réviser
+🔔 Richtig	🔔 Correct
+🕒 Zeit	🕒 Heure
+🥁 Trommelwirbel	🥁 Roulement de tambour
+KI-Schlüssel (API-Key) eingeben …	Saisir la clé IA (clé API) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Saisissez votre clé API Anthropic. Elle est enregistrée chiffrée pour votre compte Windows (DPAPI).
+Speichern	Enregistrer
+Abbrechen	Annuler
+Schlüssel entfernen	Supprimer la clé
+API-Schlüssel gespeichert (verschlüsselt)	Clé API enregistrée (chiffrée)
+API-Schlüssel entfernt	Clé API supprimée
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	La clé API n'a pas pu être déchiffrée – veuillez la saisir à nouveau.
+Sprache	Langue

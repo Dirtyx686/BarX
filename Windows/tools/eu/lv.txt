@@ -1,0 +1,386 @@
+0|·   Rekords
+1|·  Profils:
+2|· līdz
+3|(automātiski)
+4|pirksti)
+5|kārtis
+6|atzīme pievienota
+7|min
+8|min pauze – uzspēlēsim?
+9|punkti noķerti!
+10|punkti – atstarpe/pieskarties, lai sāktu no jauna
+11|h
+12|dienas
+13|
+14|vārdi
+15|vārdi! 🎉
+16|piešķiršanas laikā (Touch Bar
+17|brīvs
+18|noķerti – pieskaries jaunai kārtai
+19|saglabāts
+20|nokopēts
+21|darbojas
+22|min konstatēta – netiek skaitīta
+23|apturēts
+24|atiestatīts
+25|· XP par vārdiem, Pomodoro un glaudīšanu
+26|· pieskaries, lai pārslēgtu
+27|– zibens! ⚡
+28|(Autors u. c., gads)
+29|(Autors, gads)
+30|(Autors, gads, . lpp.)
+31|(turpat, . lpp.)
+32|(sal. Autors, gads, . lpp.)
+33|Termiņi
+34|Aptauja
+35|Aptauja atiestatīta
+36|Administratora pieprasījums noraidīts – bez administratora tiesībām draiveri nevar instalēt.
+37|Atjaunina …
+38|Visi režīmi atbloķēti
+39|Viss
+40|Iestatīt visu
+41|Nākamais:
+42|Luksofors: automātiski
+43|Piesprausts
+44|Audio nav pieejams
+45|Automātiski: Sapulce
+46|Automātiski: Prezentācija
+47|Ai!
+48|Stabiņi
+49|BarX atpazīst tavu ierīci un iestata tikai nepieciešamo (draiveris iekļauts).\nAdministratora pieprasījumu apstiprini ne vairāk kā vienreiz.
+50|Instalēt BarX
+51|BarX instalēts
+52|BarX ir instalēts. Bez Touch Bar priekšskatījuma logs rāda joslu ekrānā.
+53|BarX darbojas
+54|BarX jau darbojas (ikona uzdevumjoslas apakšējā labajā stūrī).
+55|BarX darbojas priekšskatījuma režīmā – draiveris un testa režīms nav vajadzīgi
+56|BarX – Iestatījumi
+57|BarX – Iestatīt Touch Bar
+58|BarX – Touch Bar operētājsistēmai Windows
+59|BarX – Touch Bar priekšskatījums
+60|BarX – Kam tu izmanto Touch Bar?
+61|BarX – nav saglabāts
+62|Teksta bloks dzēsts
+63|Uguņošana ritmā
+64|Iziet
+65|Paziņojumi
+66|Attēls
+67|Attēlus nevar piespraust
+68|Ievadi API atslēgu iestatījumos (AnthropicKey)
+69|Netraucēt
+70|Tikai ja ātri
+71|Claude raksta:
+72|Atpakaļskaitīšana pārrēķināta
+73|Paldies
+74|Draivera pakotne joprojām reģistrēta Windows (pnputil /enum-drivers).
+75|Tava runas daļa
+76|Draiveri neizdevās piešķirt Touch Bar.
+77|Draiveri neizdevās pievienot Windows.
+78|Fails ir tukšs.
+79|Iestatījumu fails ir kļūdains:\n
+80|Touch Bar (T1) nereaģē bez testa režīma.\n\nPārslēgties uz rezerves risinājumu ar draiveri + testa režīmu? (Pēc tam restartēt.)
+81|Draivera failus neizdevās izpakot.
+82|Tu runā jau 3 minūtes bez pārtraukuma – varbūt uzdod grupai jautājumu?
+83|Tu runā – bet mikrofons ir izslēgts!
+84|Ielīmēt
+85|Ielīmēt (cits logs!)
+86|Iestatīšana neizdevās.
+87|Rediģēt iestatījumus …
+88|Iestatījumi ielādēti
+89|Iestatījumus neizdevās saglabāt (fails bloķēts?):
+90|Iestatījumus neizdevās saglabāt:
+91|Atkārtoti ielādēt iestatījumus
+92|Emocijzīmes, rakstzīmju skaitītājs, krāsu pipete, sociālie tīkli
+93|Beigas:
+94|Noņemšana neizdevās.
+95|Noņemts. Restartēt tagad?
+96|Gatavs – Touch Bar ir aktīvs.
+97|Gatavs. Restartēt tagad?
+98|Mēģināt vēlreiz
+99|Vispirms atlasi tekstu
+100|Vispirms atlasi tekstu, tad pieskaries +
+101|Vispirms atlasi tekstu, tad pieskaries darbībai
+102|F taustiņi (pieskarties esc = atpakaļ)
+103|F taustiņi izslēgti
+104|Noķer punktu
+105|Krāsu pipete
+106|Piesātinājums ×
+107|Apkopo tekstu īsā aizzīmju sarakstā (rindas sākas ar •).
+108|Kļūda
+109|Kļūda:
+110|Uguņošana
+111|Uguņošana, mājdzīvnieks, sintezators, Ambilight, mūzika
+112|Turēt Fn
+113|Fokuss
+114|Sākt fokusu
+115|Fokuss, lekciju piezīmes, kārtis, termiņi, citāti
+116|Slaids {0} / {1}
+117|Slaids – / –
+118|Formālāk
+119|Pārraksti tekstu laipnāk un siltāk, nepadarot to garāku.
+120|Pārraksti tekstu profesionālā, formālā lietišķā tonī.
+121|Brīvs – uzrunā mani 🙂
+122|Laipnāk
+123|Atrisināts
+124|Ierīce
+125|Ierīce:
+126|Saglabāts:
+127|Pērkona negaiss
+128|Zināju
+129|Atgriez tekstu nemainītu un jaunā rindā pievieno 5 piemērotus tēmturus.
+130|Slīdēšana
+131|Zvans
+132|Referāts
+133|Mājdzīvnieks
+134|Gaišs
+135|Šodien kopā
+136|Hihi ♥
+137|Ko?!
+138|Atbildēšu vēlākais rīt.
+139|Iekšēji
+140|TAGAD!
+141|URĀ!!
+142|Jā
+143|Restartēt tagad
+144|Tagad:
+145|MI kļūda:
+146|MI teksts
+147|Kārtis
+148|Nav izvades ierīces
+149|Nav derīga satura.
+150|Termiņu nav – pieskaries, lai tos ievadītu iestatījumos (\"Deadlines\").
+151|Atbilde nav saņemta
+152|Nav pieejamas audio izvades
+153|Kursi nav pieejami
+154|Šim slaidam nav piezīmju.
+155|Šodien vairs nav tikšanos 🎉
+156|Nokopē kaut ko ar Ctrl+C – tavi pēdējie teksti, saites un attēli nonāk šeit. Pieskarties = ielīmēt, ilgi turēt = piespraust.
+157|Kopēt
+158|Izlabo pareizrakstību, gramatiku un pieturzīmes. Neko citu nemaini.
+159|Labot
+160|Kripto:
+161|Klients A
+162|Klients B
+163|Kursi
+164|Ievērojami saīsini tekstu, saglabājot galveno vēstījumu un toni.
+165|Saīsināt
+166|Ielādē kursus …
+167|Ielādē laikapstākļus …
+168|Novieto uz joslas vienu vai vairākus pirkstus un slīdi – kā Moog lenta.
+169|Rakstīšana tiešsaistē
+170|Loopback kļūda 0x
+171|Aiziet!
+172|2. līm.: Taurenītis
+173|3. līm.: Saulesbrilles
+174|4. līm.: Kronis
+175|MacBook Pro ar T1 (2016/17)
+176|MacBook Pro ar T2 (2018–2020)
+177|Pārvērt to saistošā LinkedIn/Instagram ierakstā ar āķi pirmajā rindā un piemērotām emocijzīmēm.
+178|Mārketings un radošums
+179|Atlase
+180|Novieto peli virs krāsas → pieskaries paraugam = kopēt HEX. Vai velc pirkstu šeit = nolasīt ekrāna rindu.
+181|Maks. līmenis!
+182|Maksimāls
+183|Sapulces, prezentācijas, laika uzskaite, kursi
+184|Vēl!
+185|Meta apraksts
+186|Ar cieņu
+187|Mikrofons ieslēgts
+188|Mikrofons ieslēgts
+189|Mikrofons izslēgts
+190|Startēt ar Windows
+191|Ar cieņu\n
+192|Lekciju piezīmes
+193|Pusdienlaiks
+194|Ņam!
+195|Režīms
+196|Migla
+197|Nē
+198|Šeit slīd jauni Windows paziņojumi – arī WhatsApp u. c. no tālruņa, kad pievienots \"Phone Link\".
+199|Nav saglabāts – iestatījumu fails ir kļūdains un netiks pārrakstīts. Izlabo to un izvēlies “Atkārtoti ielādēt iestatījumus”.
+200|Smidzinošs lietus
+201|Vēlreiz
+202|Vēlreiz?
+203|Piezīmes
+204|Nākamais aksesuārs:
+205|Bez testa režīma
+206|Atrašanās vieta \"
+207|Vai tev šonedēļ ir laiks īsam zvanam? Man der no otrdienas līdz ceturtdienai.
+208|Pauze
+209|Pauze
+210|Pauze beigusies – turpinām!
+211|Pauzes spēles
+212|Apturēts
+213|Pomodoro pabeigts!
+214|Pomodoro atiestatīts
+215|Profils
+216|Profils:
+217|Prezentācija
+218|Avots
+219|Avots:
+220|Reakcijas tests
+221|Taisnstūris
+222|Runas laiks:
+223|Lietus
+224|Rekords
+225|Klusuma gaisma
+226|Skrējējs (atstarpe)
+227|Turpinājums
+228|SEO virsraksts
+229|Ass teksts (pustrekns)
+230|Lietusgāzes
+231|Aizvērt
+232|Sniegs
+233|Sniegputenis
+234|Ritināšana
+235|Secure Boot izslēgts
+236|Sūtīšana neizdevās (kļūda
+237|Paraksts
+238|Sinuss
+239|Skala
+240|Šādi izskatās paziņojums Touch Bar 👋
+241|Ieraksts
+242|Spoguļot
+243|Spēles atbloķējas Pomodoro pauzē 🙂 – sāc Pomodoro fokusa režīmā, tad tās ir brīvas.
+244|Spēlēt
+245|Valoda tiks lietota nākamajā BarX palaišanā. Restartēt tagad?
+246|Gaidstāve – starplaiks netiek skaitīts
+247|Sāc PowerPoint slaidrādi (F5) – slaidi, piezīmes un vadīklas parādās šeit. ◀ ▶ darbojas arī pārlūkos un PDF.
+248|Startē automātiski, tiklīdz Teams, Zoom u. c. izmanto mikrofonu.
+249|Sākuma izvēlne, darbvirsmas saīsne, startē ar Windows
+250|Aizzīmes
+251|Studijas
+252|Zāģis
+253|Diena
+254|Dienas mērķis sasniegts:
+255|Dienas mērķis:
+256|Komandas zvans
+257|Teleprompters: runātāja piezīmes parādās šeit prezentācijas laikā.
+258|Tikšanās
+259|Ievadi tikšanās sadaļā \"DayEvents\" (Outlook tiek nolasīts automātiski)
+260|Teksta bloki
+261|Sākt taimeri
+262|Taimeris atiestatīts
+263|Raksti jebkur – katrs taustiņš izšauj dzirksteli tieši virs sevis. Atstarpe = vilnis, Enter = raķete, pieskāriens = uguņošana.
+264|Pieskarties = rādīt atbildi
+265|Pieskaries, lai sāktu
+266|Touch Bar aktīvs kā displejs
+267|Touch Bar vajag bezmaksas draiveri (ar testa režīmu)
+268|Iestatīt Touch Bar
+269|Iestatīt Touch Bar …
+270|Touch Bar atrasts, bet to neizdevās atvērt (kļūda
+271|Touch Bar F taustiņu režīmā (Boot Camp) – skāriens darbojas pēc draivera instalēšanas
+272|Touch Bar darbojas ar Windows standarta draiveri (WinUSB)
+273|Touch Bar pievienots
+274|Skāriens aktīvs (
+275|Skāriens nav pieejams (kļūda
+276|Spoguļot skārienu (ja kreisā/labā puse samainītas)
+277|Touch Bar displejs (DFRDisplayKm) nav atrasts
+278|Noņemt Touch Bar iestatījumus? Pēc restartēšanas Touch Bar atkal rādīs parastos Boot Camp F taustiņus.
+279|Touch Bar spilgtums
+280|Pārinstalēt un atkārtoti piešķirt Touch Bar draiveri?\n(Palīdz, ja josla paliek melna.)
+281|Atkārtoti piešķirt Touch Bar draiveri …
+282|Skāriendigitalizators nav atrasts
+283|Skāriena kļūda:
+284|Draiveris
+285|Noņemt draiveri (atpakaļ uz F taustiņiem) …
+286|Draiveris instalēts un aktīvs!
+287|Draiveris instalēts. Restartē tagad – pēc tam Touch Bar būs aktīvs (ja tas paliek melns: restartē otrreiz).
+288|Atkārtoti piešķirt draiveri
+289|Atkārtoti piešķirt draiveri vai restartēt
+290|Draiveris nav atrasts
+291|Programmā trūkst draivera faila:
+292|Pārslēgts. Restartēt tagad?
+293|Ups!
+294|Atmest
+295|Paldies par ziņu!
+296|Varbūt
+297|Lekcija
+298|Rādīt priekšskatījumu
+299|Ievads
+300|Gaidi zaļo …
+301|Tālākizglītība
+302|Laikapstākļi
+303|Laikapstākļi nav pieejami:
+304|Juhū!
+305|Laipni lūdzam BarX 👋\nIzvēlies profilu – tas nosaka, kuri režīmi parādās Touch Bar.\nTo var mainīt jebkurā laikā ar pogu Režīms.
+306|Windows ziņo par kļūdu 0x
+307|Windows testa režīms
+308|Windows testa režīmu neizdevās ieslēgt (vai Secure Boot ir izslēgts?).
+309|Stāsies spēkā nākamajā BarX palaišanā.
+310|Kam tu izmanto\nTouch Bar?
+311|Rakstzīmes
+312|Rakstzīmes un emocijzīmes
+313|rakstzīmes ·
+314|Rakstzīmju skaitītājs
+315|Pulkstenis iet – atzīmēs tagad ir ieraksta laiks
+316|Laika uzskaite
+317|Laika uzskaite apturēta
+318|Citāts “”
+319|Citēt
+320|Par agru! Pieskaries vēlreiz
+321|Atpakaļ pie darba? :(
+322|Starpliktuve
+323|Starpliktuve pašlaik aizņemta
+324|Starpliktuve, teksta bloki, rakstzīmes, ritināšana
+325|Skaitīt
+326|\" nav atrasta – maini iestatījumos (City)
+327|\n--\nVārds Uzvārds\nAmats | Uzņēmums\nTālr. +371 0000 0000
+328|\nIepriekšējais fails nav mainīts.
+329|\nParasti Secure Boot vēl ir ieslēgts (Startēšanas drošības utilīta → “Bez drošības”).
+330|\nIzslēgt Secure Boot: restartē Mac, turot Cmd+R → Utilītas → Startēšanas drošības utilīta → “Bez drošības”.
+331|\n\nBarX pagaidām izmanto noklusējuma vērtības un tavu failu NEPĀRRAKSTĪS. Izlabo to un izvēlies “Atkārtoti ielādēt iestatījumus”. Kopija:\n
+332|\n\nIelādēta pēdējā strādājošā rezerves kopija. Tavs kļūdainais fails ir šeit:\n
+333|\n\nAtvērt iestatījumu failu tagad?
+334|\n\nMēģināt vēlreiz?
+335|automātiski · fokuss notiek
+336|automātiski · zvanā
+337|bcdedit ziņo par kļūdu
+338|var palikt ieslēgts
+339|gatavs – BarX zīmē tieši uz joslas
+340|seko pēc iestatīšanas
+341|priecīgs
+342|Labi
+343|nav zvana
+344|nav Touch Bar
+345|daļēji mākoņains
+346|jābūt izslēgtam Startēšanas drošības utilītā (skatīt zemāk)
+347|nevar noteikt – pārbauda pēc restartēšanas
+348|atlikušas
+349|vajadzīgs tikai, ja tiek izmantots rezerves risinājums
+350|pnputil ziņo par kļūdu
+351|tiks ieslēgts (vajadzīgs bezmaksas draiverim)
+352|tiks nokopēts uz
+353|ieslēdz tikai tad, ja bez testa režīma nedarbojas
+354|vispirms bez testa režīma – testa režīms tikai kā rezerve
+355|{0:N0} / {1:N0} vārdi šodien
+356|Pārtulko tekstu vāciski.
+357|Pārtulko tekstu angliski.
+358|pārsniegts par
+359|← velc, lai ritinātu →
+360|→ vācu
+361|→ angļu
+362|● Sākt lekciju
+363|⚠ Iestatījumi nav saglabāti
+364|✅ Gatavs
+365|✨ Ielīmēts
+366|✨ Gatavs – pieskaries “Ielīmēt”
+367|❓ Pajautāt
+368|❗ Svarīgi eksāmenam
+369|⭐ Svarīgi
+370|🎺 Fanfaras
+371|👏 Aplausi
+372|📌 Atcerēties
+373|🔁 Atkārtot
+374|🔔 Pareizi
+375|🕒 Laiks
+376|🥁 Bungu dimdoņa
+377|Ievadīt MI atslēgu (API atslēgu) …
+378|Ievadi savu Anthropic API atslēgu. Tā tiek saglabāta šifrēta tavam Windows kontam (DPAPI).
+379|Saglabāt
+380|Atcelt
+381|Noņemt atslēgu
+382|API atslēga saglabāta (šifrēta)
+383|API atslēga noņemta
+384|API atslēgu neizdevās atšifrēt – ievadi to vēlreiz.
+385|Valoda

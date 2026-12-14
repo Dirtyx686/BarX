@@ -1,0 +1,386 @@
+0|·   Recorde
+1|·  Perfil:
+2|· até
+3|(automático)
+4|dedos)
+5|cartões
+6|marcador definido
+7|min
+8|min de pausa – apetece um jogo?
+9|pontos apanhados!
+10|pontos – Espaço/tocar para recomeçar
+11|h
+12|dias
+13|
+14|palavras
+15|palavras! 🎉
+16|ao atribuir (Touch Bar
+17|livre
+18|apanhados – toque para nova ronda
+19|guardado
+20|copiado
+21|em curso
+22|min detetada – não contada
+23|em pausa
+24|reposto
+25|· XP por palavras, Pomodoros e festas
+26|· toque para mudar
+27|– relâmpago! ⚡
+28|(Autor et al., ano)
+29|(Autor, ano)
+30|(Autor, ano, p. )
+31|(ibid., p. )
+32|(cf. Autor, ano, p. )
+33|Prazos
+34|Sondagem
+35|Sondagem reposta
+36|Pedido de administrador recusado – sem direitos de administrador o controlador não pode ser instalado.
+37|A atualizar …
+38|Todos os modos desbloqueados
+39|Tudo
+40|Configurar tudo
+41|A seguir:
+42|Semáforo: automático
+43|Fixado
+44|Áudio indisponível
+45|Automático: Reunião
+46|Automático: Apresentação
+47|Ai!
+48|Barras
+49|O BarX deteta o seu dispositivo e instala apenas o necessário (controlador incluído).\nConfirma o pedido de administrador no máximo uma vez.
+50|Instalar o BarX
+51|BarX instalado
+52|O BarX está instalado. Sem Touch Bar, a janela de pré-visualização mostra a barra no ecrã.
+53|O BarX está ativo
+54|O BarX já está em execução (ícone no canto inferior direito da barra de tarefas).
+55|O BarX funciona em modo de pré-visualização – sem controlador nem modo de teste
+56|BarX – Definições
+57|BarX – Configurar a Touch Bar
+58|BarX – Touch Bar para Windows
+59|BarX – Pré-visualização da Touch Bar
+60|BarX – Para que usa a sua Touch Bar?
+61|BarX – não guardado
+62|Texto rápido eliminado
+63|Fogo ao ritmo
+64|Sair
+65|Notificações
+66|Imagem
+67|Não é possível fixar imagens
+68|Introduza uma chave API nas definições (AnthropicKey)
+69|Não incomodar
+70|Só se for rápido
+71|O Claude está a escrever:
+72|Contagem decrescente recalculada
+73|Obrigado
+74|O pacote do controlador continua registado no Windows (pnputil /enum-drivers).
+75|A sua parte da conversa
+76|Não foi possível atribuir o controlador à Touch Bar.
+77|Não foi possível adicionar o controlador ao Windows.
+78|O ficheiro está vazio.
+79|O ficheiro de definições é inválido:\n
+80|A Touch Bar (T1) não responde sem modo de teste.\n\nMudar para a alternativa com controlador + modo de teste? (Reiniciar depois.)
+81|Não foi possível extrair os ficheiros do controlador.
+82|Está a falar há 3 minutos seguidos – que tal fazer uma pergunta ao grupo?
+83|Está a falar – mas o microfone está desativado!
+84|Colar
+85|Colar (outra janela!)
+86|A configuração falhou.
+87|Editar definições …
+88|Definições carregadas
+89|Não foi possível guardar as definições (ficheiro bloqueado?):
+90|Não foi possível guardar as definições:
+91|Recarregar definições
+92|Emojis, contador de caracteres, conta-gotas, redes sociais
+93|Fim:
+94|A remoção falhou.
+95|Removido. Reiniciar agora?
+96|Concluído – a Touch Bar está ativa.
+97|Concluído. Reiniciar agora?
+98|Tentar novamente
+99|Selecione primeiro um texto
+100|Selecione primeiro um texto e depois toque em +
+101|Selecione primeiro um texto e depois toque numa ação
+102|Teclas F (tocar em esc = voltar)
+103|Teclas F desativadas
+104|Apanha o ponto
+105|Conta-gotas
+106|Saturação ×
+107|Resume o texto numa curta lista de tópicos (linhas a começar com •).
+108|Erro
+109|Erro:
+110|Fogo de artifício
+111|Fogo de artifício, mascote, sintetizador, Ambilight, música
+112|Manter Fn
+113|Foco
+114|Iniciar foco
+115|Foco, apontamentos, cartões, prazos, citações
+116|Diapositivo {0} / {1}
+117|Diapositivo – / –
+118|Mais formal
+119|Reescreve o texto de forma mais simpática e calorosa, sem o tornar mais longo.
+120|Reescreve o texto num tom profissional e formal.
+121|Livre – fale comigo 🙂
+122|Mais simpático
+123|Resolvido
+124|Dispositivo
+125|Dispositivo:
+126|Guardado:
+127|Trovoada
+128|Sabia
+129|Devolve o texto sem alterações e acrescenta 5 hashtags adequadas numa nova linha.
+130|Deslizar
+131|Sino
+132|Trabalho escrito
+133|Mascote
+134|Claro
+135|Total de hoje
+136|Hehe ♥
+137|Hã?!
+138|Respondo até amanhã.
+139|Interno
+140|JÁ!
+141|BOA!!
+142|Sim
+143|Reiniciar agora
+144|Agora:
+145|Erro de IA:
+146|Texto IA
+147|Cartões
+148|Nenhum dispositivo de saída
+149|Nenhum conteúdo válido.
+150|Sem prazos – toque para os introduzir nas definições (\"Deadlines\").
+151|Nenhuma resposta recebida
+152|Nenhuma saída de áudio disponível
+153|Cotações indisponíveis
+154|Sem notas neste diapositivo.
+155|Não há mais compromissos hoje 🎉
+156|Copie algo com Ctrl+C – os seus últimos textos, ligações e imagens aparecem aqui. Tocar = colar, premir longamente = fixar.
+157|Copiar
+158|Corrige a ortografia, a gramática e a pontuação. Não alteres mais nada.
+159|Corrigir
+160|Cripto:
+161|Cliente A
+162|Cliente B
+163|Cotações
+164|Encurta bastante o texto, mantendo a mensagem principal e o tom.
+165|Encurtar
+166|A carregar cotações …
+167|A carregar meteorologia …
+168|Ponha um ou mais dedos na barra e deslize – como uma fita Moog.
+169|Escrita ao vivo
+170|Erro de loopback 0x
+171|Vamos lá!
+172|Nív. 2: Laço
+173|Nív. 3: Óculos de sol
+174|Nív. 4: Coroa
+175|MacBook Pro com T1 (2016/17)
+176|MacBook Pro com T2 (2018–2020)
+177|Transforma isto numa publicação cativante para LinkedIn/Instagram, com um gancho na primeira linha e emojis adequados.
+178|Marketing e criatividade
+179|Seleção
+180|Passe o rato sobre uma cor → toque na amostra = copiar HEX. Ou deslize um dedo aqui = recolher uma linha do ecrã.
+181|Nível máximo!
+182|Máximo
+183|Reuniões, apresentações, registo de tempo, cotações
+184|Mais!
+185|Meta desc.
+186|Cumprimentos
+187|Micro ligado
+188|Microfone ligado
+189|Microfone desativado
+190|Iniciar com o Windows
+191|Com os melhores cumprimentos\n
+192|Apontamentos
+193|Meio-dia
+194|Nham!
+195|Modo
+196|Nevoeiro
+197|Não
+198|As novas notificações do Windows passam aqui – incluindo WhatsApp e afins do telemóvel se a \"Ligação ao Telemóvel\" estiver ativa.
+199|Não guardado – o ficheiro de definições é inválido e não será substituído. Corrija-o e escolha «Recarregar definições».
+200|Chuvisco
+201|Outra vez
+202|Outra vez?
+203|Notas
+204|Próximo acessório:
+205|Sem modo de teste
+206|Local \"
+207|Tem tempo para uma chamada curta esta semana? Estou disponível de terça a quinta.
+208|Pausa
+209|Pausa de
+210|Fim da pausa – vamos lá!
+211|Jogos de pausa
+212|Em pausa
+213|Pomodoro concluído!
+214|Pomodoro reposto
+215|Perfil
+216|Perfil:
+217|Apresentação
+218|Fonte
+219|Fonte:
+220|Teste de reação
+221|Quadrada
+222|Tempo de fala:
+223|Chuva
+224|Recorde
+225|Semáforo de silêncio
+226|Corredor (Espaço)
+227|Seguimento
+228|Título SEO
+229|Texto nítido (seminegrito)
+230|Aguaceiros
+231|Fechar
+232|Neve
+233|Aguaceiros de neve
+234|Deslocamento
+235|Secure Boot desativado
+236|Falha no envio (erro
+237|Assinatura
+238|Seno
+239|Escala
+240|Assim fica uma notificação na Touch Bar 👋
+241|Publicação social
+242|Espelho
+243|Os jogos ficam disponíveis na pausa do Pomodoro 🙂 – inicie um Pomodoro no modo Foco e depois ficam livres.
+244|Jogar
+245|O idioma será aplicado no próximo arranque do BarX. Reiniciar agora?
+246|Suspensão – tempo intermédio não contado
+247|Inicie uma apresentação do PowerPoint (F5) – diapositivos, notas e controlos aparecem aqui. ◀ ▶ também funcionam em navegadores e PDF.
+248|Inicia automaticamente quando o Teams, Zoom e afins usam o microfone.
+249|Menu Iniciar, atalho no ambiente de trabalho, inicia com o Windows
+250|Tópicos
+251|Estudos
+252|Dente de serra
+253|Dia
+254|Objetivo diário atingido:
+255|Objetivo diário:
+256|Chamada de equipa
+257|Teleponto: as notas do orador aparecem aqui durante a apresentação.
+258|Compromisso
+259|Introduza compromissos em \"DayEvents\" (o Outlook é lido automaticamente)
+260|Textos rápidos
+261|Iniciar temporizador
+262|Temporizador reposto
+263|Escreva em qualquer lado – cada tecla lança uma faísca logo acima. Espaço = onda, Enter = foguete, toque = fogo de artifício.
+264|Tocar = mostrar resposta
+265|Toque para começar
+266|Touch Bar ativa como ecrã
+267|A Touch Bar precisa do controlador gratuito (com modo de teste)
+268|Configurar a Touch Bar
+269|Configurar a Touch Bar …
+270|Touch Bar encontrada, mas não foi possível abri-la (erro
+271|Touch Bar no modo de teclas F (Boot Camp) – o toque funciona após instalar o controlador
+272|A Touch Bar funciona com o controlador padrão do Windows (WinUSB)
+273|Touch Bar ligada
+274|Toque ativo (
+275|Toque indisponível (erro
+276|Espelhar o toque (se esquerda/direita estiverem trocadas)
+277|Ecrã da Touch Bar (DFRDisplayKm) não encontrado
+278|Remover a configuração da Touch Bar? Após reiniciar, a Touch Bar volta a mostrar as teclas F normais do Boot Camp.
+279|Brilho da Touch Bar
+280|Reinstalar e reatribuir o controlador da Touch Bar?\n(Ajuda se a barra ficar preta.)
+281|Reatribuir controlador da Touch Bar …
+282|Digitalizador tátil não encontrado
+283|Erro de toque:
+284|Controlador
+285|Remover controlador (voltar às teclas F) …
+286|Controlador instalado e ativo!
+287|Controlador instalado. Reinicie agora – depois a Touch Bar fica ativa (se continuar preta: reinicie uma segunda vez).
+288|Reatribuir controlador
+289|Reatribuir controlador ou reiniciar
+290|Controlador não encontrado
+291|Falta um ficheiro do controlador no programa:
+292|Alterado. Reiniciar agora?
+293|Ups!
+294|Descartar
+295|Obrigado pela sua mensagem!
+296|Talvez
+297|Aula
+298|Mostrar pré-visualização
+299|Introdução
+300|Espere pelo verde …
+301|Formação contínua
+302|Meteorologia
+303|Meteorologia indisponível:
+304|Iupi!
+305|Bem-vindo ao BarX 👋\nEscolha um perfil – ele decide que modos aparecem na sua Touch Bar.\nPode alterá-lo a qualquer momento com o botão Modo.
+306|O Windows indica o erro 0x
+307|Modo de teste do Windows
+308|Não foi possível ativar o modo de teste do Windows (Secure Boot desativado?).
+309|Aplica-se no próximo arranque do BarX.
+310|Para que usa\na Touch Bar?
+311|Caracteres
+312|Caracteres e emojis
+313|caracteres ·
+314|Contador de caracteres
+315|Relógio a correr – os marcadores incluem agora o tempo de gravação
+316|Registo de tempo
+317|Registo de tempo parado
+318|Citação «»
+319|Citar
+320|Cedo demais! Toque outra vez
+321|De volta ao trabalho? :(
+322|Área de transferência
+323|A área de transferência está ocupada
+324|Área de transferência, textos rápidos, caracteres, deslocamento
+325|Contar
+326|\" não encontrado – altere nas definições (City)
+327|\n--\nNome Apelido\nCargo | Empresa\nTel. +351 000 000 000
+328|\nO ficheiro anterior não foi alterado.
+329|\nNormalmente o Secure Boot ainda está ativo (Utilitário de Segurança de Arranque → «Sem segurança»).
+330|\nDesativar o Secure Boot: reinicie o Mac com Cmd+R premido → Utilitários → Utilitário de Segurança de Arranque → «Sem segurança».
+331|\n\nO BarX usa por agora valores predefinidos e NÃO vai substituir o seu ficheiro. Corrija-o e escolha «Recarregar definições». Cópia:\n
+332|\n\nFoi carregada a última cópia de segurança válida. O seu ficheiro inválido está aqui:\n
+333|\n\nAbrir agora o ficheiro de definições?
+334|\n\nTentar novamente?
+335|automático · foco ativo
+336|automático · em chamada
+337|bcdedit indica o erro
+338|pode ficar ativo
+339|concluído – o BarX desenha diretamente na barra
+340|segue após a configuração
+341|feliz
+342|OK
+343|sem chamada
+344|sem Touch Bar
+345|parcialmente nublado
+346|tem de estar desativado no Utilitário de Segurança de Arranque (ver abaixo)
+347|não determinável – verificado após reiniciar
+348|faltam
+349|só necessário se a alternativa for usada
+350|pnputil indica o erro
+351|será ativado (necessário para o controlador gratuito)
+352|será copiado para
+353|só ativado se não funcionar sem modo de teste
+354|primeiro sem modo de teste – modo de teste só como alternativa
+355|{0:N0} / {1:N0} palavras hoje
+356|Traduz o texto para alemão.
+357|Traduz o texto para inglês.
+358|excedido em
+359|← deslize para percorrer →
+360|→ alemão
+361|→ inglês
+362|● Iniciar aula
+363|⚠ Definições não guardadas
+364|✅ Concluído
+365|✨ Colado
+366|✨ Concluído – toque em «Colar»
+367|❓ Perguntar
+368|❗ Importante para o exame
+369|⭐ Importante
+370|🎺 Fanfarra
+371|👏 Aplausos
+372|📌 Lembrar
+373|🔁 Rever
+374|🔔 Certo
+375|🕒 Hora
+376|🥁 Rufar de tambores
+377|Introduzir chave de IA (chave API) …
+378|Introduza a sua chave API da Anthropic. É guardada encriptada para a sua conta Windows (DPAPI).
+379|Guardar
+380|Cancelar
+381|Remover chave
+382|Chave API guardada (encriptada)
+383|Chave API removida
+384|Não foi possível desencriptar a chave API – introduza-a novamente.
+385|Idioma

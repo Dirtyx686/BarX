@@ -1,0 +1,386 @@
+0|·   Rekord
+1|·  Profil:
+2|· do
+3|(automaticky)
+4|prstov)
+5|kartičiek
+6|značka nastavená
+7|min
+8|min prestávka – dáš si hru?
+9|bodov chytených!
+10|bodov – medzerník/ťuk na reštart
+11|h
+12|dní
+13|
+14|slov
+15|slov! 🎉
+16|pri priraďovaní (Touch Bar
+17|voľno
+18|chytených – ťukni na nové kolo
+19|uložené
+20|skopírované
+21|beží
+22|min zistené – nezapočítané
+23|pozastavené
+24|vynulované
+25|· XP za slová, Pomodorá a hladkanie
+26|· ťukni na prepnutie
+27|– blesk! ⚡
+28|(Autor et al., rok)
+29|(Autor, rok)
+30|(Autor, rok, s. )
+31|(tamže, s. )
+32|(porov. Autor, rok, s. )
+33|Termíny
+34|Hlasovanie
+35|Hlasovanie vynulované
+36|Žiadosť správcu zamietnutá – bez práv správcu nemožno ovládač nainštalovať.
+37|Aktualizujem …
+38|Všetky režimy odomknuté
+39|Všetko
+40|Nastaviť všetko
+41|Ďalej:
+42|Semafor: automaticky
+43|Pripnuté
+44|Zvuk nie je k dispozícii
+45|Automaticky: Stretnutie
+46|Automaticky: Prezentácia
+47|Au!
+48|Stĺpce
+49|BarX rozpozná tvoje zariadenie a nastaví len to, čo treba (ovládač je súčasťou).\nŽiadosť správcu potvrdíš najviac raz.
+50|Nainštalovať BarX
+51|BarX nainštalovaný
+52|BarX je nainštalovaný. Bez Touch Bar ukazuje okno náhľadu lištu na obrazovke.
+53|BarX beží
+54|BarX už beží (ikona vpravo dole na paneli úloh).
+55|BarX beží v režime náhľadu – bez ovládača a testovacieho režimu
+56|BarX – Nastavenia
+57|BarX – Nastaviť Touch Bar
+58|BarX – Touch Bar pre Windows
+59|BarX – Náhľad Touch Bar
+60|BarX – Na čo používaš Touch Bar?
+61|BarX – neuložené
+62|Textový blok zmazaný
+63|Ohňostroj do rytmu
+64|Ukončiť
+65|Oznámenia
+66|Obrázok
+67|Obrázky nemožno pripnúť
+68|Zadaj kľúč API v nastaveniach (AnthropicKey)
+69|Nerušiť
+70|Len ak je to rýchle
+71|Claude píše:
+72|Odpočet prepočítaný
+73|Ďakujem
+74|Balík ovládača je stále registrovaný vo Windows (pnputil /enum-drivers).
+75|Tvoj podiel reči
+76|Ovládač sa nepodarilo priradiť k Touch Bar.
+77|Ovládač sa nepodarilo pridať do Windows.
+78|Súbor je prázdny.
+79|Súbor nastavení je chybný:\n
+80|Touch Bar (T1) bez testovacieho režimu nereaguje.\n\nPrepnúť na záložné riešenie s ovládačom + testovacím režimom? (Potom reštartovať.)
+81|Súbory ovládača sa nepodarilo rozbaliť.
+82|Hovoríš už 3 minúty v kuse – čo tak položiť skupine otázku?
+83|Hovoríš – ale máš stlmený mikrofón!
+84|Vložiť
+85|Vložiť (iné okno!)
+86|Nastavenie zlyhalo.
+87|Upraviť nastavenia …
+88|Nastavenia načítané
+89|Nastavenia sa nepodarilo uložiť (súbor zamknutý?):
+90|Nastavenia sa nepodarilo uložiť:
+91|Znova načítať nastavenia
+92|Emoji, počítadlo znakov, kvapkadlo, sociálne siete
+93|Koniec:
+94|Odstránenie zlyhalo.
+95|Odstránené. Reštartovať teraz?
+96|Hotovo – Touch Bar je aktívny.
+97|Hotovo. Reštartovať teraz?
+98|Skúsiť znova
+99|Najprv označ text
+100|Najprv označ text, potom ťukni na +
+101|Najprv označ text, potom ťukni na akciu
+102|Klávesy F (ťuk na esc = späť)
+103|Klávesy F vypnuté
+104|Chyť bodku
+105|Kvapkadlo
+106|Sýtosť ×
+107|Zhrň text ako krátky zoznam odrážok (riadky začínajúce •).
+108|Chyba
+109|Chyba:
+110|Ohňostroj
+111|Ohňostroj, miláčik, syntetizátor, Ambilight, hudba
+112|Podržať Fn
+113|Sústredenie
+114|Spustiť sústredenie
+115|Sústredenie, poznámky z prednášky, kartičky, termíny, citácie
+116|Snímka {0} / {1}
+117|Snímka – / –
+118|Formálnejšie
+119|Prepíš text vľúdnejšie a srdečnejšie bez toho, aby bol dlhší.
+120|Prepíš text profesionálnym, formálnym obchodným tónom.
+121|Voľno – osloví ma 🙂
+122|Vľúdnejšie
+123|Vyriešené
+124|Zariadenie
+125|Zariadenie:
+126|Uložené:
+127|Búrka
+128|Vedel som
+129|Vráť text bez zmeny a na nový riadok pridaj 5 vhodných hashtagov.
+130|Kĺzanie
+131|Zvonček
+132|Seminárka
+133|Miláčik
+134|Jasné
+135|Dnes spolu
+136|Hihi ♥
+137|Čože?!
+138|Ozvem sa najneskôr zajtra.
+139|Interné
+140|TERAZ!
+141|JUPÍ!!
+142|Áno
+143|Reštartovať teraz
+144|Teraz:
+145|Chyba AI:
+146|Text AI
+147|Kartičky
+148|Žiadne výstupné zariadenie
+149|Žiadny platný obsah.
+150|Žiadne termíny – ťukni a zadaj ich v nastaveniach (\"Deadlines\").
+151|Žiadna odpoveď
+152|Žiadny zvukový výstup
+153|Kurzy nedostupné
+154|K tejto snímke nie sú poznámky.
+155|Dnes už žiadne stretnutia 🎉
+156|Skopíruj niečo cez Ctrl+C – tvoje posledné texty, odkazy a obrázky sa objavia tu. Ťuk = vložiť, podržať = pripnúť.
+157|Kopírovať
+158|Oprav pravopis, gramatiku a interpunkciu. Nič iné nemeň.
+159|Opraviť
+160|Krypto:
+161|Zákazník A
+162|Zákazník B
+163|Kurzy
+164|Text výrazne skráť, zachovaj hlavné posolstvo aj tón.
+165|Skrátiť
+166|Načítavam kurzy …
+167|Načítavam počasie …
+168|Polož na lištu jeden alebo viac prstov a kĺž – ako Moog ribbon.
+169|Živé písanie
+170|Chyba loopbacku 0x
+171|Ideme na to!
+172|Úr. 2: Mašľa
+173|Úr. 3: Slnečné okuliare
+174|Úr. 4: Koruna
+175|MacBook Pro s T1 (2016/17)
+176|MacBook Pro s T2 (2018–2020)
+177|Sprav z toho pútavý príspevok na LinkedIn/Instagram s háčikom v prvom riadku a vhodnými emoji.
+178|Marketing a kreativita
+179|Výber
+180|Prejdi myšou na farbu → ťukni na vzorku = kopírovať HEX. Alebo tu potiahni prstom = snímať riadok obrazovky.
+181|Max. úroveň!
+182|Maximálny
+183|Stretnutia, prezentácie, evidencia času, kurzy
+184|Ešte!
+185|Meta popis
+186|Pozdravujem
+187|Mikrofón zap.
+188|Mikrofón zapnutý
+189|Mikrofón stlmený
+190|Spúšťať s Windows
+191|S pozdravom\n
+192|Poznámky z prednášky
+193|Obed
+194|Mňam!
+195|Režim
+196|Hmla
+197|Nie
+198|Tu bežia nové oznámenia Windows – aj WhatsApp a ďalšie z telefónu, keď je pripojené \"Prepojenie s telefónom\".
+199|Neuložené – súbor nastavení je chybný a nebude prepísaný. Oprav ho a zvoľ „Znova načítať nastavenia“.
+200|Mrholenie
+201|Znova
+202|Znova?
+203|Poznámky
+204|Ďalší doplnok:
+205|Bez testovacieho režimu
+206|Miesto \"
+207|Máš tento týždeň čas na krátky hovor? Vyhovuje mi utorok až štvrtok.
+208|Prestávka
+209|Prestávka
+210|Prestávka skončila – ideme ďalej!
+211|Hry na prestávku
+212|Pozastavené
+213|Pomodoro dokončené!
+214|Pomodoro vynulované
+215|Profil
+216|Profil:
+217|Prezentácia
+218|Zdroj
+219|Zdroj:
+220|Test reakcie
+221|Obdĺžnik
+222|Čas reči:
+223|Dážď
+224|Rekord
+225|Svetlo pokoja
+226|Bežec (medzerník)
+227|Follow-up
+228|Titulok SEO
+229|Ostrý text (polotučné)
+230|Prehánky
+231|Zavrieť
+232|Sneh
+233|Snehové prehánky
+234|Posúvanie
+235|Secure Boot vypnutý
+236|Odoslanie zlyhalo (chyba
+237|Podpis
+238|Sínus
+239|Stupnica
+240|Takto vyzerá oznámenie na Touch Bar 👋
+241|Príspevok
+242|Zrkadlo
+243|Hry sa odomknú počas prestávky Pomodora 🙂 – spusti Pomodoro v režime Sústredenie, potom sú voľné.
+244|Hrať
+245|Jazyk sa použije pri ďalšom spustení BarX. Reštartovať teraz?
+246|Režim spánku – čas medzitým nezapočítaný
+247|Spusti prezentáciu PowerPoint (F5) – snímky, poznámky a ovládanie sa objavia tu. ◀ ▶ fungujú aj v prehliadačoch a PDF.
+248|Spustí sa automaticky, keď Teams, Zoom a spol. použijú mikrofón.
+249|Ponuka Štart, odkaz na ploche, spúšťa sa s Windows
+250|Odrážky
+251|Štúdium
+252|Píla
+253|Deň
+254|Denný cieľ splnený:
+255|Denný cieľ:
+256|Tímový hovor
+257|Teleprompter: poznámky rečníka sa tu zobrazujú počas prezentácie.
+258|Stretnutie
+259|Stretnutia zadaj do \"DayEvents\" (Outlook sa číta automaticky)
+260|Textové bloky
+261|Spustiť časovač
+262|Časovač vynulovaný
+263|Píš kdekoľvek – každá klávesa vykreše iskru priamo nad sebou. Medzerník = vlna, Enter = raketa, dotyk = ohňostroj.
+264|Ťuk = ukázať odpoveď
+265|Ťukni na štart
+266|Touch Bar aktívny ako displej
+267|Touch Bar potrebuje bezplatný ovládač (s testovacím režimom)
+268|Nastaviť Touch Bar
+269|Nastaviť Touch Bar …
+270|Touch Bar nájdený, ale nedá sa otvoriť (chyba
+271|Touch Bar v režime klávesov F (Boot Camp) – dotyk funguje po inštalácii ovládača
+272|Touch Bar beží cez štandardný ovládač Windows (WinUSB)
+273|Touch Bar pripojený
+274|Dotyk aktívny (
+275|Dotyk nie je k dispozícii (chyba
+276|Zrkadliť dotyk (ak sú ľavá/pravá prehodené)
+277|Displej Touch Bar (DFRDisplayKm) sa nenašiel
+278|Odstrániť nastavenie Touch Bar? Po reštarte Touch Bar opäť ukáže bežné klávesy F z Boot Campu.
+279|Jas Touch Bar
+280|Preinštalovať a znova priradiť ovládač Touch Bar?\n(Pomôže, keď lišta ostane čierna.)
+281|Znova priradiť ovládač Touch Bar …
+282|Dotykový digitalizér sa nenašiel
+283|Chyba dotyku:
+284|Ovládač
+285|Odstrániť ovládač (späť na klávesy F) …
+286|Ovládač nainštalovaný a aktívny!
+287|Ovládač nainštalovaný. Teraz reštartuj – potom bude Touch Bar aktívny (ak ostane čierny: reštartuj druhýkrát).
+288|Znova priradiť ovládač
+289|Znova priradiť ovládač alebo reštartovať
+290|Ovládač sa nenašiel
+291|V programe chýba súbor ovládača:
+292|Prepnuté. Reštartovať teraz?
+293|Ups!
+294|Zahodiť
+295|Ďakujem za správu!
+296|Možno
+297|Prednáška
+298|Zobraziť náhľad
+299|Úvod
+300|Počkaj na zelenú …
+301|Ďalšie vzdelávanie
+302|Počasie
+303|Počasie nedostupné:
+304|Juchú!
+305|Vitaj v BarX 👋\nVyber profil – určuje, ktoré režimy sa objavia na Touch Bar.\nZmeniť ho môžeš kedykoľvek tlačidlom Režim.
+306|Windows hlási chybu 0x
+307|Testovací režim Windows
+308|Testovací režim Windows sa nepodarilo zapnúť (je Secure Boot vypnutý?).
+309|Prejaví sa pri ďalšom spustení BarX.
+310|Na čo používaš\nTouch Bar?
+311|Znaky
+312|Znaky a emoji
+313|znakov ·
+314|Počítadlo znakov
+315|Hodiny bežia – značky teraz obsahujú čas nahrávky
+316|Evidencia času
+317|Evidencia času zastavená
+318|Citát „“
+319|Citovať
+320|Príliš skoro! Ťukni znova
+321|Späť do práce? :(
+322|Schránka
+323|Schránka je práve obsadená
+324|Schránka, textové bloky, znaky, posúvanie
+325|Počítať
+326|\" sa nenašlo – zmeň v nastaveniach (City)
+327|\n--\nMeno Priezvisko\nPozícia | Firma\nTel. +421 000 000 000
+328|\nPredchádzajúci súbor zostal nezmenený.
+329|\nVäčšinou je Secure Boot ešte zapnutý (Utilita Zabezpečenie spúšťania → „Bez zabezpečenia“).
+330|\nVypnutie Secure Boot: reštartuj Mac s podržaným Cmd+R → Utility → Utilita Zabezpečenie spúšťania → „Bez zabezpečenia“.
+331|\n\nBarX zatiaľ používa predvolené hodnoty a tvoj súbor NEPREPÍŠE. Oprav ho a zvoľ „Znova načítať nastavenia“. Kópia:\n
+332|\n\nNačítala sa posledná funkčná záloha. Tvoj chybný súbor je tu:\n
+333|\n\nOtvoriť teraz súbor nastavení?
+334|\n\nSkúsiť znova?
+335|automaticky · sústredenie beží
+336|automaticky · v hovore
+337|bcdedit hlási chybu
+338|môže ostať zapnutý
+339|hotovo – BarX kreslí priamo na lištu
+340|nasleduje po nastavení
+341|spokojný
+342|OK
+343|žiadny hovor
+344|žiadny Touch Bar
+345|polojasno
+346|musí byť vypnutý v Utilite Zabezpečenie spúšťania (pozri nižšie)
+347|nedá sa zistiť – overí sa po reštarte
+348|zostáva
+349|potrebné len pri záložnom riešení
+350|pnputil hlási chybu
+351|bude zapnutý (potrebný pre bezplatný ovládač)
+352|bude skopírovaný do
+353|zapne sa len vtedy, ak to bez testovacieho režimu nejde
+354|najprv bez testovacieho režimu – testovací režim len ako záloha
+355|{0:N0} / {1:N0} slov dnes
+356|Prelož text do nemčiny.
+357|Prelož text do angličtiny.
+358|prekročené o
+359|← potiahni na posúvanie →
+360|→ nemčina
+361|→ angličtina
+362|● Spustiť prednášku
+363|⚠ Nastavenia neuložené
+364|✅ Hotovo
+365|✨ Vložené
+366|✨ Hotovo – ťukni na „Vložiť“
+367|❓ Opýtať sa
+368|❗ Na skúšku
+369|⭐ Dôležité
+370|🎺 Fanfára
+371|👏 Potlesk
+372|📌 Zapamätať
+373|🔁 Zopakovať
+374|🔔 Správne
+375|🕒 Čas
+376|🥁 Vírenie bubnov
+377|Zadať kľúč AI (kľúč API) …
+378|Zadaj svoj kľúč API Anthropic. Uloží sa šifrovane pre tvoj účet Windows (DPAPI).
+379|Uložiť
+380|Zrušiť
+381|Odstrániť kľúč
+382|Kľúč API uložený (šifrovane)
+383|Kľúč API odstránený
+384|Kľúč API sa nepodarilo dešifrovať – zadaj ho znova.
+385|Jazyk

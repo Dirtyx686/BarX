@@ -1,19 +1,8 @@
-# BarX Beta V4.5 – your Touch Bar on Windows
+# BarX Beta V4.6 for Windows / Boot Camp
 
-Ubuntu 24.04 is also supported. Native Linux installation and usage are documented in the [Ubuntu guide](Ubuntu/README.en.md). The following driver and Boot Camp instructions apply to Windows.
+This guide covers Windows setup on Intel MacBook Pro models with a Touch Bar. For the native Ubuntu 0.2.2 edition, follow the [Ubuntu guide](Ubuntu/README.en.md).
 
-
-## New in Beta V4.5: community update for all supported models
-
-- **Expandable control strip:** Up to three configurable quick actions and an expand button stay on the right. Access screen brightness, keyboard backlight, volume and media beside your current mode. The strip is optional.
-- **Less crowded navigation:** The mode picker starts with favorites. **All modes** opens the full list; edit favorites from the tray menu.
-- **Piano:** Two octaves with white and black keys, octave controls, sustain and an original locally generated sound. BarX now has **31 modes**.
-- **MIDI for Piano, Synth and DJ:** Choose MIDI output and input in the tray menu. Piano and Synth send and receive notes; DJ sends pads/controllers and receives sampler notes, crossfader and filter values. Incoming data is never echoed back. Virtual MIDI ports can connect BarX to DAWs such as Ableton Live or FL Studio; see the guide.
-- **Dim screen and keyboard:** Separate minus/plus controls in the expanded strip. Screen brightness requires a Windows brightness provider; keyboard backlight requires the matching Apple T2 HID interface. Unsupported devices display a message.
-- **Persistent media controls:** Previous, play/pause, next, ±10 seconds and a seek bar with timestamps remain beside Piano, Visualizer or another mode. Titles and timelines use Windows media sessions. Seeking is available only when the player permits it.
-- **Previous features included:** Hide Escape, Fn access, 2008/2170-pixel output and display logging remain included. Existing BarX branding and own app icon are preserved.
-
-**Verification:** Windows build, 123 community checks and the previous display/Escape regression checks passed (250,852 checks in total). Embedded driver resources and the original icon were compared; all 31 modes were rendered. A MacBookPro16,4 user reported a working Touch Bar display after the previous update. New DAW routing, physical brightness changes and media control in individual players have not been comprehensively hardware-tested. T1/WinUSB remains experimental. New control text is available in DE/EN; other languages partly fall back to English.
+V4.6 adds two Piano dials for octave span and key width and fixes MIDI output selection and note delivery after a cable reconnects. [Bilingual release notes](docs/releases/v4.6.md)
 
 ## Using the control strip, favorites, music and brightness
 
@@ -25,16 +14,32 @@ Tap **‹** on the right to expand, **›** to collapse. **Media/System** switch
 
 ### Piano, Synth and MIDI
 
-Piano offers two octaves. Play white keys in the lower part and black keys in the upper part; sliding changes notes. **−/+** shifts the octave; **Sustain** holds notes. Synth retains its ribbon controls. The **MIDI / Instruments** menu offers output, input, channel, local sound and **All notes off (Panic)**. Local instrument sounds also work without a MIDI port. No API key is required.
+Open **Mode → Piano**. The default keyboard shows two octaves starting at C3. Play the black keys near the top and the white keys below. Slide to change pitch, use several fingers for chords, or tap **Sustain** to hold notes.
 
-To connect a DAW:
+| Control | Gesture and result |
+| --- | --- |
+| **Octaves** | Tap the left or right half, or drag horizontally, to show 1–10 octaves in whole-octave steps. |
+| **Key width** | Tap or drag right for wider keys and left for narrower keys. Each step changes the visible range by one white key, within the 7–70 white-key limits. |
+| **‹ / ›** | Move the keyboard down or up an octave, as far as the MIDI note range allows. |
 
-1. Provide a Windows MIDI port, for example through a separately installed virtual MIDI port provider such as [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). BarX does not install another MIDI driver. Check the provider's compatibility with your Windows version; keep it running while its ports are needed.
-2. Create a port such as **BarX Out**. Select **MIDI output → BarX Out** in BarX; enable the same port as an input in Ableton Live or FL Studio and route it to an instrument. Piano/Synth use the selected channel (default 1), default velocity 100. `MidiVelocity` in settings accepts 1–127.
-3. Optionally create a **second** port such as **BarX In** for the opposite direction. Route the DAW output to it and select it as BarX **MIDI input**. Piano/Synth receive on the selected channel; DJ uses channels 1–4 for decks A–D and channel 1 for the crossfader. Input is disabled by default. Keep input and output separate and avoid DAW MIDI-thru loops.
-4. Disable **Play local instrument sound** when using a DAW instrument. Use **All notes off (Panic)** for hanging notes. Mode/port changes and cancelled touch gestures stop BarX notes.
+BarX saves the width and position when you finish adjusting them. A note you hold while another finger adjusts the view keeps its pitch until you slide or release the playing finger. The ribbon synth uses its own controls. Piano and Synth can play their local sounds independently of the MIDI connection.
 
-DJ retains its keyboard mappings. An existing MIDI port preference in `dj-tasten.txt` remains a fallback under **Automatic** after opening DJ; an explicit choice in the MIDI menu takes precedence. MIDI is used for actions without a keyboard binding; BarX sampler pads also send MIDI when local sound is enabled. Sampler notes and controller numbers are described in `dj-tasten.txt` and its MIDI section. DAW mapping is still required; no Ableton or FL Studio project is bundled.
+![Piano playing with adjustable range and key width](docs/images/v46-piano-en.png)
+
+#### Connect Piano to Ableton Live
+
+1. Start a virtual MIDI cable provider compatible with your Windows version, such as loopMIDI, and create **BarX Out**. Keep the provider running during the session. [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
+2. Right-click the BarX tray icon and open **MIDI / Instruments → MIDI output → BarX Out**. The status shows the opened output name. **Automatic** prefers a named BarX output and asks you to choose when several routes have equal priority. Reopen this menu after creating or reconnecting a port to refresh the list.
+3. In Live, open **Settings → Link, Tempo & MIDI** and enable **Track** for the **BarX Out** input. Load an instrument on a MIDI track, choose **BarX Out** under **MIDI From** and select **All Channels** or the channel set in BarX (default 1). Choose **Monitor In**, or choose **Auto** and arm the track. Play a key and watch Live’s MIDI input indicator. [Ableton’s MIDI settings](https://help.ableton.com/hc/en-us/articles/209774205-Live-s-MIDI-Settings)
+4. To hear only Live’s instrument, turn off **Play local instrument sound** in BarX. You can reopen the setup instructions from **For DAWs: configure virtual MIDI ports**. For FL Studio or another DAW, enable the same virtual cable as a MIDI input and route it to an instrument in that application.
+
+![WinMM MIDI menu with output selection and connection status](docs/images/v46-midi-en.png)
+
+If the output shows **No MIDI output**, check the provider and select the intended cable. A WinMM error identifies a port that Windows could not open or write to. BarX retries automatically, or you can select the port again to reconnect immediately. Use **All notes off (Panic)** to release sounding notes.
+
+For MIDI in the other direction, create a second cable named **BarX In**. Set it as the DAW output and the BarX **MIDI input**. Input is off by default. Piano and Synth receive on the selected channel and do not echo incoming messages. DJ uses channels 1–4 for decks A–D and channel 1 for the crossfader. The default outgoing velocity is 100. You can set `MidiVelocity` to 1–127 in settings.
+
+DJ keeps its keyboard mappings. In DJ mode, a legacy MIDI output preference from `dj-tasten.txt` is used under **Automatic**. An explicit selection takes precedence. Sampler notes and controller numbers for DAW mapping are listed in that file.
 
 ### Media and brightness
 
@@ -46,9 +51,7 @@ BarX turns the Touch Bar of your MacBook Pro into its own small touch screen on 
 
 BarX speaks all 24 official EU languages and starts in your Windows language (otherwise English). Switch any time: right-click the BarX icon → **Sprache / Language**.
 
-## New in Beta V4.4: update for all supported models
-
-**This update is intended for all models supported by BarX.** The Escape option and diagnostics are available across supported models. V4.4 additionally includes a targeted panel-size correction for the 16-inch models listed below.
+## Escape, display size and diagnostics
 
 - **Hide Escape:** Right-click → **Hide Escape key**. The choice is saved; Mode and content move left. Escape remains visible by default.
 - **Function keys remain available:** Hold Fn or, with Escape hidden, **long-press Mode**; long-press again to return.
@@ -56,22 +59,13 @@ BarX speaks all 24 official EU languages and starts in your Windows language (ot
 - **Selectable resolution:** Right-click → **Touch Bar resolution (DFR)** → Automatic, 2008 × 60 or 2170 × 60. A manual change takes effect after quitting and reopening BarX.
 - **Additional correction for 16-inch models:** The DFR output detects `MacBookPro16,1` and `MacBookPro16,4` and uses **2008 × 60** instead of always sending 2170 × 60 pixels. The complete image is fitted horizontally, preserving the controls at the right edge. The size difference is documented by the [16-inch DFR host](https://github.com/Naozumi520/mbp16-DFRContentHost).
 
-**Verification:** Windows build, embedded driver hashes, both output sizes including the complete right edge, and Escape/touch/settings regression checks passed. The affected MacBookPro16,4 user subsequently reported successful installation and a working Touch Bar display. This is a user report, not comprehensive hardware validation. This DFR fix does not add hardware validation for T1 or the WinUSB path.
+If the display stays black, include the installed BarX version, the preview-window status and `display.log` in your issue report.
 
-If the bar stays black, please report version V4.4, the preview-window status and `display.log`. Do not send a settings file containing an API key.
-
-## New in Beta V4.3: hide the Escape key
-- Right-click the BarX tray icon → **Hide Escape key**. The choice is saved and takes effect immediately, including in the preview window.
-- The Mode button and content move left to use the released space.
-- With Escape hidden, **long-press Mode** to show the function keys; long-press again to return. **Hold Fn** continues to work.
-- Escape remains visible by default, including when loading settings from older versions.
-
-## New in Beta V4: 24 languages and a protected AI key
+## Languages and AI key
 - **All 24 official EU languages:** Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Irish, Italian, Latvian, Lithuanian, Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish.
 - **AI key encrypted:** your Anthropic API key is stored encrypted with Windows DPAPI – only your Windows account can read it. Enter it via right-click → **Enter AI key (API key) …**. A plain-text key entered by hand earlier is converted automatically at startup and also removed from `settings.json.bak` and older copies.
-- **Presentation images corrected:** the AI bar image now correctly says the result is held ready and only applied after **Paste** (or **Copy** / **Discard**).
 
-## New in Beta V3: more reliable and bilingual
+## Setup errors and settings backups
 - **Clear error messages during setup:** if a step fails (test mode, driver, assignment), BarX tells you why and offers **“Try again”** instead of wrongly showing “Done”. Details: `C:\ProgramData\BarX\installation.log` and `letzter-fehler.txt`.
 - **AI text:** the result is no longer pasted automatically – it is held ready: tap **Paste**, **Copy** or **Discard**. If another window became active meanwhile, the button turns orange.
 - **Safe settings:** the previous version is kept as `settings.json.bak`. If `settings.json` is invalid, BarX loads the backup (or defaults) and does **not** overwrite your file – a message shows where the error is. If saving fails, you see a warning on the bar and in Windows.
@@ -88,7 +82,7 @@ If the bar stays black, please report version V4.4, the preview-window status an
 Also: **long-press esc** shows F1–F12; menu item **“Reassign Touch Bar driver …”** if the bar stays black.
 
 ## Installation – one click
-1. Double-click **`BarX-Beta-V4.5-Setup.exe`**. (An older running BarX is closed automatically.)
+1. Double-click [BarX-Beta-V4.6-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.6-beta/BarX-Beta-V4.6-Setup.exe). (An older running BarX is closed automatically.)
 2. In the **“Set up Touch Bar”** window click **“Set up everything”** and confirm the administrator prompt. BarX
    - installs itself to `%LocalAppData%\Programs\BarX` (Start menu, desktop shortcut, starts with Windows),
    - turns on Windows test mode if needed,
@@ -135,6 +129,7 @@ The checklist in the window always shows what's done. Open it again: right-click
 - **Focus** – Pomodoro as a burning fuse, pet “Bit”, daily word goal with fireworks.
 - **Fireworks** – every key sets off a spark right above it. Space = wave, Enter = rocket, touch = fireworks.
 - **Pet** – a Tamagotchi that grows with XP and unlocks bow, sunglasses, crown, aura.
+- **Piano** – adjustable keyboard for playing local sounds and MIDI instruments, with sustain and octave navigation.
 - **Synth** – ribbon instrument, several fingers = chords; scale/glide, 4 sounds, echo.
 - **Ambilight** – the bar takes the colors from the bottom edge of the screen.
 - **Visualizer** – spectrum of the music playing + titles from Spotify/YouTube.
@@ -163,7 +158,7 @@ Right-click the icon → **Edit settings** opens `%AppData%\BarX\settings.json` 
 
 Error log: `%AppData%\BarX\fehler.log`.
 
-## Known in Beta V4
+## Known limitations
 - On **T2 Macs** the free Touch Bar driver isn't signed by Microsoft → **Windows test mode** is required (watermark at the bottom right; some anti-cheat games won't start). The only way without test mode is an official Microsoft signature of the driver.
 - Color emojis are shown in one color on the bar (they are pasted in color).
 - After a cold start the bar occasionally stays black → restart once.

@@ -1,0 +1,386 @@
+   ·   Bestzeit 	   ·   Ennätys 
+  ·  Profil: 	  ·  Profiili: 
+  · bis 	  · asti 
+ (automatisch)	 (automaattinen)
+ Finger)	 sormea)
+ Karten	 korttia
+ Marker gesetzt	 merkintä asetettu
+ Min	 min
+ Min Pause – Lust auf ein Spiel?	 min tauko – pelataanko?
+ Punkte gefangen!	 pistettä napattu!
+ Punkte – Leertaste/Tippen für Neustart	 pistettä – välilyönti/napauta aloittaaksesi alusta
+ Std	 h
+ Tage 	 päivää 
+ Uhr	
+ Wörter	 sanaa
+ Wörter! 🎉	 sanaa! 🎉
+ beim Zuweisen (Touch Bar 	 määritettäessä (Touch Bar 
+ frei	 vapaa
+ gefangen – tippen für neue Runde	 napattu – napauta uutta kierrosta varten
+ gemerkt	 tallennettu
+ kopiert	 kopioitu
+ läuft	 käynnissä
+ min erkannt – nicht gezählt	 min havaittu – ei laskettu
+ pausiert	 keskeytetty
+ zurückgesetzt	 nollattu
+ · XP gibt's für Wörter, Pomodoros & Streicheln	 · XP sanoista, Pomodoroista ja silittelystä
+ · tippen zum Wechseln	 · napauta vaihtaaksesi
+ – Blitz! ⚡	 – salama! ⚡
+(Autor et al., Jahr)	(Kirjoittaja ym., vuosi)
+(Autor, Jahr)	(Kirjoittaja, vuosi)
+(Autor, Jahr, S. )	(Kirjoittaja, vuosi, s. )
+(ebd., S. )	(mt., s. )
+(vgl. Autor, Jahr, S. )	(vrt. Kirjoittaja, vuosi, s. )
+Abgaben	Määräajat
+Abstimmung	Äänestys
+Abstimmung zurückgesetzt	Äänestys nollattu
+Administrator-Abfrage abgelehnt – ohne Admin-Rechte kann der Treiber nicht installiert werden.	Järjestelmänvalvojan pyyntö hylättiin – ilman järjestelmänvalvojan oikeuksia ohjainta ei voi asentaa.
+Aktualisiere …	Päivitetään …
+Alle Modi freigeschaltet	Kaikki tilat avattu
+Alles	Kaikki
+Alles einrichten	Määritä kaikki
+Als Nächstes: 	Seuraavaksi: 
+Ampel: automatisch	Liikennevalo: automaattinen
+Angeheftet	Kiinnitetty
+Audio nicht verfügbar	Ääni ei käytettävissä
+Automatisch: Meeting	Automaattinen: Kokous
+Automatisch: Präsentation	Automaattinen: Esitys
+Autsch! 	Auts! 
+Balken	Palkit
+BarX erkennt dein Gerät und richtet nur ein, was nötig ist (Treiber im Programm enthalten).\nDu bestätigst höchstens einmal die Administrator-Abfrage.	BarX tunnistaa laitteesi ja asentaa vain tarvittavan (ohjain mukana).\nVahvistat järjestelmänvalvojan pyynnön enintään kerran.
+BarX installieren	Asenna BarX
+BarX installiert	BarX asennettu
+BarX ist installiert. Ohne Touch Bar zeigt das Vorschaufenster die Leiste auf dem Bildschirm.	BarX on asennettu. Ilman Touch Baria esikatseluikkuna näyttää palkin näytöllä.
+BarX läuft	BarX on käynnissä
+BarX läuft bereits (Symbol unten rechts in der Taskleiste).	BarX on jo käynnissä (kuvake tehtäväpalkin oikeassa alakulmassa).
+BarX läuft im Vorschau-Modus – kein Treiber, kein Testmodus nötig	BarX toimii esikatselutilassa – ohjainta tai testitilaa ei tarvita
+BarX – Einstellungen	BarX – Asetukset
+BarX – Touch Bar einrichten	BarX – Määritä Touch Bar
+BarX – Touch Bar für Windows	BarX – Touch Bar Windowsille
+BarX – Touch-Bar-Vorschau	BarX – Touch Barin esikatselu
+BarX – Wofür nutzt du deine Touch Bar?	BarX – Mihin käytät Touch Bariasi?
+BarX – nicht gespeichert	BarX – ei tallennettu
+Baustein gelöscht	Tekstilohko poistettu
+Beat-Feuerwerk	Ilotulitus tahdissa
+Beenden	Lopeta
+Benachrichtigungen	Ilmoitukset
+Bild	Kuva
+Bilder kann man nicht anheften	Kuvia ei voi kiinnittää
+Bitte API-Key in den Einstellungen eintragen (AnthropicKey)	Anna API-avain asetuksissa (AnthropicKey)
+Bitte nicht stören	Älä häiritse
+Bitte nur kurz	Vain jos se on nopeaa
+Claude schreibt: 	Claude kirjoittaa: 
+Countdown neu berechnet	Lähtölaskenta laskettu uudelleen
+Danke	Kiitos
+Das Treiberpaket ist noch in Windows registriert (pnputil /enum-drivers).	Ohjainpaketti on yhä rekisteröity Windowsiin (pnputil /enum-drivers).
+Dein Redeanteil	Puheosuutesi
+Der Treiber konnte der Touch Bar nicht zugewiesen werden.	Ohjainta ei voitu määrittää Touch Barille.
+Der Treiber konnte nicht in Windows aufgenommen werden.	Ohjainta ei voitu lisätä Windowsiin.
+Die Datei ist leer.	Tiedosto on tyhjä.
+Die Einstellungsdatei ist fehlerhaft:\n	Asetustiedosto on virheellinen:\n\n
+Die Touch Bar (T1) antwortet ohne Testmodus nicht.\n\nAuf die Ausweichlösung mit Treiber + Testmodus umstellen? (Danach Neustart.)	Touch Bar (T1) ei vastaa ilman testitilaa.\n\nVaihdetaanko vararatkaisuun ohjaimella + testitilalla? (Käynnistä sen jälkeen uudelleen.)
+Die Treiberdateien konnten nicht entpackt werden.	Ohjaintiedostoja ei voitu purkaa.
+Du redest seit 3 Minuten am Stück – Zeit für eine Frage an die Runde?	Olet puhunut 3 minuuttia putkeen – aika kysyä ryhmältä jotain?
+Du redest – bist aber stumm!	Puhut – mutta mikrofonisi on mykistetty!
+Einfügen	Liitä
+Einfügen (anderes Fenster!)	Liitä (eri ikkuna!)
+Einrichtung fehlgeschlagen.	Määritys epäonnistui.
+Einstellungen bearbeiten …	Muokkaa asetuksia …
+Einstellungen geladen	Asetukset ladattu
+Einstellungen konnten nicht gespeichert werden (Datei gesperrt?): 	Asetuksia ei voitu tallentaa (tiedosto lukittu?): 
+Einstellungen konnten nicht gespeichert werden: 	Asetuksia ei voitu tallentaa: 
+Einstellungen neu laden	Lataa asetukset uudelleen
+Emojis, Zeichenzähler, Farbpipette, Social	Emojit, merkkilaskuri, värivalitsin, some
+Ende: 	Loppu: 
+Entfernen fehlgeschlagen.	Poisto epäonnistui.
+Entfernt. Jetzt neu starten?	Poistettu. Käynnistetäänkö uudelleen nyt?
+Erledigt – die Touch Bar ist aktiv.	Valmis – Touch Bar on käytössä.
+Erledigt. Jetzt neu starten?	Valmis. Käynnistetäänkö uudelleen nyt?
+Erneut versuchen	Yritä uudelleen
+Erst Text markieren	Valitse ensin tekstiä
+Erst Text markieren, dann + tippen	Valitse ensin tekstiä ja napauta sitten +
+Erst Text markieren, dann Aktion tippen	Valitse ensin tekstiä ja napauta sitten toimintoa
+F-Tasten (esc tippen = zurück)	F-näppäimet (napauta esc = takaisin)
+F-Tasten aus	F-näppäimet pois
+Fang den Punkt	Nappaa piste
+Farbpipette	Värivalitsin
+Farbsättigung ×	Kylläisyys ×
+Fasse den Text als kurze Stichpunktliste zusammen (Zeilen mit •).	Tiivistä teksti lyhyeksi luetteloksi (rivit alkavat merkillä •).
+Fehler	Virhe
+Fehler: 	Virhe: 
+Feuerwerk	Ilotulitus
+Feuerwerk, Haustier, Synth, Ambilight, Musik	Ilotulitus, lemmikki, syntikka, Ambilight, musiikki
+Fn halten	Pidä Fn painettuna
+Fokus	Keskittyminen
+Fokus starten	Aloita keskittyminen
+Fokus, Mitschrift, Karteikarten, Abgaben, Zitate	Keskittyminen, luentomuistiinpanot, kortit, määräajat, lähteet
+Folie {0} / {1}	Dia {0} / {1}
+Folie – / –	Dia – / –
+Formeller	Muodollisempi
+Formuliere den Text freundlicher und wärmer, ohne ihn länger zu machen.	Kirjoita teksti ystävällisemmäksi ja lämpimämmäksi pidentämättä sitä.
+Formuliere den Text professionell und formell (Business-Ton).	Kirjoita teksti ammattimaiseen, muodolliseen liikekieleen.
+Frei – sprich mich an 🙂	Vapaa – puhu minulle 🙂
+Freundlicher	Ystävällisempi
+Gelöst	Ratkaistu
+Gerät	Laite
+Gerät: 	Laite: 
+Gespeichert: 	Tallennettu: 
+Gewitter	Ukkonen
+Gewusst	Osasin
+Gib den Text unverändert zurück und hänge 5 passende Hashtags in einer neuen Zeile an.	Palauta teksti muuttamattomana ja lisää uudelle riville 5 sopivaa aihetunnistetta.
+Gleiten	Liuku
+Glocke	Kello
+Hausarbeit	Harjoitustyö
+Haustier	Lemmikki
+Hell	Kirkas
+Heute gesamt	Tänään yhteensä
+Hihi ♥	Hihi ♥
+Huch?!	Häh?!
+Ich melde mich bis morgen bei Ihnen zurück.	Palaan asiaan viimeistään huomenna.
+Intern	Sisäinen
+JETZT!	NYT!
+JUHU!!	JEE!!
+Ja	Kyllä
+Jetzt neu starten	Käynnistä uudelleen nyt
+Jetzt: 	Nyt: 
+KI-Fehler: 	Tekoälyvirhe: 
+KI-Text	Tekoälyteksti
+Karteikarten	Kortit
+Kein Ausgabegerät	Ei toistolaitetta
+Kein gültiger Inhalt.	Ei kelvollista sisältöä.
+Keine Abgaben eingetragen – tippen, um sie in den Einstellungen (\"Deadlines\") einzutragen.	Ei määräaikoja – napauta lisätäksesi ne asetuksissa (\"Deadlines\").
+Keine Antwort erhalten	Vastausta ei saatu
+Keine Audioausgabe verfügbar	Äänilähtöä ei ole käytettävissä
+Keine Kurse erreichbar	Kurssit eivät saatavilla
+Keine Sprechernotizen auf dieser Folie.	Tällä dialla ei ole muistiinpanoja.
+Keine weiteren Termine heute 🎉	Ei enää tapaamisia tänään 🎉
+Kopiere etwas mit Strg+C – deine letzten Texte, Links und Bilder landen hier. Antippen = einfügen, lange drücken = anheften.	Kopioi jotain Ctrl+C:llä – viimeisimmät tekstisi, linkkisi ja kuvasi tulevat tänne. Napauta = liitä, pitkä painallus = kiinnitä.
+Kopieren	Kopioi
+Korrigiere Rechtschreibung, Grammatik und Zeichensetzung. Ändere sonst nichts.	Korjaa oikeinkirjoitus, kielioppi ja välimerkit. Älä muuta mitään muuta.
+Korrigieren	Oikolue
+Krypto: 	Krypto: 
+Kunde A	Asiakas A
+Kunde B	Asiakas B
+Kurse	Kurssit
+Kürze den Text deutlich, behalte die Kernaussage und den Ton.	Lyhennä tekstiä selvästi ja säilytä ydinviesti ja sävy.
+Kürzen	Lyhennä
+Lade Kurse …	Ladataan kursseja …
+Lade Wetter …	Ladataan säätä …
+Leg einen oder mehrere Finger auf die Leiste und gleite – wie ein Moog-Ribbon.	Aseta yksi tai useampi sormi palkille ja liu'uta – kuin Moog-ribbon.
+Live tippen	Live-kirjoitus
+Loopback-Fehler 0x	Loopback-virhe 0x
+Los geht's!	Mennään!
+Lv 2: Schleife	Taso 2: Rusetti
+Lv 3: Sonnenbrille	Taso 3: Aurinkolasit
+Lv 4: Krone	Taso 4: Kruunu
+MacBook Pro mit T1 (2016/17)	MacBook Pro ja T1 (2016/17)
+MacBook Pro mit T2 (2018–2020)	MacBook Pro ja T2 (2018–2020)
+Mach daraus einen ansprechenden LinkedIn/Instagram-Post mit Hook in der ersten Zeile und passenden Emojis.	Tee tästä mukaansatempaava LinkedIn/Instagram-julkaisu, jossa on koukku ensimmäisellä rivillä ja sopivat emojit.
+Marketing & Kreativ	Markkinointi & luovuus
+Markierung	Valinta
+Maus über eine Farbe → Farbfeld antippen = HEX kopieren. Oder Finger hier entlangziehen = Bildschirmzeile abtasten.	Vie hiiri värin päälle → napauta näytettä = kopioi HEX. Tai vedä sormella tässä = näytteistä näyttörivi.
+Max-Level!	Maksimitaso!
+Maximal	Maksimi
+Meetings, Präsentationen, Zeiterfassung, Kurse	Kokoukset, esitykset, ajanseuranta, kurssit
+Mehr!	Lisää!
+Meta-Desc.	Metakuvaus
+MfG	Terveisin
+Mikro an	Mikki päällä
+Mikrofon an	Mikrofoni päällä
+Mikrofon stumm	Mikrofoni mykistetty
+Mit Windows starten	Käynnistä Windowsin kanssa
+Mit freundlichen Grüßen\n	Ystävällisin terveisin\n\n
+Mitschrift	Luentomuistiinpanot
+Mittag	Keskipäivä
+Mjam!	Nam!
+Modus	Tila
+Nebel	Sumu
+Nein	Ei
+Neue Windows-Benachrichtigungen laufen hier durch – auch WhatsApp & Co. vom Handy, wenn \"Smartphone-Link\" verbunden ist.	Uudet Windows-ilmoitukset vierivät tässä – myös WhatsApp ym. puhelimesta, kun \"Phone Link\" on yhdistetty.
+Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen.	Ei tallennettu – asetustiedosto on virheellinen eikä sitä korvata. Korjaa se ja valitse ”Lataa asetukset uudelleen”.
+Niesel	Tihkusade
+Nochmal	Uudelleen
+Nochmal?	Uudelleen?
+Notizen	Muistiinpanot
+Nächstes Accessoire: 	Seuraava asuste: 
+Ohne Testmodus	Ilman testitilaa
+Ort \"	Sijainti \"
+Passt Ihnen ein kurzer Call diese Woche? Ich bin Di–Do flexibel.	Onko sinulla tällä viikolla aikaa lyhyelle puhelulle? Minulle sopii tiistaista torstaihin.
+Pause	Tauko
+Pause von 	Tauko 
+Pause vorbei – weiter geht's!	Tauko ohi – jatketaan!
+Pausen-Spiele	Taukopelit
+Pausiert	Keskeytetty
+Pomodoro geschafft! 	Pomodoro valmis! 
+Pomodoro zurückgesetzt	Pomodoro nollattu
+Profil	Profiili
+Profil: 	Profiili: 
+Präsentation	Esitys
+Quelle	Lähde
+Quelle: 	Lähde: 
+Reaktionstest	Reaktiotesti
+Rechteck	Kanttiaalto
+Redezeit: 	Puheaika: 
+Regen	Sade
+Rekord 	Ennätys 
+Ruhe-Ampel	Hiljaisuusvalo
+Runner (Leertaste)	Juoksija (välilyönti)
+Rückmeldung	Seuranta
+SEO-Titel	SEO-otsikko
+Scharfe Schrift (halbfett)	Terävä teksti (puolilihava)
+Schauer	Sadekuuroja
+Schließen	Sulje
+Schnee	Lumi
+Schneeschauer	Lumikuuroja
+Scrollen	Vieritys
+Secure Boot aus	Secure Boot pois
+Senden fehlgeschlagen (Fehler 	Lähetys epäonnistui (virhe 
+Signatur	Allekirjoitus
+Sinus	Sini
+Skala	Asteikko
+So sieht eine Benachrichtigung auf der Touch Bar aus 👋	Tältä ilmoitus näyttää Touch Barilla 👋
+Social Post	Somejulkaisu
+Spiegel	Peilaa
+Spiele gibt's in der Pomodoro-Pause 🙂 – starte im Fokus-Modus einen Pomodoro, danach ist das hier frei.	Pelit avautuvat Pomodoro-tauolla 🙂 – aloita Pomodoro keskittymistilassa, sitten ne ovat vapaina.
+Spielen	Pelaa
+Sprache wird beim nächsten Start übernommen. Jetzt neu starten?	Kieli otetaan käyttöön, kun BarX käynnistyy seuraavan kerran. Käynnistetäänkö uudelleen nyt?
+Standby – Zeit dazwischen nicht gezählt	Lepotila – väliaikaa ei laskettu
+Starte eine PowerPoint-Bildschirmpräsentation (F5) – Folien, Notizen und Steuerung erscheinen hier. ◀ ▶ funktionieren auch in Browser & PDF.	Käynnistä PowerPoint-diaesitys (F5) – diat, muistiinpanot ja ohjaimet näkyvät tässä. ◀ ▶ toimivat myös selaimissa ja PDF-tiedostoissa.
+Startet automatisch, sobald Teams, Zoom & Co. dein Mikro nutzen.	Käynnistyy automaattisesti heti, kun Teams, Zoom ym. käyttävät mikrofonia.
+Startmenü, Desktop-Verknüpfung, startet mit Windows	Käynnistä-valikko, työpöydän pikakuvake, käynnistyy Windowsin kanssa
+Stichpunkte	Luettelo
+Studium	Opiskelu
+Säge	Saha
+Tag	Päivä
+Tagesziel erreicht: 	Päivän tavoite saavutettu: 
+Tagesziel: 	Päivän tavoite: 
+Team-Call	Tiimipuhelu
+Teleprompter: Sprechernotizen erscheinen hier während der Präsentation.	Teleprompteri: puhujan muistiinpanot näkyvät tässä esityksen aikana.
+Termin	Tapaaminen
+Termine unter \"DayEvents\" eintragen (Outlook wird automatisch gelesen)	Lisää tapaamiset kohtaan \"DayEvents\" (Outlook luetaan automaattisesti)
+Textbausteine	Tekstilohkot
+Timer starten	Käynnistä ajastin
+Timer zurückgesetzt	Ajastin nollattu
+Tippe irgendwo – jede Taste zündet einen Funken direkt darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk.	Kirjoita missä vain – jokainen näppäin lennättää kipinän suoraan yläpuolelleen. Välilyönti = aalto, Enter = raketti, kosketus = ilotulitus.
+Tippen = Antwort zeigen	Napauta = näytä vastaus
+Tippen zum Starten	Napauta aloittaaksesi
+Touch Bar als Display aktiv	Touch Bar käytössä näyttönä
+Touch Bar braucht den freien Treiber (mit Testmodus)	Touch Bar tarvitsee ilmaisen ohjaimen (testitilalla)
+Touch Bar einrichten	Määritä Touch Bar
+Touch Bar einrichten …	Määritä Touch Bar …
+Touch Bar gefunden, aber Öffnen fehlgeschlagen (Fehler 	Touch Bar löytyi, mutta avaaminen epäonnistui (virhe 
+Touch Bar im F-Tasten-Modus (Boot Camp) – Touch kommt nach der Treiber-Installation	Touch Bar F-näppäintilassa (Boot Camp) – kosketus toimii ohjaimen asennuksen jälkeen
+Touch Bar läuft über den Windows-Standardtreiber (WinUSB)	Touch Bar toimii Windowsin vakio-ohjaimella (WinUSB)
+Touch Bar verbunden	Touch Bar yhdistetty
+Touch aktiv (	Kosketus käytössä (
+Touch nicht verfügbar (Fehler 	Kosketus ei käytettävissä (virhe 
+Touch spiegeln (falls links/rechts vertauscht)	Peilaa kosketus (jos vasen/oikea ovat vaihtuneet)
+Touch-Bar-Display (DFRDisplayKm) nicht gefunden	Touch Barin näyttöä (DFRDisplayKm) ei löytynyt
+Touch-Bar-Einrichtung entfernen? Nach einem Neustart zeigt die Touch Bar wieder die normalen Boot-Camp-F-Tasten.	Poistetaanko Touch Barin määritys? Uudelleenkäynnistyksen jälkeen Touch Bar näyttää taas tavalliset Boot Camp -F-näppäimet.
+Touch-Bar-Helligkeit	Touch Barin kirkkaus
+Touch-Bar-Treiber neu installieren und zuweisen?\n(Hilft, wenn die Leiste schwarz bleibt.)	Asennetaanko Touch Barin ohjain uudelleen ja määritetäänkö se uudelleen?\n(Auttaa, jos palkki pysyy mustana.)
+Touch-Bar-Treiber neu zuweisen …	Määritä Touch Barin ohjain uudelleen …
+Touch-Digitizer nicht gefunden	Kosketusdigitoijaa ei löytynyt
+Touch-Fehler: 	Kosketusvirhe: 
+Treiber	Ohjain
+Treiber entfernen (zurück zu F-Tasten) …	Poista ohjain (takaisin F-näppäimiin) …
+Treiber installiert und aktiv!	Ohjain asennettu ja käytössä!
+Treiber installiert. Jetzt neu starten – danach ist die Touch Bar aktiv (falls sie schwarz bleibt: ein zweites Mal neu starten).	Ohjain asennettu. Käynnistä nyt uudelleen – sen jälkeen Touch Bar on käytössä (jos se pysyy mustana: käynnistä toisen kerran).
+Treiber neu zuweisen	Määritä ohjain uudelleen
+Treiber neu zuweisen oder neu starten	Määritä ohjain uudelleen tai käynnistä uudelleen
+Treiber nicht gefunden	Ohjainta ei löytynyt
+Treiberdatei fehlt im Programm: 	Ohjelmasta puuttuu ohjaintiedosto: 
+Umgestellt. Jetzt neu starten?	Vaihdettu. Käynnistetäänkö uudelleen nyt?
+Ups!	Hups!
+Verwerfen	Hylkää
+Vielen Dank für Ihre Nachricht! 	Kiitos viestistäsi! 
+Vielleicht	Ehkä
+Vorlesung	Luento
+Vorschau anzeigen	Näytä esikatselu
+Vorstellung	Johdanto
+Warte auf Grün …	Odota vihreää …
+Weiterbildung	Täydennyskoulutus
+Wetter	Sää
+Wetter nicht erreichbar: 	Sää ei saatavilla: 
+Wiiie!	Jee!
+Willkommen bei BarX 👋\nWähle ein Profil – es bestimmt, welche Modi auf deiner Touch Bar erscheinen.\nDu kannst es jederzeit über den Modus-Knopf ändern.	Tervetuloa BarXiin 👋\nValitse profiili – se määrää, mitkä tilat näkyvät Touch Barissa.\nVoit vaihtaa sen milloin tahansa Tila-painikkeella.
+Windows meldet Fehler 0x	Windows ilmoittaa virheen 0x
+Windows-Testmodus	Windowsin testitila
+Windows-Testmodus konnte nicht eingeschaltet werden (Secure Boot aus?).	Windowsin testitilaa ei voitu ottaa käyttöön (onko Secure Boot pois?).
+Wird beim nächsten Start von BarX übernommen.	Tulee voimaan, kun BarX käynnistyy seuraavan kerran.
+Wofür nutzt du\ndie Touch Bar?	Mihin käytät\nTouch Baria?
+Zeichen	Merkit
+Zeichen & Emojis	Merkit & emojit
+Zeichen · 	merkkiä · 
+Zeichenzähler	Merkkilaskuri
+Zeit läuft – Marker enthalten jetzt die Aufnahmezeit	Kello käy – merkinnät sisältävät nyt tallennusajan
+Zeiterfassung	Ajanseuranta
+Zeiterfassung gestoppt	Ajanseuranta pysäytetty
+Zitat „“	Lainaus ””
+Zitieren	Lainaa
+Zu früh! Nochmal tippen	Liian aikaisin! Napauta uudelleen
+Zurück an die Arbeit? :(	Takaisin töihin? :(
+Zwischenablage	Leikepöytä
+Zwischenablage gerade belegt	Leikepöytä on varattu
+Zwischenablage, Textbausteine, Zeichen, Scrollen	Leikepöytä, tekstilohkot, merkit, vieritys
+Zählen	Laske
+\" nicht gefunden – in den Einstellungen (City) ändern	\" ei löytynyt – muuta asetuksissa (City)
+\n--\nVorname Nachname\nPosition | Firma\nTel. +49 000 000000	\n\n--\nEtunimi Sukunimi\nTehtävä | Yritys\nPuh. +358 00 000 0000
+\nDie bisherige Datei ist unverändert.	\n\nAiempi tiedosto on ennallaan.
+\nMeist ist Secure Boot noch an (Startsicherheitsdienstprogramm → „Keine Sicherheit“).	\n\nUseimmiten Secure Boot on vielä päällä (Käynnistyksen suojausapuohjelma → ”Ei suojausta”).
+\nSecure Boot ausschalten: Mac neu starten und Cmd+R halten → Dienstprogramme → Startsicherheitsdienstprogramm → „Keine Sicherheit“.	\n\nPoista Secure Boot käytöstä: käynnistä Mac uudelleen pitäen Cmd+R painettuna → Lisäohjelmat → Käynnistyksen suojausapuohjelma → ”Ei suojausta”.
+\n\nBarX nutzt vorerst Standardwerte und überschreibt deine Datei NICHT. Bitte korrigieren und „Einstellungen neu laden“ wählen. Kopie:\n	\n\n\n\nBarX käyttää toistaiseksi oletusarvoja EIKÄ korvaa tiedostoasi. Korjaa se ja valitse ”Lataa asetukset uudelleen”. Kopio:\n\n
+\n\nDie letzte funktionierende Sicherung wurde geladen. Deine fehlerhafte Datei liegt unter:\n	\n\n\n\nViimeisin toimiva varmuuskopio ladattiin. Virheellinen tiedostosi on täällä:\n\n
+\n\nEinstellungsdatei jetzt öffnen?	\n\n\n\nAvataanko asetustiedosto nyt?
+\n\nErneut versuchen?	\n\n\n\nYritetäänkö uudelleen?
+automatisch · Fokus läuft	automaattinen · keskittyminen käynnissä
+automatisch · im Call	automaattinen · puhelussa
+bcdedit meldet Fehler 	bcdedit ilmoittaa virheen 
+darf an bleiben	saa olla päällä
+fertig – BarX zeichnet direkt auf die Leiste	valmis – BarX piirtää suoraan palkkiin
+folgt nach der Einrichtung	tulee määrityksen jälkeen
+glücklich	iloinen
+in Ordnung	OK
+kein Call	ei puhelua
+keine Touch Bar	ei Touch Baria
+leicht bewölkt	puolipilvistä
+muss im Startsicherheitsdienstprogramm aus (siehe unten)	on oltava pois päältä Käynnistyksen suojausapuohjelmassa (katso alla)
+nicht ermittelbar – wird nach dem Neustart geprüft	ei voida määrittää – tarkistetaan uudelleenkäynnistyksen jälkeen
+noch 	jäljellä 
+nur nötig, falls die Ausweichlösung greift	tarvitaan vain, jos vararatkaisu otetaan käyttöön
+pnputil meldet Fehler 	pnputil ilmoittaa virheen 
+wird eingeschaltet (nötig für den freien Treiber)	otetaan käyttöön (tarvitaan ilmaiselle ohjaimelle)
+wird nach 	kopioidaan kohteeseen 
+wird nur eingeschaltet, falls ohne Testmodus nicht klappt	otetaan käyttöön vain, jos ilman testitilaa ei toimi
+zuerst ohne Testmodus – Testmodus nur als Ausweichlösung	ensin ilman testitilaa – testitila vain varalla
+{0:N0} / {1:N0} Wörter heute	{0:N0} / {1:N0} sanaa tänään
+Übersetze den Text ins Deutsche.	Käännä teksti saksaksi.
+Übersetze den Text ins Englische.	Käännä teksti englanniksi.
+überzogen 	yli 
+← wischen zum Scrollen →	← pyyhkäise vierittääksesi →
+→ Deutsch	→ saksa
+→ Englisch	→ englanti
+● Vorlesung starten	● Aloita luento
+⚠ Einstellungen nicht gespeichert	⚠ Asetuksia ei tallennettu
+✅ Erledigt	✅ Valmis
+✨ Eingefügt	✨ Liitetty
+✨ Fertig – „Einfügen“ tippen	✨ Valmis – napauta ”Liitä”
+❓ Nachfragen	❓ Kysy
+❗ Prüfungsrelevant	❗ Tenttiin tärkeä
+⭐ Wichtig	⭐ Tärkeä
+🎺 Tusch	🎺 Fanfaari
+👏 Applaus	👏 Aplodit
+📌 Merken	📌 Muista
+🔁 Wiederholen	🔁 Kertaa
+🔔 Richtig	🔔 Oikein
+🕒 Zeit	🕒 Aika
+🥁 Trommelwirbel	🥁 Rumpujen pärinä
+KI-Schlüssel (API-Key) eingeben …	Anna tekoälyavain (API-avain) …
+Anthropic-API-Schlüssel eingeben. Er wird verschlüsselt für dein Windows-Konto gespeichert (DPAPI).	Anna Anthropic-API-avaimesi. Se tallennetaan salattuna Windows-tilillesi (DPAPI).
+Speichern	Tallenna
+Abbrechen	Peruuta
+Schlüssel entfernen	Poista avain
+API-Schlüssel gespeichert (verschlüsselt)	API-avain tallennettu (salattu)
+API-Schlüssel entfernt	API-avain poistettu
+Der API-Schlüssel konnte nicht entschlüsselt werden – bitte neu eingeben.	API-avaimen salausta ei voitu purkaa – anna se uudelleen.
+Sprache	Kieli

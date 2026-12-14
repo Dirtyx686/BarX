@@ -1,19 +1,8 @@
-# BarX Beta V4.5 – deine Touch Bar unter Windows
+# BarX Beta V4.6 für Windows / Boot Camp
 
-Ubuntu 24.04 wird ebenfalls unterstützt. Die native Linux-Installation und Bedienung stehen in der [Ubuntu-Anleitung](Ubuntu/README.md). Die nachfolgenden Treiber- und Boot-Camp-Schritte gelten für Windows.
+Diese Anleitung beschreibt die Windows-Einrichtung auf Intel-MacBook-Pro-Modellen mit Touch Bar. Für die native Ubuntu-Ausgabe 0.2.2 folge der [Ubuntu-Anleitung](Ubuntu/README.md).
 
-
-## Neu in Beta V4.5: Community-Update für alle unterstützten Modelle
-
-- **Aufklappbare Steuerleiste:** Rechts bleiben bis zu drei frei wählbare Schnellaktionen plus Aufklappknopf sichtbar. Bildschirm, Tastaturlicht, Lautstärke und Medien lassen sich neben dem aktuellen Modus bedienen. Die Leiste ist optional.
-- **Weniger Suchen:** Die Modusauswahl zeigt zunächst Favoriten. **Alle Modi** öffnet die vollständige Auswahl; Favoriten lassen sich im Tray-Menü ändern.
-- **Piano:** Zwei Oktaven mit weißen und schwarzen Tasten, Oktavwechsel, Sustain und eigenem lokal erzeugtem Klang. Damit stehen **31 Modi** zur Verfügung.
-- **MIDI für Piano, Synth und DJ:** MIDI-Ausgang und -Eingang sind im Tray-Menü wählbar. Piano und Synth senden beziehungsweise empfangen Noten; DJ sendet Pads/Steuerwerte und empfängt Sampler-Noten, Crossfader und Filter. Eingehende Daten werden nicht zurückgesendet. Virtuelle MIDI-Ports ermöglichen die Verbindung zu DAWs wie Ableton Live oder FL Studio; siehe Anleitung.
-- **Bildschirm und Tastatur dimmen:** Die erweiterte Steuerleiste bietet getrennte Minus-/Plus-Tasten. Bildschirmhelligkeit benötigt einen Windows-Helligkeitsanbieter; Tastaturlicht benötigt die passende Apple-T2-HID-Schnittstelle. Nicht unterstützte Geräte erhalten eine Meldung.
-- **Medien bleiben erreichbar:** Zurück, Play/Pause, Weiter, ±10 Sekunden und eine Suchleiste mit Zeitangabe laufen neben Piano, Visualizer oder anderen Modi. Titel und Zeitleiste kommen aus Windows-Mediensitzungen. Suchen funktioniert nur, wenn der Player es freigibt.
-- **Bisherige Funktionen enthalten:** Esc ausblenden, Fn-Zugriff, 2008-/2170-Pixel-Ausgabe und Display-Protokoll bleiben enthalten. Eigenes BarX-Branding und App-Icon bleiben erhalten.
-
-**Teststand:** Windows-Build, 123 Community-Prüfungen sowie die bisherigen Display- und Esc-Regressionen bestanden (insgesamt 250.852 Prüfungen). Treiberressourcen und eigenes Icon wurden verglichen; Ansichten aller 31 Modi wurden gerendert. Ein Nutzer mit MacBookPro16,4 meldete nach dem vorherigen Update wieder ein funktionierendes Touch-Bar-Bild. Neue DAW-Verbindungen, physische Helligkeitsänderungen und Mediensteuerung in einzelnen Playern sind noch nicht umfassend auf Hardware getestet. T1/WinUSB bleibt experimentell. Neue Bedientexte sind DE/EN verfügbar; weitere Sprachen verwenden teilweise Englisch als Rückfall.
+V4.6 ergänzt zwei Piano-Regler für den Oktavumfang und die Tastenbreite. Die Windows-Version korrigiert die MIDI-Auswahl und sendet nach dem Wiederverbinden eines Kabels wieder vollständige Notenpaare. [Zweisprachige Versionshinweise](docs/releases/v4.6.md)
 
 ## Steuerleiste, Favoriten, Musik und Helligkeit bedienen
 
@@ -25,16 +14,32 @@ Rechts öffnet **‹** die Steuerleiste; **›** klappt sie zu. **Medien/System*
 
 ### Piano, Synth und MIDI
 
-Piano zeigt zwei Oktaven. Weiße Tasten lassen sich unten, schwarze Tasten oben spielen; beim Gleiten wechselt die Note. **−/+** verschiebt die Oktave, **Sustain** hält Noten. Synth behält seine Ribbon-Bedienung. Im Menü **MIDI / Instrumente** sind Ausgang, Eingang, Kanal, lokaler Klang und **Alle Noten aus (Panic)** wählbar. Ohne MIDI-Port funktionieren die lokalen Instrumentklänge weiter. Ein API-Schlüssel ist dafür nicht nötig.
+Öffne **Modus → Piano**. Anfangs siehst du zwei Oktaven ab C3. Die schwarzen Tasten spielst du oben, die weißen darunter. Gleite zum Tonwechsel, spiele Akkorde mit mehreren Fingern oder tippe auf **Sustain**, um Noten zu halten.
 
-Für eine DAW-Verbindung:
+| Bedienelement | Geste und Wirkung |
+| --- | --- |
+| **Oktaven** | Tippe auf die linke oder rechte Hälfte oder ziehe waagerecht. Der sichtbare Umfang lässt sich in ganzen Oktaven von 1 bis 10 einstellen. |
+| **Tastenbreite** | Tippe oder ziehe nach rechts für breitere, nach links für schmalere Tasten. Pro Schritt verändert sich die sichtbare Anzahl um eine weiße Taste, von 7 bis 70 weißen Tasten. |
+| **‹ / ›** | Verschiebe den Ausschnitt um eine Oktave nach unten oder oben, bis zur Grenze des MIDI-Notenbereichs. |
 
-1. Einen Windows-MIDI-Port bereitstellen, etwa über einen separat installierten virtuellen MIDI-Port-Anbieter wie [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html). BarX installiert keinen zusätzlichen MIDI-Treiber. Kompatibilität des Anbieters mit deiner Windows-Version prüfen; er muss laufen, solange seine Ports gebraucht werden.
-2. Zum Beispiel **BarX Out** erstellen. In BarX **MIDI-Ausgang → BarX Out** wählen; in Ableton Live oder FL Studio denselben Port als Eingang aktivieren und auf ein Instrument routen. Piano/Synth verwenden den gewählten Kanal (Standard 1), Standard-Anschlagstärke 100. `MidiVelocity` in den Einstellungen erlaubt 1–127.
-3. Optional für die Gegenrichtung einen **zweiten** Port, zum Beispiel **BarX In**, erstellen. DAW-Ausgang auf diesen Port legen und in BarX als **MIDI-Eingang** wählen. Piano/Synth empfangen auf dem gewählten Kanal; DJ nutzt Deck A–D auf Kanal 1–4, Crossfader auf Kanal 1. Der Eingang ist standardmäßig aus. Ein- und Ausgang getrennt halten und DAW-MIDI-Thru-Schleifen vermeiden.
-4. Bei DAW-Klangerzeugung **Lokalen Instrumentklang abspielen** abwählen. Bei hängenden Noten **Alle Noten aus (Panic)** wählen. Modus-/Portwechsel und abgebrochene Touch-Eingaben schalten BarX-Noten ab.
+BarX speichert Breite und Position nach dem Einstellen. Hältst du eine Taste und änderst mit einem zweiten Finger den Ausschnitt, behält die gehaltene Note ihre Tonhöhe, bis du mit dem spielenden Finger gleitest oder loslässt. Der Ribbon-Synth hat seine eigenen Bedienelemente. Piano und Synth können ihren lokalen Klang unabhängig von der MIDI-Verbindung spielen.
 
-DJ behält seine vorhandenen Tastaturzuordnungen. Eine bisherige MIDI-Portvorgabe aus `dj-tasten.txt` wird beim Öffnen von DJ unter **Automatisch** weiter berücksichtigt; eine ausdrückliche Auswahl im MIDI-Menü hat Vorrang. MIDI wird für nicht per Taste belegte Aktionen verwendet; die BarX-Sampler-Pads senden auch mit lokalem Klang. Sampler-Noten und CC-Nummern stehen in `dj-tasten.txt` beziehungsweise der dortigen MIDI-Beschreibung. Eine DAW-Zuordnung bleibt erforderlich; BarX bringt kein Ableton-/FL-Studio-Projekt mit.
+![Piano beim Spielen mit einstellbarem Umfang und Tastenbreite](docs/images/v46-piano.png)
+
+#### Piano mit Ableton Live verbinden
+
+1. Starte einen Anbieter für virtuelle MIDI-Kabel, der zu deiner Windows-Version passt, zum Beispiel loopMIDI. Lege einen Port namens **BarX Out** an und lass den Anbieter während des Spielens laufen. [loopMIDI](https://www.tobias-erichsen.de/software/loopmidi.html)
+2. Öffne per Rechtsklick auf das BarX-Symbol **MIDI / Instrumente → MIDI-Ausgang → BarX Out**. Der Status zeigt den geöffneten Ausgang. **Automatisch** bevorzugt einen als Ausgang benannten BarX-Port. Bei mehreren gleichrangigen Zielen fordert BarX zur Auswahl auf. Öffne dieses Menü erneut, nachdem du einen Port erstellt oder wieder angeschlossen hast.
+3. Öffne in Live **Einstellungen → Link, Tempo & MIDI** und aktiviere für den Eingang **BarX Out** die Option **Track**. Lade ein Instrument auf eine MIDI-Spur und wähle unter **MIDI von** den Eingang **BarX Out**. Wähle alle Kanäle oder den in BarX eingestellten Kanal (Standard 1). Stelle den Monitor auf **In** oder wähle **Auto** und schalte die Spur scharf. Spiele eine Taste und beobachte die MIDI-Eingangsanzeige in Live. [MIDI-Einstellungen in Ableton Live](https://help.ableton.com/hc/en-us/articles/209774205-Live-s-MIDI-Settings)
+4. Soll nur das Instrument aus Live zu hören sein, schalte in BarX **Lokalen Instrumentklang abspielen** aus. Unter **Für DAWs: virtuelle MIDI-Ports einrichten** findest du die Kurzanleitung auch im Tray. Für FL Studio oder eine andere DAW aktivierst du dasselbe Kabel dort als MIDI-Eingang und weist es einem Instrument zu.
+
+![WinMM-MIDI-Menü mit Ausgangsauswahl und Verbindungsstatus](docs/images/v46-midi.png)
+
+Zeigt der Status **Kein MIDI-Ausgang**, prüfe den Anbieter und wähle das gewünschte Kabel. Eine WinMM-Meldung benennt den Anschluss, den Windows nicht öffnen oder beschreiben konnte. BarX versucht die Verbindung automatisch erneut. Durch erneute Auswahl des Ports kannst du sie sofort aufbauen. **Alle Noten aus (Panic)** beendet klingende Noten.
+
+Für MIDI in die Gegenrichtung legst du ein zweites Kabel namens **BarX In** an. Wähle es in der DAW als Ausgang und in BarX als **MIDI-Eingang**. Standardmäßig ist der Eingang aus. Piano und Synth empfangen auf dem gewählten Kanal und senden empfangene Nachrichten nicht zurück. DJ verwendet Kanal 1–4 für Deck A–D und Kanal 1 für den Crossfader. Die voreingestellte Anschlagstärke beträgt 100. Über `MidiVelocity` in den Einstellungen sind Werte von 1 bis 127 möglich.
+
+DJ verwendet seine vorhandenen Tastaturzuordnungen. Eine Vorgabe aus `dj-tasten.txt` gilt unter **Automatisch** im DJ-Modus. Eine ausdrückliche Auswahl im MIDI-Menü hat Vorrang. Sampler-Noten und Controller-Nummern für die DAW-Zuweisung stehen in dieser Datei.
 
 ### Medien und Helligkeit
 
@@ -44,9 +49,7 @@ In **System** regeln **Bild −/+** den Bildschirm, **Tasten −/+** die Tastatu
 
 BarX macht die Touch Bar deines Intel-MacBook Pro mit Touch Bar unter Windows zu einem eigenen kleinen Bildschirm mit Touch – mit 31 Modi für Studium, Business, Office, Marketing und Fun.
 
-## Neu in Beta V4.4: Update für alle unterstützten Modelle
-
-**Dieses Update ist für alle von BarX unterstützten Modelle vorgesehen.** Die Esc-Option und die Diagnosefunktionen stehen modellübergreifend zur Verfügung. Zusätzlich enthält V4.4 eine gezielte Größenkorrektur für die unten genannten 16-Zoll-Modelle.
+## Escape, Displaygröße und Diagnose
 
 - **Esc ausblenden:** Rechtsklick → **Esc-Taste ausblenden**. Die Auswahl wird gespeichert; Modusknopf und Inhalt rücken nach links. Standardmäßig bleibt Esc sichtbar.
 - **F-Tasten bleiben erreichbar:** Fn halten oder bei ausgeblendeter Esc-Taste **Modus lange drücken**; erneut lange drücken schließt die F-Tasten.
@@ -54,17 +57,9 @@ BarX macht die Touch Bar deines Intel-MacBook Pro mit Touch Bar unter Windows zu
 - **Auflösung auswählbar:** Rechtsklick → **Touch-Bar-Auflösung (DFR)** → Automatisch, 2008 × 60 oder 2170 × 60. Eine manuelle Änderung gilt nach dem Beenden und erneuten Starten von BarX.
 - **Zusätzliche Korrektur für 16-Zoll-Modelle:** Die DFR-Ausgabe erkennt `MacBookPro16,1` und `MacBookPro16,4` und verwendet **2008 × 60** statt pauschal 2170 × 60 Pixel. Das vollständige Bild wird horizontal angepasst; die rechten Bedienelemente bleiben erhalten. Die Größenabweichung ist im [DFR-Host für das 16-Zoll-Modell](https://github.com/Naozumi520/mbp16-DFRContentHost) dokumentiert.
 
-**Teststand:** Windows-Build, Treiber-Prüfsummen, beide Ausgabegrößen einschließlich vollständigem rechten Bildrand sowie Esc-/Touch-/Einstellungsregressionen wurden geprüft. Der betroffene Nutzer mit MacBookPro16,4 meldete anschließend eine erfolgreiche Installation und ein funktionierendes Touch-Bar-Bild. Das ist eine Nutzerrückmeldung und keine umfassende Hardwarevalidierung. T1 und der WinUSB-Pfad wurden durch diesen DFR-Fix nicht zusätzlich validiert.
+Bleibt die Leiste schwarz, gib im Fehlerbericht die installierte BarX-Version, den Status im Vorschaufenster und `display.log` an.
 
-Wenn die Leiste schwarz bleibt, bitte Version V4.4, den Status im Vorschaufenster und `display.log` melden. Keine Einstellungsdatei mit API-Schlüssel mitsenden.
-
-## Neu in Beta V4.3: Esc-Taste ausblenden
-- Rechtsklick auf das BarX-Symbol → **Esc-Taste ausblenden**. Die Auswahl wird gespeichert und gilt sofort, auch im Vorschaufenster.
-- Modusknopf und Inhalt rücken nach links; der frei gewordene Platz bleibt nutzbar.
-- Bei ausgeblendeter Esc-Taste öffnet **Modus lange drücken** die F-Tasten; erneut lange drücken schließt sie. **Fn halten** funktioniert weiterhin.
-- Standardmäßig bleibt die Esc-Taste sichtbar, auch mit vorhandenen Einstellungen aus älteren Versionen.
-
-## Neu in Beta V2: BarX erkennt dein Gerät
+## BarX erkennt dein Gerät
 | Gerät | Was eingerichtet wird |
 |---|---|
 | MacBook Pro mit Touch Bar, **T2** (2018–2020) | Touch-Bar-Treiber + Windows-Testmodus (getestet) |
@@ -73,12 +68,11 @@ Wenn die Leiste schwarz bleibt, bitte Version V4.4, den Status im Vorschaufenste
 
 Außerdem: **esc lange drücken** zeigt F1–F12; Menüpunkt **„Touch-Bar-Treiber neu zuweisen …“**, falls die Leiste schwarz bleibt.
 
-## Neu in Beta V4: 24 Sprachen und geschützter KI-Schlüssel
+## Sprachen und KI-Schlüssel
 - **Alle 24 Amtssprachen der EU:** Bulgarisch, Dänisch, Deutsch, Englisch, Estnisch, Finnisch, Französisch, Griechisch, Irisch, Italienisch, Kroatisch, Lettisch, Litauisch, Maltesisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Schwedisch, Slowakisch, Slowenisch, Spanisch, Tschechisch, Ungarisch. BarX startet in der Sprache von Windows (sonst Englisch); umschalten über Rechtsklick → **Sprache / Language**.
 - **KI-Schlüssel verschlüsselt:** Der Anthropic-API-Schlüssel wird mit Windows DPAPI verschlüsselt gespeichert – nur dein Windows-Konto kann ihn lesen. Eingabe über Rechtsklick → **KI-Schlüssel (API-Key) eingeben …**. Ein früher von Hand eingetragener Klartext-Schlüssel wird beim Start automatisch umgewandelt und auch aus `settings.json.bak` und älteren Kopien entfernt.
-- **Vorstellungsbilder korrigiert:** Das Bild zur KI-Leiste beschreibt jetzt richtig, dass das Ergebnis erst bereitgehalten und nach **Einfügen** übernommen wird (oder **Kopieren** / **Verwerfen**).
 
-## Neu in Beta V3: zuverlässiger und zweisprachig
+## Setup-Fehler und Einstellungssicherungen
 - **Klare Fehlermeldungen beim Einrichten:** Klappt ein Schritt nicht (Testmodus, Treiber, Zuweisung), meldet BarX den Grund und bietet **„Erneut versuchen“** an – statt fälschlich „Fertig“ zu zeigen. Details: `C:\ProgramData\BarX\installation.log` und `letzter-fehler.txt`.
 - **KI-Text:** Das Ergebnis wird nicht mehr automatisch eingefügt, sondern bereitgehalten – **Einfügen**, **Kopieren** oder **Verwerfen** tippen. Ist inzwischen ein anderes Fenster aktiv, wird der Knopf orange.
 - **Einstellungen sicher:** Vorige Version bleibt als `settings.json.bak`. Ist `settings.json` fehlerhaft, lädt BarX die Sicherung (oder Standardwerte) und überschreibt deine Datei **nicht** – eine Meldung zeigt die Fehlerstelle.
@@ -87,7 +81,7 @@ Außerdem: **esc lange drücken** zeigt F1–F12; Menüpunkt **„Touch-Bar-Trei
 
 ## Installation – ein Klick
 
-1. **`BarX-Beta-V4.5-Setup.exe`** doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
+1. [BarX-Beta-V4.6-Setup.exe](https://github.com/Dirtyx686/BarX/releases/download/v0.9.4.6-beta/BarX-Beta-V4.6-Setup.exe) doppelklicken. (Eine eventuell laufende alte BarX wird automatisch beendet.)
 2. Im Fenster **„Touch Bar einrichten“** auf **„Alles einrichten“** klicken und die Administrator-Abfrage bestätigen. BarX
    - installiert sich nach `%LocalAppData%\Programs\BarX` (Startmenü, Desktop-Verknüpfung, startet mit Windows),
    - schaltet bei Bedarf den Windows-Testmodus ein,
@@ -137,6 +131,7 @@ Protokoll der Treiber-Installation: `C:\ProgramData\BarX\installation.log`
 - **Fokus** – Pomodoro als brennende Zündschnur, Haustier „Bit“ (freut sich übers Schreiben, wird traurig bei YouTube/Instagram & Co.), Tages-Wortziel (tippen = Ziel ändern), Feuerwerk beim Erreichen.
 - **Feuerwerk** – jede Taste zündet Funken genau darüber. Leertaste = Welle, Enter = Rakete, Touch = Feuerwerk, schnelles Tippen = Combo.
 - **Haustier** – Tamagotchi: wächst mit XP (Wörter, Pomodoros, Karteikarten, Streicheln) und bekommt Schleife, Sonnenbrille, Krone, Aura. Streicheln, schubsen, füttern (beim Tippen fallen Krümel).
+- **Piano** – einstellbare Tastatur für lokale Klänge und MIDI-Instrumente, mit Sustain und Oktavnavigation.
 - **Synth** – Ribbon-Instrument, mehrere Finger = Akkorde; Skala/Gleiten, 4 Klangfarben, Echo.
 - **Ambilight** – Leiste übernimmt die Farben vom unteren Bildschirmrand (tippen = Sättigung).
 - **Visualizer** – Spektrum der gerade laufenden Musik + Titel aus Spotify/YouTube (tippen = Stil).
@@ -166,7 +161,7 @@ Rechtsklick aufs Symbol → **Einstellungen bearbeiten** öffnet `%AppData%\BarX
 Fehlerprotokoll: `%AppData%\BarX\fehler.log`.
 
 
-## Bekannt in Beta V4
+## Bekannte Einschränkungen
 - Auf **T2-Macs** ist der freie Touch-Bar-Treiber nicht von Microsoft signiert → **Windows-Testmodus** ist nötig (Wasserzeichen unten rechts; manche Spiele mit Anti-Cheat starten nicht). Ein Weg über den Microsoft-Standardtreiber WinUSB wurde getestet, funktioniert auf T2-Macs unter Boot Camp aber nicht. Ohne Testmodus geht es nur mit einer offiziellen Microsoft-Signatur des Treibers.
 - Bunte Emojis werden auf der Leiste einfarbig angezeigt (eingefügt werden sie bunt).
 - Nach einem Kaltstart bleibt die Leiste selten schwarz → einmal neu starten.

@@ -1,0 +1,4 @@
+# The signed package is verified byte-for-byte, including the INF's mixed line endings.
+DFRDisplayKm.inf -text
+DFRDisplayKm.sys binary
+dfrdisplaykm.cat binary

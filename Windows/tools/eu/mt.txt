@@ -1,0 +1,386 @@
+0|·   Rekord
+1|·  Profil:
+2|· sa
+3|(awtomatiku)
+4|swaba)
+5|kards
+6|marka stabbilita
+7|min
+8|min waqfa – logħba?
+9|punti maqbuda!
+10|punti – Spazju/messa biex terġa' tibda
+11|s
+12|jiem
+13|
+14|kliem
+15|kliem! 🎉
+16|waqt l-assenjazzjoni (Touch Bar
+17|liberu
+18|maqbuda – messa għal rawnd ġdid
+19|issejvjat
+20|ikkupjat
+21|għaddej
+22|min skoperti – mhux magħduda
+23|fil-waqfa
+24|irrisettjat
+25|· XP għall-kliem, Pomodoros u t-tmellis
+26|· messa biex taqleb
+27|– sajjetta! ⚡
+28|(Awtur et al., sena)
+29|(Awtur, sena)
+30|(Awtur, sena, p. )
+31|(ibid., p. )
+32|(ara Awtur, sena, p. )
+33|Skadenzi
+34|Votazzjoni
+35|Votazzjoni rrisettjata
+36|It-talba tal-amministratur ġiet miċħuda – mingħajr drittijiet ta' amministratur id-driver ma jistax jiġi installat.
+37|Qed jiġi aġġornat …
+38|Il-modi kollha miftuħa
+39|Kollox
+40|Issettja kollox
+41|Li jmiss:
+42|Semaforu: awtomatiku
+43|Imwaħħal
+44|L-awdjo mhux disponibbli
+45|Awtomatiku: Laqgħa
+46|Awtomatiku: Preżentazzjoni
+47|Aħħ!
+48|Bars
+49|BarX jagħraf l-apparat tiegħek u jissettja biss dak li hemm bżonn (id-driver inkluż).\nTikkonferma t-talba tal-amministratur darba waħda l-iktar.
+50|Installa BarX
+51|BarX installat
+52|BarX huwa installat. Mingħajr Touch Bar, it-tieqa tal-preview turi l-bar fuq l-iskrin.
+53|BarX qed jaħdem
+54|BarX diġà qed jaħdem (ikona isfel fuq il-lemin tat-taskbar).
+55|BarX jaħdem f'modalità preview – la driver u lanqas modalità tat-test meħtieġa
+56|BarX – Settings
+57|BarX – Issettja t-Touch Bar
+58|BarX – Touch Bar għall-Windows
+59|BarX – Preview tat-Touch Bar
+60|BarX – Għal xiex tuża t-Touch Bar?
+61|BarX – mhux issejvjat
+62|Blokk tat-test imħassar
+63|Logħob tan-nar mar-ritmu
+64|Oħroġ
+65|Notifiki
+66|Stampa
+67|L-istampi ma jistgħux jitwaħħlu
+68|Daħħal ċavetta API fis-settings (AnthropicKey)
+69|Tiddisturbax
+70|Biss jekk hu malajr
+71|Claude qed jikteb:
+72|Il-countdown ġie kkalkulat mill-ġdid
+73|Grazzi
+74|Il-pakkett tad-driver għadu rreġistrat fil-Windows (pnputil /enum-drivers).
+75|Is-sehem tiegħek mid-diskors
+76|Id-driver ma setax jiġi assenjat lit-Touch Bar.
+77|Id-driver ma setax jiżdied mal-Windows.
+78|Il-fajl huwa vojt.
+79|Il-fajl tas-settings mhux validu:\n
+80|It-Touch Bar (T1) ma jirrispondix mingħajr modalità tat-test.\n\nTaqleb għas-soluzzjoni ta' riżerva b'driver + modalità tat-test? (Imbagħad erġa' ixgħel.)
+81|Il-fajls tad-driver ma setgħux jiġu estratti.
+82|Ilek titkellem 3 minuti wara xulxin – x'jmissu tistaqsi mistoqsija lill-grupp?
+83|Qed titkellem – iżda l-mikrofonu huwa mitfi!
+84|Waħħal
+85|Waħħal (tieqa oħra!)
+86|Is-setup falla.
+87|Editja s-settings …
+88|Settings mgħobbija
+89|Is-settings ma setgħux jiġu ssejvjati (fajl imsakkar?):
+90|Is-settings ma setgħux jiġu ssejvjati:
+91|Erġa' għabbi s-settings
+92|Emojis, għaddej tal-karattri, selettur tal-kuluri, soċjal
+93|Tmiem:
+94|It-tneħħija falliet.
+95|Imneħħi. Terġa' tixgħel issa?
+96|Lest – it-Touch Bar huwa attiv.
+97|Lest. Terġa' tixgħel issa?
+98|Erġa' pprova
+99|L-ewwel agħżel test
+100|L-ewwel agħżel test, imbagħad messa +
+101|L-ewwel agħżel test, imbagħad messa azzjoni
+102|Tasti F (messa esc = lura)
+103|Tasti F mitfija
+104|Aqbad it-tikka
+105|Selettur tal-kuluri
+106|Saturazzjoni ×
+107|Agħmel sommarju tat-test bħala lista qasira ta' punti (linji li jibdew b'•).
+108|Żball
+109|Żball:
+110|Logħob tan-nar
+111|Logħob tan-nar, annimal, synth, Ambilight, mużika
+112|Żomm Fn
+113|Fokus
+114|Ibda l-fokus
+115|Fokus, noti tal-lettura, kards, skadenzi, ċitazzjonijiet
+116|Slajd {0} / {1}
+117|Slajd – / –
+118|Iktar formali
+119|Erġa' ikteb it-test b'mod iktar ħabib u sħun mingħajr ma ttawlu.
+120|Erġa' ikteb it-test f'ton professjonali u formali tan-negozju.
+121|Liberu – kellimni 🙂
+122|Iktar ħabib
+123|Solvut
+124|Apparat
+125|Apparat:
+126|Issejvjat:
+127|Maltempata
+128|Kont naf
+129|Irritorna t-test mingħajr bidliet u żid 5 hashtags xierqa f'linja ġdida.
+130|Żlieq
+131|Qanpiena
+132|Xogħol bil-miktub
+133|Annimal
+134|Qawwi
+135|Total illum
+136|Hihi ♥
+137|Ħa?!
+138|Inwieġbek sa għada l-iktar tard.
+139|Intern
+140|ISSA!
+141|IVVA!!
+142|Iva
+143|Erġa' ixgħel issa
+144|Issa:
+145|Żball tal-IA:
+146|Test tal-IA
+147|Kards
+148|L-ebda apparat tal-output
+149|L-ebda kontenut validu.
+150|L-ebda skadenza – messa biex iddaħħalhom fis-settings (\"Deadlines\").
+151|Ebda tweġiba ma waslet
+152|L-ebda output tal-awdjo disponibbli
+153|Il-prezzijiet mhux disponibbli
+154|M'hemmx noti għal dan is-slajd.
+155|M'hemmx iktar appuntamenti llum 🎉
+156|Ikkopja xi ħaġa b'Ctrl+C – l-aħħar testi, links u stampi tiegħek jaslu hawn. Messa = waħħal, żomm = waħħal fil-post.
+157|Ikkopja
+158|Ikkoreġi l-ortografija, il-grammatika u l-punteġġjatura. Tibdel xejn iktar.
+159|Irrevedi
+160|Kripto:
+161|Klijent A
+162|Klijent B
+163|Prezzijiet
+164|Qassar it-test b'mod konsiderevoli, billi żżomm il-messaġġ ewlieni u t-ton.
+165|Qassar
+166|Qed jitgħabbew il-prezzijiet …
+167|Qed jitgħabba t-temp …
+168|Poġġi saba' wieħed jew aktar fuq il-bar u żerżaq – bħal ribbon ta' Moog.
+169|Ittajpjar live
+170|Żball tal-loopback 0x
+171|Ejja!
+172|Liv 2: Ġmiela
+173|Liv 3: Nuċċali tax-xemx
+174|Liv 4: Kuruna
+175|MacBook Pro b'T1 (2016/17)
+176|MacBook Pro b'T2 (2018–2020)
+177|Ibdel dan f'post attraenti għal LinkedIn/Instagram b'ganċ fl-ewwel linja u emojis xierqa.
+178|Marketing u kreattività
+179|Għażla
+180|Għaddi l-maws fuq kulur → messa l-kampjun = ikkopja HEX. Jew kaxkar saba' hawn = ħu kampjun ta' linja tal-iskrin.
+181|L-ogħla livell!
+182|Massimu
+183|Laqgħat, preżentazzjonijiet, traċċar tal-ħin, prezzijiet
+184|Iktar!
+185|Deskr. meta
+186|Saħħiet
+187|Mikrofonu mixgħul
+188|Mikrofonu mixgħul
+189|Mikrofonu mitfi
+190|Ibda mal-Windows
+191|Dejjem tiegħek\n
+192|Noti tal-lettura
+193|Nofsinhar
+194|Mmm!
+195|Modalità
+196|Ċpar
+197|Le
+198|In-notifiki l-ġodda tal-Windows jgħaddu minn hawn – anke WhatsApp u oħrajn mit-telefon meta \"Phone Link\" ikun imqabbad.
+199|Mhux issejvjat – il-fajl tas-settings mhux validu u mhux se jinkiteb fuqu. Ikkoreġih u agħżel “Erġa' għabbi s-settings”.
+200|Xita fina
+201|Għal darb'oħra
+202|Għal darb'oħra?
+203|Noti
+204|L-aċċessorju li jmiss:
+205|Mingħajr modalità tat-test
+206|Post \"
+207|Għandek ħin din il-ġimgħa għal sejħa qasira? Jaqbilli mit-Tlieta sal-Ħamis.
+208|Waqfa
+209|Waqfa ta'
+210|Il-waqfa spiċċat – ejja nkomplu!
+211|Logħob tal-waqfa
+212|Fil-waqfa
+213|Pomodoro lest!
+214|Pomodoro irrisettjat
+215|Profil
+216|Profil:
+217|Preżentazzjoni
+218|Sors
+219|Sors:
+220|Test tar-reazzjoni
+221|Kwadra
+222|Ħin tad-diskors:
+223|Xita
+224|Rekord
+225|Dawl tas-skiet
+226|Runner (Spazju)
+227|Segwitu
+228|Titlu SEO
+229|Test ċar (semi-grassett)
+230|Ħalbiet
+231|Agħlaq
+232|Silġ
+233|Ħalbiet tas-silġ
+234|Scrolling
+235|Secure Boot mitfi
+236|Il-bgħit falla (żball
+237|Firma
+238|Sinus
+239|Skala
+240|Hekk tidher notifika fuq it-Touch Bar 👋
+241|Post soċjali
+242|Mera
+243|Il-logħob jinfetaħ waqt il-waqfa tal-Pomodoro 🙂 – ibda Pomodoro fil-modalità Fokus, imbagħad ikun liberu.
+244|Ilgħab
+245|Il-lingwa tiġi applikata d-darba li jmiss li jibda BarX. Terġa' tixgħel issa?
+246|Standby – il-ħin bejniethom mhux magħdud
+247|Ibda slideshow tal-PowerPoint (F5) – slajds, noti u kontrolli jidhru hawn. ◀ ▶ jaħdmu wkoll fil-browsers u l-PDFs.
+248|Jibda awtomatikament hekk kif Teams, Zoom u oħrajn jużaw il-mikrofonu.
+249|Menu Start, shortcut fuq id-desktop, jibda mal-Windows
+250|Punti
+251|Studju
+252|Snien is-serrieq
+253|Jum
+254|Għan tal-ġurnata milħuq:
+255|Għan tal-ġurnata:
+256|Sejħa tat-tim
+257|Teleprompter: in-noti tal-kelliem jidhru hawn waqt il-preżentazzjoni.
+258|Appuntament
+259|Daħħal appuntamenti taħt \"DayEvents\" (Outlook jinqara awtomatikament)
+260|Blokki tat-test
+261|Ibda t-timer
+262|Timer irrisettjat
+263|Ittajpja kullimkien – kull tast jispara xrara eżatt fuqu. Spazju = mewġa, Enter = rokit, mess = logħob tan-nar.
+264|Messa = uri t-tweġiba
+265|Messa biex tibda
+266|Touch Bar attiv bħala skrin
+267|It-Touch Bar jeħtieġ id-driver b'xejn (b'modalità tat-test)
+268|Issettja t-Touch Bar
+269|Issettja t-Touch Bar …
+270|Instab it-Touch Bar, iżda ma setax jinfetaħ (żball
+271|Touch Bar f'modalità tasti F (Boot Camp) – il-mess jaħdem wara l-installazzjoni tad-driver
+272|It-Touch Bar jaħdem bid-driver standard tal-Windows (WinUSB)
+273|Touch Bar imqabbad
+274|Mess attiv (
+275|Mess mhux disponibbli (żball
+276|Mera tal-mess (jekk ix-xellug/il-lemin huma maqluba)
+277|L-iskrin tat-Touch Bar (DFRDisplayKm) ma nstabx
+278|Tneħħi s-setup tat-Touch Bar? Wara li terġa' tixgħel, it-Touch Bar jerġa' juri t-tasti F normali tal-Boot Camp.
+279|Luminożità tat-Touch Bar
+280|Terġa' tinstalla u tassenja d-driver tat-Touch Bar?\n(Jgħin jekk il-bar jibqa' iswed.)
+281|Erġa' assenja d-driver tat-Touch Bar …
+282|Id-diġitizzatur tal-mess ma nstabx
+283|Żball tal-mess:
+284|Driver
+285|Neħħi d-driver (lura għat-tasti F) …
+286|Driver installat u attiv!
+287|Driver installat. Erġa' ixgħel issa – imbagħad it-Touch Bar ikun attiv (jekk jibqa' iswed: erġa' ixgħel darb'oħra).
+288|Erġa' assenja d-driver
+289|Erġa' assenja d-driver jew erġa' ixgħel
+290|Id-driver ma nstabx
+291|Fajl tad-driver nieqes mill-programm:
+292|Mibdul. Terġa' tixgħel issa?
+293|Ops!
+294|Armi
+295|Grazzi tal-messaġġ tiegħek!
+296|Forsi
+297|Lettura
+298|Uri l-preview
+299|Introduzzjoni
+300|Stenna l-aħdar …
+301|Taħriġ ulterjuri
+302|Temp
+303|It-temp mhux disponibbli:
+304|Wiii!
+305|Merħba f'BarX 👋\nAgħżel profil – jiddeċiedi liema modi jidhru fuq it-Touch Bar.\nTista' tibdlu meta trid bil-buttuna Modalità.
+306|Il-Windows jirrapporta żball 0x
+307|Modalità tat-test tal-Windows
+308|Il-modalità tat-test tal-Windows ma setgħetx tinxtegħel (Secure Boot mitfi?).
+309|Tidħol fis-seħħ id-darba li jmiss li jibda BarX.
+310|Għal xiex tuża\nit-Touch Bar?
+311|Karattri
+312|Karattri u emojis
+313|karattri ·
+314|Għaddej tal-karattri
+315|L-arloġġ għaddej – il-marki issa fihom il-ħin tar-reġistrazzjoni
+316|Traċċar tal-ħin
+317|Traċċar tal-ħin imwaqqaf
+318|Kwotazzjoni “”
+319|Iċċita
+320|Kmieni wisq! Messa mill-ġdid
+321|Lura għax-xogħol? :(
+322|Clipboard
+323|Il-clipboard huwa okkupat bħalissa
+324|Clipboard, blokki tat-test, karattri, scrolling
+325|Għodd
+326|\" ma nstabx – ibdlu fis-settings (City)
+327|\n--\nIsem Kunjom\nPożizzjoni | Kumpanija\nTel. +356 0000 0000
+328|\nIl-fajl preċedenti mhux mibdul.
+329|\nĠeneralment Secure Boot għadu mixgħul (Startup Security Utility → “No Security”).
+330|\nItfi Secure Boot: erġa' ixgħel il-Mac waqt li żżomm Cmd+R → Utilities → Startup Security Utility → “No Security”.
+331|\n\nBarX għalissa juża valuri default u MHUX se jikteb fuq il-fajl tiegħek. Ikkoreġih u agħżel “Erġa' għabbi s-settings”. Kopja:\n
+332|\n\nĠiet mgħobbija l-aħħar backup li jaħdem. Il-fajl invalidu tiegħek jinsab hawn:\n
+333|\n\nTiftaħ il-fajl tas-settings issa?
+334|\n\nTerġa' tipprova?
+335|awtomatiku · fokus għaddej
+336|awtomatiku · f'sejħa
+337|bcdedit jirrapporta żball
+338|jista' jibqa' mixgħul
+339|lest – BarX jpinġi direttament fuq il-bar
+340|jiġi wara s-setup
+341|kuntent
+342|OK
+343|l-ebda sejħa
+344|l-ebda Touch Bar
+345|parzjalment imsaħħab
+346|irid ikun mitfi fl-Startup Security Utility (ara hawn taħt)
+347|ma jistax jiġi determinat – jiġi ċċekkjat wara li terġa' tixgħel
+348|fadal
+349|meħtieġ biss jekk tidħol is-soluzzjoni ta' riżerva
+350|pnputil jirrapporta żball
+351|se tinxtegħel (meħtieġa għad-driver b'xejn)
+352|se jiġi kkupjat f'
+353|tinxtegħel biss jekk ma jaħdimx mingħajr modalità tat-test
+354|l-ewwel mingħajr modalità tat-test – modalità tat-test biss bħala riżerva
+355|{0:N0} / {1:N0} kliem illum
+356|Ittraduċi t-test għall-Ġermaniż.
+357|Ittraduċi t-test għall-Ingliż.
+358|qabeż b'
+359|← żerżaq biex tiskrollja →
+360|→ Ġermaniż
+361|→ Ingliż
+362|● Ibda l-lettura
+363|⚠ Settings mhux issejvjati
+364|✅ Lest
+365|✨ Imwaħħal
+366|✨ Lest – messa “Waħħal”
+367|❓ Staqsi
+368|❗ Importanti għall-eżami
+369|⭐ Importanti
+370|🎺 Fanfara
+371|👏 Ċapċip
+372|📌 Ftakar
+373|🔁 Irrevedi
+374|🔔 Korrett
+375|🕒 Ħin
+376|🥁 Daqq tat-tanbur
+377|Daħħal ċavetta tal-IA (ċavetta API) …
+378|Daħħal iċ-ċavetta API ta' Anthropic tiegħek. Tiġi ssejvjata kriptata għall-kont tal-Windows tiegħek (DPAPI).
+379|Issejvja
+380|Ikkanċella
+381|Neħħi ċ-ċavetta
+382|Ċavetta API issejvjata (kriptata)
+383|Ċavetta API mneħħija
+384|Iċ-ċavetta API ma setgħetx tiġi dekriptata – erġa' daħħalha.
+385|Lingwa
