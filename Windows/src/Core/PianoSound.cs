@@ -13,7 +13,8 @@ namespace BarX
         {
             lock (gate)
             {
-                voices.RemoveAll(v => v.Token == token);
+                // A reused touch ID can still have released notes ringing under the pedal.
+                voices.RemoveAll(v => v.Token == token && !v.Released);
                 if (voices.Count >= 48) voices.RemoveAt(0);
                 voices.Add(new Voice { Token = token, Frequency = 440 * Math.Pow(2, (Math.Max(0, Math.Min(127, note)) - 69) / 12.0), Gain = Math.Max(1, Math.Min(127, velocity)) / 127.0, Level = 1 });
             }

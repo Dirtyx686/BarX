@@ -66,6 +66,31 @@ static class CommunityTests
         Check(samples.Skip(43000).All(s => Math.Abs(s) < .0001f), "Releasing sustain must stop the note.");
         audio.Clear(); audio.Render(samples); Check(samples.All(s => s == 0), "Panic must produce silence.");
     }
+    static void PianoSustainReuse()
+    {
+        var piano = new PianoSound(); var single = new PianoSound();
+        var voices = (IList)Field(piano, "voices");
+        var chord = new float[8192]; var reference = new float[chord.Length];
+        piano.Sustain(true); piano.On(7, 60, 100); piano.Off(7);
+        piano.On(7, 64, 100); single.On(7, 64, 100);
+        piano.Render(chord); single.Render(reference);
+        Check(voices.Count == 2 && chord.Zip(reference, (a,b) => Math.Abs(a-b)).Max() > .01f,
+            "Reusing a finger under sustain must keep the first note sounding with the second.");
+        piano.Sustain(false); piano.Render(chord); single.Render(reference);
+        piano.Render(chord); single.Render(reference);
+        Check(voices.Count == 1 && chord.SequenceEqual(reference),
+            "Pedal release must fade the old note while the second key keeps sounding.");
+        piano.Off(7); piano.On(7, 67, 100);
+        Check(voices.Count == 2, "Reusing a released finger must also preserve a normal release tail.");
+        piano.Off(7); piano.Render(chord);
+        Check(voices.Count == 0, "Both release tails must end.");
+        piano.Sustain(true);
+        for (int i = 0; i < 80; i++) { piano.On(7, 36 + i % 36, 100); piano.Off(7); }
+        Check(voices.Count == 48, "Repeated strikes under sustain must stay within the 48-voice limit.");
+        piano.Sustain(false); piano.Render(chord);
+        Check(voices.Count == 0, "Releasing the pedal must drain the full voice bank.");
+    }
+
     static void HardwareReportsAndSeek()
     {
         foreach (int value in new[] {0,100,14660,1000000})
@@ -221,7 +246,7 @@ static class CommunityTests
         {
             L.Code="en"; Check(L.T("Steuerleiste") == "Control strip" && L.T("MIDI-Eingang") == "MIDI input", "New controls must have English labels.");
             string language = Environment.GetEnvironmentVariable("BARX_TEST_LANGUAGE"); if (!string.IsNullOrEmpty(language)) L.Code=language;
-            Notes(); PianoKeysAndAudio(); HardwareReportsAndSeek();
+            Notes(); PianoKeysAndAudio(); PianoSustainReuse(); HardwareReportsAndSeek();
             string dir=args.Length>0?args[0]:""; if(dir!="") Directory.CreateDirectory(dir);
             Surface(dir); Console.WriteLine("PASS: " + checks + " community controls, MIDI lifecycle, piano audio, HID validation, seek and render checks."); return 0;
         }
