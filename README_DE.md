@@ -11,12 +11,12 @@ BarX macht die Touch Bar eines Intel-MacBook Pro zum Piano, zur Präsentationsst
 
 ## Windows V4.6 · Piano und MIDI
 
-![BarX V4.6 mit Reglern für Oktaven und Tastenbreite](docs/images/v46-piano.png)
+![BarX V4.6 mit Reglern für Oktaven und Tastenbreite](docs/images/v46-piano-en.png)
 
 - **Tastatur anpassen.** Mit **Oktaven** stellst du 1 bis 10 sichtbare Oktaven ein. **Tastenbreite** verändert den Ausschnitt in Schritten von einer weißen Taste. Tippe auf die linke oder rechte Reglerhälfte oder ziehe den Finger darüber. Die Pfeile verschieben den Ausschnitt um eine Oktave. BarX speichert die Einstellung für den nächsten Start.
 - **Noten zur DAW senden.** Die automatische Auswahl bevorzugt **BarX Out** und überspringt **BarX In**. Beim Öffnen zeigt das MIDI-Menü die verfügbaren Anschlüsse und den Verbindungsstatus. V4.6 behebt den Verlust von Noten nach dem Wiederverbinden eines Ausgangs. [Piano und MIDI einrichten](ANLEITUNG.md#piano-synth-und-midi)
 
-![MIDI-Menü von BarX V4.6](docs/images/v46-midi.png)
+![MIDI-Menü von BarX V4.6](docs/images/v46-midi-en.png)
 
 Für ein Instrument in Ableton Live legst du unter Windows ein virtuelles MIDI-Kabel wie **BarX Out** an. Wähle es in BarX als Ausgang und aktiviere für diesen Eingang in Live **Track**. Wähle den Eingang auf einer MIDI-Spur mit Instrument. Stelle den Monitor auf **In** oder wähle **Auto** und schalte die Spur scharf. [MIDI-Einstellungen in Ableton Live](https://help.ableton.com/hc/en-us/articles/209774205-Live-s-MIDI-Settings)
 

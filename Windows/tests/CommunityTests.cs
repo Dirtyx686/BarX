@@ -91,6 +91,36 @@ static class CommunityTests
         Reject(() => MediaState.SeekTarget(0,100,200,300,.5), "Disjoint seek ranges must fail.");
         Reject(() => MediaState.SeekTarget(0,100,0,100,double.NaN), "Invalid seek positions must fail.");
     }
+    static void PianoNavigation(Engine engine, float keysX, Dictionary<int, int> fingers)
+    {
+        foreach (int count in new[] { 7, 8, 14, 70 })
+        {
+            engine.S.PianoVisibleWhiteKeys = count;
+            engine.S.PianoFirstWhiteKey = 0;
+            float keyWidth = (Bar.W - 8 - keysX) / count;
+            foreach (int direction in new[] { 1, -1 })
+            {
+                var played = new HashSet<int>();
+                for (int page = 0; page < 12; page++)
+                {
+                    // White key centres and the boundaries where black keys can be played.
+                    for (int half = 1; half < 2 * count; half++)
+                    {
+                        float x = Raw(engine, keysX + half * keyWidth / 2);
+                        engine.OnTouch(4, x, 20, TouchPhase.Down);
+                        played.Add(fingers[4]);
+                        engine.OnTouch(4, x, 20, TouchPhase.Up);
+                    }
+                    int previous = engine.S.PianoFirstWhiteKey;
+                    Tap(engine, Raw(engine, Bar.CX + (direction > 0 ? 64 : 20)));
+                    if (engine.S.PianoFirstWhiteKey == previous) break;
+                }
+                Check(played.SetEquals(Enumerable.Range(0, 128)),
+                    "Every MIDI note must be reachable when paging in either direction at width " + count + ".");
+            }
+        }
+    }
+
     static void Surface(string dir)
     {
         var settings = new JavaScriptSerializer().Deserialize<Settings>("{\"Profile\":\"alles\"}");
@@ -162,6 +192,7 @@ static class CommunityTests
         engine.OnTouch(3, Raw(engine, keyX), 50, TouchPhase.Down);
         Check(fingers[3] == 0, "The lower navigation limit must expose MIDI note 0.");
         engine.OnTouch(3, Raw(engine, keyX), 50, TouchPhase.Up);
+        PianoNavigation(engine, Bar.CX + keyboardOffset, fingers);
         settings.PianoFirstWhiteKey = 28; settings.PianoVisibleWhiteKeys = 14;
         engine.S.MidiChannel = 3; piano.Midi(0x92,60,100); piano.Midi(0xB2,64,127); engine.Midi.Panic();
         Check(((IList)Field(Field(piano,"sound"),"voices")).Count == 0 && !(bool)Field(piano,"sustain"), "Panic must clear incoming sustain and local sound.");

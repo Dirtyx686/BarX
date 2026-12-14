@@ -68,8 +68,14 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tests\run.ps1
 
 Prüft die Modellerkennung, 2008/2170-Pixel-Header, RGB-Konvertierung samt rechtem Bildrand, ungültige Puffer, alte und neue Einstellungen, Layout, Touch-Ziele, Modusknopf und F-Tasten. Der Test startet keine Geräteverbindung und schreibt keine Benutzereinstellungen.
 
-## Community-Funktionen (V4.5)
+## Piano, MIDI und weitere Module prüfen
 
 Piano, Synth und DJ verwenden den gemeinsamen WinMM-MIDI-Anschluss. SMTC wird über die in Windows vorhandenen WinRT-Metadaten angebunden; ein Windows-SDK oder NuGet-Paket ist nicht nötig. `System.Management.dll` aus .NET Framework wird für die Bildschirmhelligkeit benötigt.
 
 `CommunityTests.cs` prüft MIDI-Notenpaare und Kanalzuordnung, Piano-Hit-Tests und Audio-Freigabe, Helligkeitsberichte und Deskriptor-Ablehnung, Seek-Grenzen, alte Einstellungen, Steuerleisten-Touch-Routing und Renderansichten aller 31 Modi. Die Tests starten keine App-Installation, keine MIDI-Ports und keine Helligkeitsänderung. Mit `-ImageDirectory <Pfad>` werden App-Renderansichten mit Beispieldaten gespeichert. Hardware- und DAW-Tests bleiben separat erforderlich.
+
+Der WinMM-Regressionstest spielt mit zwei simulierten Fingern Noten auf der Windows-EXE. Er prüft die MIDI-Bytes, die Auswahl zwischen Ein- und Ausgang sowie die Wiederverbindung nach einem Schreibfehler. Unter Ubuntu mit Mono, WinForms, libgdiplus und einem C-Compiler ausführen:
+
+```bash
+bash tests/winmm/run.sh out/BarX.exe
+```

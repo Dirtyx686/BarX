@@ -24,7 +24,7 @@ Rechts öffnet **‹** die Steuerleiste; **›** klappt sie zu. **Medien/System*
 
 BarX speichert Breite und Position nach dem Einstellen. Hältst du eine Taste und änderst mit einem zweiten Finger den Ausschnitt, behält die gehaltene Note ihre Tonhöhe, bis du mit dem spielenden Finger gleitest oder loslässt. Der Ribbon-Synth hat seine eigenen Bedienelemente. Piano und Synth können ihren lokalen Klang unabhängig von der MIDI-Verbindung spielen.
 
-![Piano beim Spielen mit einstellbarem Umfang und Tastenbreite](docs/images/v46-piano.png)
+![Piano beim Spielen mit einstellbarem Umfang und Tastenbreite](docs/images/v46-piano-en.png)
 
 #### Piano mit Ableton Live verbinden
 
@@ -33,7 +33,7 @@ BarX speichert Breite und Position nach dem Einstellen. Hältst du eine Taste un
 3. Öffne in Live **Einstellungen → Link, Tempo & MIDI** und aktiviere für den Eingang **BarX Out** die Option **Track**. Lade ein Instrument auf eine MIDI-Spur und wähle unter **MIDI von** den Eingang **BarX Out**. Wähle alle Kanäle oder den in BarX eingestellten Kanal (Standard 1). Stelle den Monitor auf **In** oder wähle **Auto** und schalte die Spur scharf. Spiele eine Taste und beobachte die MIDI-Eingangsanzeige in Live. [MIDI-Einstellungen in Ableton Live](https://help.ableton.com/hc/en-us/articles/209774205-Live-s-MIDI-Settings)
 4. Soll nur das Instrument aus Live zu hören sein, schalte in BarX **Lokalen Instrumentklang abspielen** aus. Unter **Für DAWs: virtuelle MIDI-Ports einrichten** findest du die Kurzanleitung auch im Tray. Für FL Studio oder eine andere DAW aktivierst du dasselbe Kabel dort als MIDI-Eingang und weist es einem Instrument zu.
 
-![WinMM-MIDI-Menü mit Ausgangsauswahl und Verbindungsstatus](docs/images/v46-midi.png)
+![WinMM-MIDI-Menü mit Ausgangsauswahl und Verbindungsstatus](docs/images/v46-midi-en.png)
 
 Zeigt der Status **Kein MIDI-Ausgang**, prüfe den Anbieter und wähle das gewünschte Kabel. Eine WinMM-Meldung benennt den Anschluss, den Windows nicht öffnen oder beschreiben konnte. BarX versucht die Verbindung automatisch erneut. Durch erneute Auswahl des Ports kannst du sie sofort aufbauen. **Alle Noten aus (Panic)** beendet klingende Noten.
 

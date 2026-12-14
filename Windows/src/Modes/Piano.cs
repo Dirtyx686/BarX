@@ -156,7 +156,9 @@ namespace BarX.Modes
         void Pan(int direction)
         {
             var keyboard = Layout;
-            int first = Clamp(keyboard.First + direction * 7, 0, MidiWhiteKeys - keyboard.Count);
+            // Return to a C boundary when stepping back from the final, partly overlapping page.
+            int octave = direction > 0 ? keyboard.First / 7 + 1 : Math.Max(0, keyboard.First - 1) / 7;
+            int first = Math.Min(octave * 7, MidiWhiteKeys - keyboard.Count);
             if (first == keyboard.First) return;
             S.PianoFirstWhiteKey = first;
             if (dialFinger.HasValue) initialFirst = first;

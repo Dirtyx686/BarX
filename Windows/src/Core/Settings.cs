@@ -318,15 +318,17 @@ namespace BarX
 
         /// <summary>Sicheres Speichern: erst in eine Temp-Datei schreiben, dann atomar ersetzen; die vorige Version wird zu .bak.
         /// Kein Rückfall auf direktes Überschreiben: klappt das Ersetzen nicht, bleibt die alte Datei unverändert und der Fehler wird gemeldet.</summary>
-        public bool Save()
+        public bool Save() { return Save(FilePath); }
+
+        bool Save(string path)
         {
             if (guardOriginal) return Failed(L.T("Nicht gespeichert – die Einstellungsdatei ist fehlerhaft und wird nicht überschrieben. Bitte korrigieren und „Einstellungen neu laden“ wählen."));
             lock (saveLock)
             {
-                string tmp = FilePath + ".tmp";
+                string tmp = path + ".tmp";
                 try
                 {
-                    Directory.CreateDirectory(Dir);
+                    Directory.CreateDirectory(Path.GetDirectoryName(path));
                     var json = Pretty(new JavaScriptSerializer().Serialize(this));
                     using (var fs = new FileStream(tmp, FileMode.Create, FileAccess.Write, FileShare.None))
                     using (var w = new StreamWriter(fs, new System.Text.UTF8Encoding(true)))
@@ -339,8 +341,8 @@ namespace BarX
                 {
                     try
                     {
-                        if (File.Exists(FilePath)) File.Replace(tmp, FilePath, BackupPath, true);
-                        else File.Move(tmp, FilePath);
+                        if (File.Exists(path)) File.Replace(tmp, path, path + ".bak", true);
+                        else File.Move(tmp, path);
                         SaveError = null; return true;
                     }
                     catch (Exception ex) { last = ex; System.Threading.Thread.Sleep(150); }
@@ -356,9 +358,16 @@ namespace BarX
             for (int i = 0; i < json.Length; i++)
             {
                 char c = json[i];
-                if (c == '"' && (i == 0 || json[i - 1] != '\\')) q = !q;
-                if (q) { sb.Append(c); continue; }
-                if (c == '{' || c == '[') { sb.Append(c).Append('\n').Append(' ', ++ind * 2); }
+                if (q)
+                {
+                    sb.Append(c);
+                    // Copy each JSON escape as a pair, including a literal backslash.
+                    if (c == '\\' && i + 1 < json.Length) sb.Append(json[++i]);
+                    else if (c == '"') q = false;
+                    continue;
+                }
+                if (c == '"') { q = true; sb.Append(c); }
+                else if (c == '{' || c == '[') { sb.Append(c).Append('\n').Append(' ', ++ind * 2); }
                 else if (c == '}' || c == ']') { sb.Append('\n').Append(' ', --ind * 2).Append(c); }
                 else if (c == ',') { sb.Append(c).Append('\n').Append(' ', ind * 2); }
                 else if (c == ':') sb.Append(": ");
